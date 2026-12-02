@@ -55,9 +55,16 @@ for(const year of ['Summary','2025','2026'])it(`every data header has accessible
    expect(header.getAttribute('aria-sort')).toBe('none');
    expect(within(header).getByRole('button')).toBeTruthy();
  }
- if(year==='2026') {
-   fireEvent.change(screen.getByRole('searchbox',{name:'Find a draft pick'}),{target:{value:'Breece Hall'}});
-   expect(screen.getAllByText(/Qualified by total points/).length).toBeGreaterThan(0);
-   expect(screen.getAllByRole('columnheader',{name:'FPPG'}).length).toBeGreaterThan(0);
- }
+});
+
+it('shows FPPG and total-points qualification for a provisional draft pick',async()=>{
+ const pick = {season:2099, overallPick:1, playerId:1, playerName:'Fixture Player',
+   position:'RB', team:{name:'Fixture Team'}, qualification:'total_points', fppg:12.5};
+ const fixture = {years:[2099], audit:{}, seasons:{2099:{complete:false,
+   performanceEligible:false, picks:[pick], rounds:[], risers:[], fallers:[]}}};
+ render(<DraftPage path="draft.json" year="2099" Team={Team} loadData={async()=>fixture}/>);
+ const board = await screen.findByRole('table',{name:'Full draft board'});
+ expect(within(board).getByText(/Qualified by total points/)).toBeTruthy();
+ expect(within(board).getByRole('columnheader',{name:'FPPG'})).toBeTruthy();
+ expect(within(board).getByText('12.50')).toBeTruthy();
 });
