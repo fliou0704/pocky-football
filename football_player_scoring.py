@@ -1,18 +1,37 @@
 """League-scored weekly player totals and kickoff boundaries for record calculations."""
+from collections import Counter
+from copy import deepcopy
 import json
 from pathlib import Path
 from football_exporter import write_json
 
 POSITIONS={1:'QB',2:'RB',3:'WR',4:'TE',5:'K',16:'D/ST'}
+MIN_FRESH_WEEKLY_COVERAGE = 0.95
 
 
 def preserve_observed_weeks(data, previous):
     """Retain verified history on sparse ESPN responses; explicit corrections still win.
 
-    Never restore an entirely missing player or an empty response: release validation
-    must continue rejecting those broader coverage failures.
+    A player card with no usable actual stats disappears during normalization. Retain
+    such rows only when fresh data still covers nearly all prior scores in every week.
     """
     old = {p['playerId']:p for p in previous.get('players', [])}
+    fresh = {p['playerId']:p for p in data['players']}
+    missing_players = old.keys() - fresh.keys()
+    if missing_players:
+        previously_observed = Counter()
+        confirmed = Counter()
+        for player_id, prior in old.items():
+            prior_weeks = prior['pointsByWeek'].keys()
+            previously_observed.update(prior_weeks)
+            if player_id in fresh:
+                confirmed.update(prior_weeks & fresh[player_id]['pointsByWeek'].keys())
+        # Check fresh player/week overlap, not total row count. New players must
+        # not hide a missing week or replace most of the prior player pool.
+        if not all(confirmed[week] >= count * MIN_FRESH_WEEKLY_COVERAGE
+                   for week, count in previously_observed.items()):
+            return data  # Let the release validator reject and diagnose the loss.
+
     retained = []
     for player in data['players']:
         prior = old.get(player['playerId'], {})
@@ -22,6 +41,11 @@ def preserve_observed_weeks(data, previous):
                 if week in prior.get('nflTeamsByWeek', {}):
                     player['nflTeamsByWeek'][week] = prior['nflTeamsByWeek'][week]
                 retained.append({'playerId':player['playerId'], 'week':int(week), 'source':'previous-validated-snapshot'})
+    for player_id in sorted(missing_players):
+        prior = old[player_id]
+        data['players'].append(deepcopy(prior))
+        retained.extend({'playerId':player_id, 'week':int(week), 'source':'previous-validated-snapshot'}
+                        for week in prior['pointsByWeek'])
     data['coverage']['retainedObservedWeeks'] = retained
     return data
 
@@ -32,7 +56,7 @@ def normalize_player_scoring(raw, season, weeks):
     rows=[];conflicts=[]
     for pool in raw.get('players',[]):
         p=pool.get('player',{});actual={};teams={}
-        for s in p.get('stats',[]):
+        for s in p.get('stats') or []:
             if s.get('seasonId')!=season or s.get('statSourceId')!=0 or s.get('statSplitTypeId')!=1 or s.get('scoringPeriodId') not in weeks:continue
             if not numeric(s.get('appliedTotal')):continue
             w=str(s['scoringPeriodId']);value=round(s['appliedTotal'],2)
@@ -57,7 +81,8 @@ def generate_player_scoring(client,folder,season):
         preserve_observed_weeks(data, json.loads(previous_path.read_text()))
     from football_player_games import generate_player_games
     schedule=client.get_pro_schedule()
-    generate_player_games(client,folder,season,raw,schedule)
+    generate_player_games(client, folder, season, raw, schedule,
+                          retained_score_weeks=data['coverage'].get('retainedObservedWeeks', ()))
     from espn_api.football.constant import PRO_TEAM_MAP
     games={}
     for team in schedule.get('settings',{}).get('proTeams',[]):
@@ -67,14 +92,17 @@ def generate_player_scoring(client,folder,season):
                 key=str(g['id'])
                 games[key]={'week':int(week),'kickoff':g['date'],'home':PRO_TEAM_MAP.get(g['homeProTeamId'],'—'),'away':PRO_TEAM_MAP.get(g['awayProTeamId'],'—')}
     data['games']=list(games.values())
-    data['playerPositions']={str(p['id']):POSITIONS.get(p['player'].get('defaultPositionId'),'—') for p in raw.get('players',[])}
+    positions={str(p['id']):POSITIONS.get(p['player'].get('defaultPositionId'),'—') for p in raw.get('players',[])}
+    for player in data['players']:
+        positions.setdefault(str(player['playerId']), player['position'])
+    data['playerPositions']=positions
     data['coverage']['lineupComparison']=enrich_lineups(folder,data)
     write_json(folder/'player-scoring.json',data)
     # Position is real player position, not the assigned draft lineup slot.
     path=folder/'draft.json'
     if path.exists():
-        draft=json.loads(path.read_text());positions={p['id']:POSITIONS.get(p['player'].get('defaultPositionId'),'—') for p in raw.get('players',[])}
-        for pick in draft['picks']:pick['position']=positions.get(pick['playerId'])
+        draft=json.loads(path.read_text())
+        for pick in draft['picks']:pick['position']=positions.get(str(pick['playerId']))
         write_json(path,draft)
     return data
 

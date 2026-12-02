@@ -118,6 +118,28 @@ class ReleaseTests(unittest.TestCase):
             pipeline.refresh(self.root, partial)
         self.assertEqual(before, pipeline.hashes(self.root))
 
+    def test_refresh_promotes_candidate_with_isolated_missing_scoring_row(self):
+        from football_player_scoring import preserve_observed_weeks
+        path = self.root/pipeline.SLUG/'2026/player-scoring.json'
+        baseline = pipeline.read(path)
+        baseline['players'].extend({'playerId': pid, 'pointsByWeek': {'1': 0}}
+                                   for pid in range(103, 121))
+        write_json(path, baseline)
+
+        def sparse(slug, output, current_only):
+            candidate_path = output/slug/'2026/player-scoring.json'
+            scoring = pipeline.read(candidate_path)
+            scoring['players'].pop()
+            preserve_observed_weeks(scoring, baseline)
+            write_json(candidate_path, scoring)
+            self.generate(slug, output, current_only)
+
+        self.assertTrue(pipeline.refresh(self.root, sparse))
+        pipeline.validate(self.root, require_metadata=True)
+        scoring = pipeline.read(path)
+        self.assertEqual(scoring['players'][-1], baseline['players'][-1])
+        self.assertEqual(scoring['coverage']['retainedObservedWeeks'][0]['playerId'], 120)
+
     def test_regressing_week_and_missing_player_history_rejected(self):
         candidate = Path(self.tmp.name)/'candidate'
         shutil.copytree(self.root, candidate)

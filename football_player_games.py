@@ -142,7 +142,7 @@ def normalize_nfl_schedule(raw, games):
     return sorted(schedule.values(),key=lambda g:(g['week'],g['kickoff'],g['id']))
 
 
-def generate_player_games(client,folder,season,raw=None,schedule=None):
+def generate_player_games(client, folder, season, raw=None, schedule=None, *, retained_score_weeks=()):
     import json
     from pathlib import Path
     from football_player_metadata import universe
@@ -158,9 +158,18 @@ def generate_player_games(client,folder,season,raw=None,schedule=None):
     enrich_schedule_status(data,ROOT/'.cache/player-games/game-status')
     known,_,_=universe(folder.parent,season,season)
     data['players']={pid:rows for pid,rows in data['players'].items() if int(pid) in known}
+    previous_path = folder/'player-games.json'
+    if retained_score_weeks and previous_path.exists():
+        previous = json.loads(previous_path.read_text())
+        if previous.get('schemaVersion') == data['schemaVersion'] and previous.get('season') == season:
+            for entry in retained_score_weeks:
+                pid, week = str(entry['playerId']), str(entry['week'])
+                old_game = previous['players'].get(pid, {}).get(week)
+                if entry['playerId'] in known and old_game is not None:
+                    data['players'].setdefault(pid, {}).setdefault(week, old_game)
     data['coverage']['playersWithActualSeasonRecords']=sorted(data['players'])
     enrich_participation(data,known,ROOT/'.cache/player-games/participation',refresh=not json.loads((folder/'league.json').read_text())['league']['complete'])
-    write_json(folder/'player-games.json',data)
+    write_json(previous_path,data)
     return data
 
 
