@@ -135,8 +135,32 @@ class ReleaseTests(unittest.TestCase):
         scoring['players'].pop()
         write_json(scoring_path, scoring)
         build_team_of_week(candidate, pipeline.SLUG, [2026])
-        with self.assertRaisesRegex(ValueError, 'player scoring disappeared'):
+        with self.assertRaisesRegex(pipeline.ReleaseError, r'1 missing rows or weeks \[playerId=102 \(entire row\)\]'):
             pipeline.validate(candidate, self.root)
+
+    def test_missing_score_weeks_are_diagnosed_and_never_promoted(self):
+        before = pipeline.hashes(self.root)
+
+        def partial(slug, output, **kwargs):
+            path = output/slug/'2026/player-scoring.json'
+            data = pipeline.read(path)
+            data['players'][0]['pointsByWeek'] = {}
+            write_json(path, data)
+            from football_team_of_week import build_team_of_week
+            build_team_of_week(output, slug, [2026])
+
+        with self.assertRaisesRegex(pipeline.ReleaseError, r'1 missing rows or weeks \[playerId=101 week=1\]'):
+            pipeline.refresh(self.root, partial)
+        self.assertEqual(before, pipeline.hashes(self.root))
+
+    def test_scoring_history_message_is_bounded(self):
+        old = [{'playerId': player_id, 'pointsByWeek': {'1': 0}} for player_id in range(100, 111)]
+        with self.assertRaises(pipeline.ReleaseError) as raised:
+            pipeline._require_scoring_history(old, [])
+        message = str(raised.exception)
+        self.assertIn('11 missing rows or weeks', message)
+        self.assertIn('sample truncated', message)
+        self.assertEqual(message.count('playerId='), 8)
 
     def test_generation_hash_detects_snapshot_tampering(self):
         pipeline.refresh(self.root, self.generate)

@@ -65,6 +65,28 @@ def require(condition, message):
         raise ReleaseError(message)
 
 
+def _require_scoring_history(old_players, new_players):
+    """Reject the same regressions while surfacing bounded player/week diagnostics."""
+    new_scores = {p['playerId']: p['pointsByWeek'] for p in new_players}
+    missing = []
+    for player in old_players:
+        player_id = player['playerId']
+        if player_id not in new_scores:
+            missing.append((player_id, None))
+        else:
+            missing.extend((player_id, week)
+                           for week in set(player['pointsByWeek']) - set(new_scores[player_id]))
+    if missing:
+        missing.sort(key=lambda item: (str(item[0]), item[1] is not None, str(item[1])))
+        preview = ', '.join(f'playerId={player_id} ' +
+                            ('(entire row)' if week is None else f'week={week}')
+                            for player_id, week in missing[:8])
+        extra = '; sample truncated' if len(missing) > 8 else ''
+        raise ReleaseError(
+            f'Previously observed player scoring disappeared: {len(missing)} '
+            f'missing rows or weeks [{preview}]{extra}')
+
+
 def validate(root, baseline=None, require_metadata=False):
     from football_seasons import validate_season
     from football_home import validate_home
@@ -164,11 +186,8 @@ def validate(root, baseline=None, require_metadata=False):
             require(home['state']['currentWeek'] >= old_home['currentWeek'], 'Matchup period regressed')
         require((home['state']['lastCompletedWeek'] or 0) >= (old_home['lastCompletedWeek'] or 0),
                 'Completed week regressed')
-        old_scoring = previous[f'{SLUG}/{year}/player-scoring.json']['players']
-        new_scores = {p['playerId']: p['pointsByWeek'] for p in scoring['players']}
-        for p in old_scoring:
-            require(p['playerId'] in new_scores and set(p['pointsByWeek']) <= set(new_scores[p['playerId']]),
-                    'Previously observed player scoring disappeared')
+        _require_scoring_history(previous[f'{SLUG}/{year}/player-scoring.json']['players'],
+                                 scoring['players'])
         old_games = previous[f'{SLUG}/{year}/player-games.json']['players']
         require(all(pid in games['players'] and set(rows) <= set(games['players'][pid])
                     for pid, rows in old_games.items()), 'Previously observed player games disappeared')
