@@ -22,7 +22,7 @@
       "team": null
     }
   },
-  "metadataGeneratedAt": "2026-11-16T05:26:00.299966+00:00",
+  "metadataGeneratedAt": "2026-12-02T22:41:55.363960+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,9 +47,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 10,
+        "weeks": 11,
         "points": 50.84,
-        "average": 5.08,
+        "average": 4.62,
         "high": {
           "season": 2026,
           "week": 9,
@@ -399,7 +399,7 @@
           },
           "season": 2026,
           "week": 10,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 0.0,
           "nflTeam": "NE",
@@ -411,21 +411,40 @@
           "nflStats": {},
           "season": 2026,
           "week": 11,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
+          "fantasyStatus": "final",
+          "status": "final",
           "points": null,
           "nflTeam": "NE",
           "nflOpponent": null,
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 12,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 0.0,
           "nflTeam": "NE",
           "nflOpponent": "LAC",
           "rosters": []
@@ -560,9 +579,9 @@
     }
   ],
   "career": {
-    "weeks": 10,
+    "weeks": 11,
     "points": 50.84,
-    "average": 5.08,
+    "average": 4.62,
     "high": {
       "season": 2026,
       "week": 9,

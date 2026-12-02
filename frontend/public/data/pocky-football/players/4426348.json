@@ -22,7 +22,7 @@
       "team": "WAS"
     }
   },
-  "metadataGeneratedAt": "2026-11-16T05:26:00.299966+00:00",
+  "metadataGeneratedAt": "2026-12-02T22:41:55.363960+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -51,26 +51,26 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 9,
-        "points": 135.96,
-        "average": 15.11,
+        "weeks": 11,
+        "points": 160.12,
+        "average": 14.56,
         "high": {
           "season": 2026,
           "week": 5,
           "points": 32.26
         },
-        "starts": 7,
-        "starterPoints": 135.96
+        "starts": 9,
+        "starterPoints": 160.12
       },
       "seasonStats": {
-        "gp": 6,
-        "points": 115.2,
-        "fppg": 19.2,
+        "gp": 9,
+        "points": 160.12,
+        "fppg": 17.79,
         "nflStats": {
-          "passYards": 1499.0,
+          "passYards": 1948.0,
           "passTD": 10.0,
-          "interceptions": 2.0,
-          "rushYards": 280.0,
+          "interceptions": 3.0,
+          "rushYards": 362.0,
           "rushTD": 2.0
         },
         "participationComplete": true,
@@ -469,7 +469,7 @@
           },
           "season": 2026,
           "week": 10,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 20.76,
           "nflTeam": "WSH",
@@ -489,28 +489,90 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 35.0,
+            "passYards": 289.0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 6.0,
+            "rushYards": 55.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 11,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 17.06,
           "nflTeam": "WSH",
           "nflOpponent": "CIN",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 11,
+                "name": "Choose Olave",
+                "logo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg"
+              },
+              "slot": "QB",
+              "points": 17.06,
+              "nflTeam": "WSH",
+              "nflOpponent": "CIN"
+            }
+          ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 30.0,
+            "passYards": 160.0,
+            "passTD": 0,
+            "interceptions": 1.0,
+            "rushAttempts": 5.0,
+            "rushYards": 27.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 12,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 7.1,
           "nflTeam": "WSH",
           "nflOpponent": "ARI",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 11,
+                "name": "Choose Olave",
+                "logo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg"
+              },
+              "slot": "QB",
+              "points": 7.1,
+              "nflTeam": "WSH",
+              "nflOpponent": "ARI"
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -522,7 +584,19 @@
           "points": null,
           "nflTeam": "WSH",
           "nflOpponent": "TEN",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 11,
+                "name": "Choose Olave",
+                "logo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg"
+              },
+              "slot": "QB",
+              "points": null,
+              "nflTeam": "WSH",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -602,7 +676,10 @@
             7,
             8,
             9,
-            10
+            10,
+            11,
+            12,
+            13
           ],
           "evidence": [
             "current_roster",
@@ -2311,15 +2388,15 @@
     }
   ],
   "career": {
-    "weeks": 43,
-    "points": 606.06,
-    "average": 14.09,
+    "weeks": 45,
+    "points": 630.22,
+    "average": 14.0,
     "high": {
       "season": 2024,
       "week": 16,
       "points": 34.42
     },
-    "starts": 25,
-    "starterPoints": 470.56
+    "starts": 27,
+    "starterPoints": 494.72
   }
 }

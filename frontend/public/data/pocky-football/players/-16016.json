@@ -8,7 +8,7 @@
     "nflTeam": "MIN",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png"
   },
-  "metadataGeneratedAt": "2026-11-16T05:26:00.299966+00:00",
+  "metadataGeneratedAt": "2026-12-02T22:41:55.363960+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -37,9 +37,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 9,
-        "points": 106.0,
-        "average": 11.78,
+        "weeks": 11,
+        "points": 123.0,
+        "average": 11.18,
         "high": {
           "season": 2026,
           "week": 10,
@@ -49,15 +49,15 @@
         "starterPoints": 42.0
       },
       "seasonStats": {
-        "gp": 2,
-        "points": 21.0,
-        "fppg": 10.5,
+        "gp": 3,
+        "points": 42.0,
+        "fppg": 14.0,
         "nflStats": {
-          "sacks": 37.0,
-          "defInterceptions": 10.0,
-          "fumbleRecoveries": 7.0,
-          "defTD": 1.0,
-          "pointsAllowed": 120.0
+          "sacks": 41.0,
+          "defInterceptions": 13.0,
+          "fumbleRecoveries": 8.0,
+          "defTD": 2.0,
+          "pointsAllowed": 163.0
         },
         "participationComplete": true,
         "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
@@ -419,7 +419,7 @@
           },
           "season": 2026,
           "week": 10,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 21.0,
           "nflTeam": "MIN",
@@ -439,28 +439,90 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 1.0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 29.0
+          },
           "season": 2026,
           "week": 11,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 0.0,
           "nflTeam": "MIN",
           "nflOpponent": "SF",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 6,
+                "name": "LOVE MEEEE",
+                "logo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp"
+              },
+              "slot": "BE",
+              "points": 0.0,
+              "nflTeam": "MIN",
+              "nflOpponent": "SF"
+            }
+          ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 3.0,
+            "defInterceptions": 3.0,
+            "fumbleRecoveries": 1.0,
+            "defTD": 1.0,
+            "pointsAllowed": 14.0
+          },
           "season": 2026,
           "week": 12,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 17.0,
           "nflTeam": "MIN",
           "nflOpponent": "ATL",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 6,
+                "name": "LOVE MEEEE",
+                "logo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp"
+              },
+              "slot": "BE",
+              "points": 17.0,
+              "nflTeam": "MIN",
+              "nflOpponent": "ATL"
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -472,7 +534,19 @@
           "points": null,
           "nflTeam": "MIN",
           "nflOpponent": "CAR",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 6,
+                "name": "LOVE MEEEE",
+                "logo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp"
+              },
+              "slot": "BE",
+              "points": null,
+              "nflTeam": "MIN",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -549,7 +623,10 @@
             7,
             8,
             9,
-            10
+            10,
+            11,
+            12,
+            13
           ],
           "evidence": [
             "current_roster",
@@ -3713,9 +3790,9 @@
     }
   ],
   "career": {
-    "weeks": 77,
-    "points": 571.0,
-    "average": 7.42,
+    "weeks": 79,
+    "points": 588.0,
+    "average": 7.44,
     "high": {
       "season": 2025,
       "week": 3,

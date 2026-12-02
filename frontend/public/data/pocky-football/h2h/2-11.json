@@ -5,12 +5,34 @@
       "teamAId": 2,
       "teamBId": 11,
       "summary": {
-        "wins": 5,
+        "wins": 6,
         "losses": 5,
         "ties": 0,
-        "total": 10
+        "total": 11
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 10,
+          "teamAId": 2,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 2,
+            "name": "Juwan's Team",
+            "logo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Choose Olave",
+            "logo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg"
+          },
+          "teamAScore": 123.36,
+          "teamBScore": 95.06,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 1,
@@ -242,10 +264,10 @@
       ],
       "seasonSummaries": {
         "2026": {
-          "wins": 0,
+          "wins": 1,
           "losses": 1,
           "ties": 0,
-          "total": 1
+          "total": 2
         },
         "2025": {
           "wins": 2,
@@ -279,10 +301,10 @@
         }
       },
       "regularSummary": {
-        "wins": 4,
+        "wins": 5,
         "losses": 5,
         "ties": 0,
-        "total": 9
+        "total": 10
       },
       "playoffSummary": {
         "wins": 1,
@@ -296,11 +318,33 @@
       "teamBId": 2,
       "summary": {
         "wins": 5,
-        "losses": 5,
+        "losses": 6,
         "ties": 0,
-        "total": 10
+        "total": 11
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 10,
+          "teamAId": 11,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 11,
+            "name": "Choose Olave",
+            "logo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Juwan's Team",
+            "logo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg"
+          },
+          "teamAScore": 95.06,
+          "teamBScore": 123.36,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 1,
@@ -533,9 +577,9 @@
       "seasonSummaries": {
         "2026": {
           "wins": 1,
-          "losses": 0,
+          "losses": 1,
           "ties": 0,
-          "total": 1
+          "total": 2
         },
         "2025": {
           "wins": 1,
@@ -570,9 +614,9 @@
       },
       "regularSummary": {
         "wins": 5,
-        "losses": 4,
+        "losses": 5,
         "ties": 0,
-        "total": 9
+        "total": 10
       },
       "playoffSummary": {
         "wins": 0,
@@ -587,12 +631,78 @@
       "teamAId": 2,
       "teamBId": 11,
       "summary": {
-        "wins": 42,
-        "losses": 37,
+        "wins": 44,
+        "losses": 38,
         "ties": 0,
-        "total": 79
+        "total": 82
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 12,
+          "teamAId": 2,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 2,
+            "name": "Juwan's Team",
+            "logo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Choose Olave",
+            "logo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg"
+          },
+          "teamAScore": 129.64,
+          "teamBScore": 133.9,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "teamAId": 2,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 2,
+            "name": "Juwan's Team",
+            "logo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Choose Olave",
+            "logo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg"
+          },
+          "teamAScore": 140.6,
+          "teamBScore": 118.56,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "teamAId": 2,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 2,
+            "name": "Juwan's Team",
+            "logo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Choose Olave",
+            "logo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg"
+          },
+          "teamAScore": 123.36,
+          "teamBScore": 95.06,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 9,
@@ -2342,10 +2452,10 @@
       ],
       "seasonSummaries": {
         "2026": {
-          "wins": 5,
-          "losses": 4,
+          "wins": 7,
+          "losses": 5,
           "ties": 0,
-          "total": 9
+          "total": 12
         },
         "2025": {
           "wins": 6,
@@ -2383,12 +2493,78 @@
       "teamAId": 11,
       "teamBId": 2,
       "summary": {
-        "wins": 37,
-        "losses": 42,
+        "wins": 38,
+        "losses": 44,
         "ties": 0,
-        "total": 79
+        "total": 82
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 12,
+          "teamAId": 11,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 11,
+            "name": "Choose Olave",
+            "logo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Juwan's Team",
+            "logo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg"
+          },
+          "teamAScore": 133.9,
+          "teamBScore": 129.64,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "teamAId": 11,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 11,
+            "name": "Choose Olave",
+            "logo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Juwan's Team",
+            "logo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg"
+          },
+          "teamAScore": 118.56,
+          "teamBScore": 140.6,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "teamAId": 11,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 11,
+            "name": "Choose Olave",
+            "logo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Juwan's Team",
+            "logo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg"
+          },
+          "teamAScore": 95.06,
+          "teamBScore": 123.36,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 9,
@@ -4138,10 +4314,10 @@
       ],
       "seasonSummaries": {
         "2026": {
-          "wins": 4,
-          "losses": 5,
+          "wins": 5,
+          "losses": 7,
           "ties": 0,
-          "total": 9
+          "total": 12
         },
         "2025": {
           "wins": 8,

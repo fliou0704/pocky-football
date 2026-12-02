@@ -22,7 +22,7 @@
       "team": "GB"
     }
   },
-  "metadataGeneratedAt": "2026-11-16T05:26:00.299966+00:00",
+  "metadataGeneratedAt": "2026-12-02T22:41:55.363960+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -51,9 +51,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 10,
-        "points": 195.82,
-        "average": 19.58,
+        "weeks": 11,
+        "points": 204.44,
+        "average": 18.59,
         "high": {
           "season": 2026,
           "week": 9,
@@ -63,14 +63,14 @@
         "starterPoints": 105.7
       },
       "seasonStats": {
-        "gp": 4,
-        "points": 94.9,
-        "fppg": 23.73,
+        "gp": 5,
+        "points": 105.7,
+        "fppg": 21.14,
         "nflStats": {
-          "passYards": 2838.0,
-          "passTD": 20.0,
-          "interceptions": 7.0,
-          "rushYards": 23.0,
+          "passYards": 3036.0,
+          "passTD": 21.0,
+          "interceptions": 9.0,
+          "rushYards": 30.0,
           "rushTD": 2.0
         },
         "participationComplete": true,
@@ -428,7 +428,7 @@
           },
           "season": 2026,
           "week": 10,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 10.8,
           "nflTeam": "GB",
@@ -452,24 +452,67 @@
           "nflStats": {},
           "season": 2026,
           "week": 11,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
+          "fantasyStatus": "final",
+          "status": "final",
           "points": null,
           "nflTeam": "GB",
           "nflOpponent": null,
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 16,
+                "name": "Eat the Booty Like Groceries",
+                "logo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp"
+              },
+              "slot": "BE",
+              "points": null,
+              "nflTeam": "GB",
+              "nflOpponent": null
+            }
+          ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 29.0,
+            "passYards": 198.0,
+            "passTD": 1.0,
+            "interceptions": 2.0,
+            "rushAttempts": 1.0,
+            "rushYards": 7.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 12,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 8.62,
           "nflTeam": "GB",
           "nflOpponent": "LAR",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 16,
+                "name": "Eat the Booty Like Groceries",
+                "logo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp"
+              },
+              "slot": "BE",
+              "points": 8.62,
+              "nflTeam": "GB",
+              "nflOpponent": "LAR"
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -481,7 +524,19 @@
           "points": null,
           "nflTeam": "GB",
           "nflOpponent": "NO",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 16,
+                "name": "Eat the Booty Like Groceries",
+                "logo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp"
+              },
+              "slot": "BE",
+              "points": null,
+              "nflTeam": "GB",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -556,7 +611,10 @@
             7,
             8,
             9,
-            10
+            10,
+            11,
+            12,
+            13
           ],
           "evidence": [
             "current_roster",
@@ -3188,9 +3246,9 @@
     }
   ],
   "career": {
-    "weeks": 61,
-    "points": 983.88,
-    "average": 16.13,
+    "weeks": 62,
+    "points": 992.5,
+    "average": 16.01,
     "high": {
       "season": 2026,
       "week": 9,

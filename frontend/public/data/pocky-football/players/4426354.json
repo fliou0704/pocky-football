@@ -22,7 +22,7 @@
       "team": "PIT"
     }
   },
-  "metadataGeneratedAt": "2026-11-16T05:26:00.299966+00:00",
+  "metadataGeneratedAt": "2026-12-02T22:41:55.363960+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,26 +47,26 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 10,
-        "points": 147.8,
-        "average": 14.78,
+        "weeks": 12,
+        "points": 183.3,
+        "average": 15.28,
         "high": {
           "season": 2026,
           "week": 10,
           "points": 43.5
         },
-        "starts": 8,
-        "starterPoints": 104.3
+        "starts": 10,
+        "starterPoints": 139.8
       },
       "seasonStats": {
-        "gp": 8,
-        "points": 104.3,
-        "fppg": 13.04,
+        "gp": 10,
+        "points": 139.8,
+        "fppg": 13.98,
         "nflStats": {
-          "receptions": 50.0,
-          "recYards": 678.0,
-          "recTD": 5.0,
-          "rushYards": 0
+          "receptions": 62.0,
+          "recYards": 847.0,
+          "recTD": 6.0,
+          "rushYards": 6.0
         },
         "participationComplete": true,
         "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
@@ -483,7 +483,7 @@
           },
           "season": 2026,
           "week": 10,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 43.5,
           "nflTeam": "DAL",
@@ -503,28 +503,90 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 1.0,
+            "rushYards": 6.0,
+            "rushTD": 0,
+            "receptions": 7.0,
+            "recYards": 102.0,
+            "recTD": 1.0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 11,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 23.8,
           "nflTeam": "DAL",
           "nflOpponent": "TEN",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 12,
+                "name": "semanto gay and kissed allen ",
+                "logo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp"
+              },
+              "slot": "WR",
+              "points": 23.8,
+              "nflTeam": "DAL",
+              "nflOpponent": "TEN"
+            }
+          ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 5.0,
+            "recYards": 67.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 12,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 11.7,
           "nflTeam": "DAL",
           "nflOpponent": "PHI",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 12,
+                "name": "semanto gay and kissed allen ",
+                "logo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp"
+              },
+              "slot": "WR",
+              "points": 11.7,
+              "nflTeam": "DAL",
+              "nflOpponent": "PHI"
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -536,7 +598,19 @@
           "points": null,
           "nflTeam": "DAL",
           "nflOpponent": "SEA",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 12,
+                "name": "semanto gay and kissed allen ",
+                "logo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp"
+              },
+              "slot": "WR",
+              "points": null,
+              "nflTeam": "DAL",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "bye",
@@ -616,7 +690,10 @@
             7,
             8,
             9,
-            10
+            10,
+            11,
+            12,
+            13
           ],
           "evidence": [
             "current_roster",
@@ -4034,15 +4111,15 @@
     }
   ],
   "career": {
-    "weeks": 78,
-    "points": 979.4,
-    "average": 12.56,
+    "weeks": 80,
+    "points": 1014.9,
+    "average": 12.69,
     "high": {
       "season": 2026,
       "week": 10,
       "points": 43.5
     },
-    "starts": 52,
-    "starterPoints": 726.0
+    "starts": 54,
+    "starterPoints": 761.5
   }
 }

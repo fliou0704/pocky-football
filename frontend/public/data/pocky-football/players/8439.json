@@ -22,7 +22,7 @@
       "team": "GB"
     }
   },
-  "metadataGeneratedAt": "2026-11-16T05:26:00.299966+00:00",
+  "metadataGeneratedAt": "2026-12-02T22:41:55.363960+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -51,9 +51,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 9,
-        "points": 132.76,
-        "average": 14.75,
+        "weeks": 10,
+        "points": 148.74,
+        "average": 14.87,
         "high": {
           "season": 2026,
           "week": 3,
@@ -67,10 +67,10 @@
         "points": 22.0,
         "fppg": 22.0,
         "nflStats": {
-          "passYards": 2014.0,
-          "passTD": 15.0,
+          "passYards": 2241.0,
+          "passTD": 16.0,
           "interceptions": 6.0,
-          "rushYards": 22.0,
+          "rushYards": 51.0,
           "rushTD": 0
         },
         "participationComplete": true,
@@ -373,7 +373,7 @@
           },
           "season": 2026,
           "week": 10,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 15.62,
           "nflTeam": "PIT",
@@ -381,24 +381,43 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 44.0,
+            "passYards": 227.0,
+            "passTD": 1.0,
+            "interceptions": 0,
+            "rushAttempts": 5.0,
+            "rushYards": 29.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 11,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 15.98,
           "nflTeam": "PIT",
           "nflOpponent": "PHI",
           "rosters": []
         },
         {
-          "gameState": "upcoming",
+          "gameState": "did_not_play",
           "nflStats": {},
           "season": 2026,
           "week": 12,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
+          "fantasyStatus": "final",
+          "status": "final",
           "points": null,
           "nflTeam": "PIT",
           "nflOpponent": "DEN",
@@ -3719,9 +3738,9 @@
     }
   ],
   "career": {
-    "weeks": 77,
-    "points": 961.84,
-    "average": 12.49,
+    "weeks": 78,
+    "points": 977.82,
+    "average": 12.54,
     "high": {
       "season": 2021,
       "week": 11,

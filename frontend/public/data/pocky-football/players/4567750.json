@@ -22,7 +22,7 @@
       "team": "TB"
     }
   },
-  "metadataGeneratedAt": "2026-11-16T05:26:00.299966+00:00",
+  "metadataGeneratedAt": "2026-12-02T22:41:55.363960+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,25 +47,25 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 9,
-        "points": 78.0,
-        "average": 8.67,
+        "weeks": 11,
+        "points": 102.2,
+        "average": 9.29,
         "high": {
           "season": 2026,
-          "week": 6,
-          "points": 17.8
+          "week": 12,
+          "points": 20.4
         },
-        "starts": 3,
-        "starterPoints": 32.8
+        "starts": 5,
+        "starterPoints": 57.0
       },
       "seasonStats": {
-        "gp": 3,
-        "points": 32.8,
-        "fppg": 10.93,
+        "gp": 5,
+        "points": 57.0,
+        "fppg": 11.4,
         "nflStats": {
-          "receptions": 31.0,
-          "recYards": 278.0,
-          "recTD": 2.0,
+          "receptions": 40.0,
+          "recYards": 370.0,
+          "recTD": 3.0,
           "rushYards": 12.0
         },
         "participationComplete": true,
@@ -464,8 +464,8 @@
           "nflStats": {},
           "season": 2026,
           "week": 10,
-          "fantasyStatus": "live",
-          "status": "upcoming",
+          "fantasyStatus": "final",
+          "status": "final",
           "points": null,
           "nflTeam": "TB",
           "nflOpponent": null,
@@ -484,28 +484,90 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 2.0,
+            "recYards": 18.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 11,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 3.8,
           "nflTeam": "TB",
           "nflOpponent": "DET",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 5,
+                "name": "The Concep",
+                "logo": "data/pocky-football/team-logos/52961a8fa3c825dafddd4bbc1a77f78ae42496d74055855682046fe1d88e816e.svg"
+              },
+              "slot": "WR",
+              "points": 3.8,
+              "nflTeam": "TB",
+              "nflOpponent": "DET"
+            }
+          ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 7.0,
+            "recYards": 74.0,
+            "recTD": 1.0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 12,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 20.4,
           "nflTeam": "TB",
           "nflOpponent": "CAR",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 5,
+                "name": "The Concep",
+                "logo": "data/pocky-football/team-logos/52961a8fa3c825dafddd4bbc1a77f78ae42496d74055855682046fe1d88e816e.svg"
+              },
+              "slot": "WR",
+              "points": 20.4,
+              "nflTeam": "TB",
+              "nflOpponent": "CAR"
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -517,7 +579,19 @@
           "points": null,
           "nflTeam": "TB",
           "nflOpponent": "LAC",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 5,
+                "name": "The Concep",
+                "logo": "data/pocky-football/team-logos/52961a8fa3c825dafddd4bbc1a77f78ae42496d74055855682046fe1d88e816e.svg"
+              },
+              "slot": "WR",
+              "points": null,
+              "nflTeam": "TB",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -597,7 +671,10 @@
             7,
             8,
             9,
-            10
+            10,
+            11,
+            12,
+            13
           ],
           "evidence": [
             "current_roster",
@@ -1470,15 +1547,15 @@
     }
   ],
   "career": {
-    "weeks": 26,
-    "points": 273.7,
-    "average": 10.53,
+    "weeks": 28,
+    "points": 297.9,
+    "average": 10.64,
     "high": {
       "season": 2025,
       "week": 5,
       "points": 31.3
     },
-    "starts": 16,
-    "starterPoints": 178.8
+    "starts": 18,
+    "starterPoints": 203.0
   }
 }

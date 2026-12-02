@@ -22,7 +22,7 @@
       "team": "JAX"
     }
   },
-  "metadataGeneratedAt": "2026-11-16T05:26:00.299966+00:00",
+  "metadataGeneratedAt": "2026-12-02T22:41:55.363960+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,24 +47,24 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 9,
-        "points": 137.8,
-        "average": 15.31,
+        "weeks": 11,
+        "points": 156.1,
+        "average": 14.19,
         "high": {
           "season": 2026,
           "week": 5,
           "points": 30.4
         },
-        "starts": 7,
-        "starterPoints": 101.7
+        "starts": 8,
+        "starterPoints": 120.0
       },
       "seasonStats": {
-        "gp": 6,
-        "points": 73.5,
-        "fppg": 12.25,
+        "gp": 8,
+        "points": 120.0,
+        "fppg": 15.0,
         "nflStats": {
-          "receptions": 36.0,
-          "recYards": 645.0,
+          "receptions": 44.0,
+          "recYards": 748.0,
           "recTD": 6.0,
           "rushYards": 13.0
         },
@@ -464,7 +464,7 @@
           },
           "season": 2026,
           "week": 10,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 28.2,
           "nflTeam": "JAX",
@@ -484,28 +484,90 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 8.0,
+            "recYards": 103.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 11,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 18.3,
           "nflTeam": "JAX",
           "nflOpponent": "NYG",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 5,
+                "name": "The Concep",
+                "logo": "data/pocky-football/team-logos/52961a8fa3c825dafddd4bbc1a77f78ae42496d74055855682046fe1d88e816e.svg"
+              },
+              "slot": "WR",
+              "points": 18.3,
+              "nflTeam": "JAX",
+              "nflOpponent": "NYG"
+            }
+          ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "did_not_play",
+          "nflStats": {
+            "passAttempts": null,
+            "passYards": null,
+            "passTD": null,
+            "interceptions": null,
+            "rushAttempts": null,
+            "rushYards": null,
+            "rushTD": null,
+            "receptions": null,
+            "recYards": null,
+            "recTD": null,
+            "fgMade": null,
+            "fgAttempts": null,
+            "extraPoints": null,
+            "sacks": null,
+            "defInterceptions": null,
+            "fumbleRecoveries": null,
+            "defTD": null,
+            "pointsAllowed": null
+          },
           "season": 2026,
           "week": 12,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 0.0,
           "nflTeam": "JAX",
           "nflOpponent": "TEN",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 5,
+                "name": "The Concep",
+                "logo": "data/pocky-football/team-logos/52961a8fa3c825dafddd4bbc1a77f78ae42496d74055855682046fe1d88e816e.svg"
+              },
+              "slot": "BE",
+              "points": 0.0,
+              "nflTeam": "JAX",
+              "nflOpponent": "TEN"
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -517,7 +579,19 @@
           "points": null,
           "nflTeam": "JAX",
           "nflOpponent": "CHI",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 5,
+                "name": "The Concep",
+                "logo": "data/pocky-football/team-logos/52961a8fa3c825dafddd4bbc1a77f78ae42496d74055855682046fe1d88e816e.svg"
+              },
+              "slot": "BE",
+              "points": null,
+              "nflTeam": "JAX",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -597,7 +671,10 @@
             7,
             8,
             9,
-            10
+            10,
+            11,
+            12,
+            13
           ],
           "evidence": [
             "current_roster",
@@ -1357,15 +1434,15 @@
     }
   ],
   "career": {
-    "weeks": 26,
-    "points": 322.5,
-    "average": 12.4,
+    "weeks": 28,
+    "points": 340.8,
+    "average": 12.17,
     "high": {
       "season": 2026,
       "week": 5,
       "points": 30.4
     },
-    "starts": 7,
-    "starterPoints": 101.7
+    "starts": 8,
+    "starterPoints": 120.0
   }
 }

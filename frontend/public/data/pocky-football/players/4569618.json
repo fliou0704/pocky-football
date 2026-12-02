@@ -22,7 +22,7 @@
       "team": "NYJ"
     }
   },
-  "metadataGeneratedAt": "2026-11-16T05:26:00.299966+00:00",
+  "metadataGeneratedAt": "2026-12-02T22:41:55.363960+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,24 +47,24 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 10,
-        "points": 129.3,
-        "average": 12.93,
+        "weeks": 12,
+        "points": 147.6,
+        "average": 12.3,
         "high": {
           "season": 2026,
           "week": 3,
           "points": 26.7
         },
-        "starts": 10,
-        "starterPoints": 129.3
+        "starts": 12,
+        "starterPoints": 147.6
       },
       "seasonStats": {
-        "gp": 9,
-        "points": 113.7,
-        "fppg": 12.63,
+        "gp": 12,
+        "points": 147.6,
+        "fppg": 12.3,
         "nflStats": {
-          "receptions": 50.0,
-          "recYards": 633.0,
+          "receptions": 57.0,
+          "recYards": 766.0,
           "recTD": 3.0,
           "rushYards": 0
         },
@@ -483,7 +483,7 @@
           },
           "season": 2026,
           "week": 10,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 15.6,
           "nflTeam": "NYJ",
@@ -503,28 +503,90 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 3.0,
+            "recYards": 39.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 11,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 6.9,
           "nflTeam": "NYJ",
           "nflOpponent": "LAC",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 16,
+                "name": "Eat the Booty Like Groceries",
+                "logo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp"
+              },
+              "slot": "WR",
+              "points": 6.9,
+              "nflTeam": "NYJ",
+              "nflOpponent": "LAC"
+            }
+          ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 4.0,
+            "recYards": 94.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 12,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 11.4,
           "nflTeam": "NYJ",
           "nflOpponent": "MIA",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 16,
+                "name": "Eat the Booty Like Groceries",
+                "logo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp"
+              },
+              "slot": "WR",
+              "points": 11.4,
+              "nflTeam": "NYJ",
+              "nflOpponent": "MIA"
+            }
+          ]
         },
         {
           "gameState": "bye",
@@ -536,7 +598,19 @@
           "points": null,
           "nflTeam": "NYJ",
           "nflOpponent": null,
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 16,
+                "name": "Eat the Booty Like Groceries",
+                "logo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp"
+              },
+              "slot": "WR",
+              "points": null,
+              "nflTeam": "NYJ",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -616,7 +690,10 @@
             7,
             8,
             9,
-            10
+            10,
+            11,
+            12,
+            13
           ],
           "evidence": [
             "current_roster",
@@ -3991,15 +4068,15 @@
     }
   ],
   "career": {
-    "weeks": 78,
-    "points": 909.6,
-    "average": 11.66,
+    "weeks": 80,
+    "points": 927.9,
+    "average": 11.6,
     "high": {
       "season": 2022,
       "week": 2,
       "points": 30.0
     },
-    "starts": 57,
-    "starterPoints": 751.4
+    "starts": 59,
+    "starterPoints": 769.7
   }
 }

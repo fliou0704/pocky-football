@@ -22,7 +22,7 @@
       "team": "DET"
     }
   },
-  "metadataGeneratedAt": "2026-11-16T05:26:00.299966+00:00",
+  "metadataGeneratedAt": "2026-12-02T22:41:55.363960+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,28 +55,28 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 9,
-        "points": 153.8,
-        "average": 17.09,
+        "weeks": 11,
+        "points": 194.9,
+        "average": 17.72,
         "high": {
           "season": 2026,
           "week": 1,
           "points": 32.4
         },
-        "starts": 9,
-        "starterPoints": 153.8
+        "starts": 11,
+        "starterPoints": 194.9
       },
       "seasonStats": {
-        "gp": 9,
-        "points": 153.8,
-        "fppg": 17.09,
+        "gp": 11,
+        "points": 194.9,
+        "fppg": 17.72,
         "nflStats": {
-          "rushAttempts": 155.0,
-          "rushYards": 576.0,
-          "rushTD": 10.0,
-          "receptions": 24.0,
-          "recYards": 162.0,
-          "recTD": 0
+          "rushAttempts": 177.0,
+          "rushYards": 692.0,
+          "rushTD": 11.0,
+          "receptions": 33.0,
+          "recYards": 267.0,
+          "recTD": 1.0
         },
         "participationComplete": true,
         "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
@@ -474,8 +474,8 @@
           "nflStats": {},
           "season": 2026,
           "week": 10,
-          "fantasyStatus": "live",
-          "status": "upcoming",
+          "fantasyStatus": "final",
+          "status": "final",
           "points": null,
           "nflTeam": "CHI",
           "nflOpponent": null,
@@ -494,28 +494,90 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 13.0,
+            "rushYards": 51.0,
+            "rushTD": 0,
+            "receptions": 2.0,
+            "recYards": 8.0,
+            "recTD": 1.0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 11,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 11.9,
           "nflTeam": "CHI",
           "nflOpponent": "NO",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 11,
+                "name": "Choose Olave",
+                "logo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg"
+              },
+              "slot": "RB",
+              "points": 11.9,
+              "nflTeam": "CHI",
+              "nflOpponent": "NO"
+            }
+          ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 9.0,
+            "rushYards": 65.0,
+            "rushTD": 1.0,
+            "receptions": 7.0,
+            "recYards": 97.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 12,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 29.2,
           "nflTeam": "CHI",
           "nflOpponent": "DET",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 11,
+                "name": "Choose Olave",
+                "logo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg"
+              },
+              "slot": "RB",
+              "points": 29.2,
+              "nflTeam": "CHI",
+              "nflOpponent": "DET"
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -527,7 +589,19 @@
           "points": null,
           "nflTeam": "CHI",
           "nflOpponent": "JAX",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 11,
+                "name": "Choose Olave",
+                "logo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg"
+              },
+              "slot": "RB",
+              "points": null,
+              "nflTeam": "CHI",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -607,7 +681,10 @@
             7,
             8,
             9,
-            10
+            10,
+            11,
+            12,
+            13
           ],
           "evidence": [
             "current_roster",
@@ -4826,15 +4903,15 @@
     }
   ],
   "career": {
-    "weeks": 94,
-    "points": 1196.2,
-    "average": 12.73,
+    "weeks": 96,
+    "points": 1237.3,
+    "average": 12.89,
     "high": {
       "season": 2026,
       "week": 1,
       "points": 32.4
     },
-    "starts": 60,
-    "starterPoints": 860.8
+    "starts": 62,
+    "starterPoints": 901.9
   }
 }

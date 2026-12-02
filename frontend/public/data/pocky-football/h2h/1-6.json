@@ -5,12 +5,34 @@
       "teamAId": 1,
       "teamBId": 6,
       "summary": {
-        "wins": 6,
+        "wins": 7,
         "losses": 5,
         "ties": 0,
-        "total": 11
+        "total": 12
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 10,
+          "teamAId": 1,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 1,
+            "name": "Brian's Original Fried Haddock",
+            "logo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "LOVE MEEEE",
+            "logo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp"
+          },
+          "teamAScore": 123.04,
+          "teamBScore": 111.28,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 1,
@@ -264,10 +286,10 @@
       ],
       "seasonSummaries": {
         "2026": {
-          "wins": 0,
+          "wins": 1,
           "losses": 1,
           "ties": 0,
-          "total": 1
+          "total": 2
         },
         "2025": {
           "wins": 1,
@@ -301,10 +323,10 @@
         }
       },
       "regularSummary": {
-        "wins": 5,
+        "wins": 6,
         "losses": 4,
         "ties": 0,
-        "total": 9
+        "total": 10
       },
       "playoffSummary": {
         "wins": 1,
@@ -318,11 +340,33 @@
       "teamBId": 1,
       "summary": {
         "wins": 5,
-        "losses": 6,
+        "losses": 7,
         "ties": 0,
-        "total": 11
+        "total": 12
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 10,
+          "teamAId": 6,
+          "teamBId": 1,
+          "teamA": {
+            "teamId": 6,
+            "name": "LOVE MEEEE",
+            "logo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp"
+          },
+          "teamB": {
+            "teamId": 1,
+            "name": "Brian's Original Fried Haddock",
+            "logo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp"
+          },
+          "teamAScore": 111.28,
+          "teamBScore": 123.04,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 1,
@@ -577,9 +621,9 @@
       "seasonSummaries": {
         "2026": {
           "wins": 1,
-          "losses": 0,
+          "losses": 1,
           "ties": 0,
-          "total": 1
+          "total": 2
         },
         "2025": {
           "wins": 1,
@@ -614,9 +658,9 @@
       },
       "regularSummary": {
         "wins": 4,
-        "losses": 5,
+        "losses": 6,
         "ties": 0,
-        "total": 9
+        "total": 10
       },
       "playoffSummary": {
         "wins": 1,
@@ -631,12 +675,78 @@
       "teamAId": 1,
       "teamBId": 6,
       "summary": {
-        "wins": 30,
-        "losses": 49,
+        "wins": 32,
+        "losses": 50,
         "ties": 0,
-        "total": 79
+        "total": 82
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 12,
+          "teamAId": 1,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 1,
+            "name": "Brian's Original Fried Haddock",
+            "logo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "LOVE MEEEE",
+            "logo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp"
+          },
+          "teamAScore": 133.34,
+          "teamBScore": 87.36,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "teamAId": 1,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 1,
+            "name": "Brian's Original Fried Haddock",
+            "logo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "LOVE MEEEE",
+            "logo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp"
+          },
+          "teamAScore": 90.06,
+          "teamBScore": 97.2,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "teamAId": 1,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 1,
+            "name": "Brian's Original Fried Haddock",
+            "logo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "LOVE MEEEE",
+            "logo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp"
+          },
+          "teamAScore": 123.04,
+          "teamBScore": 111.28,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 9,
@@ -2386,10 +2496,10 @@
       ],
       "seasonSummaries": {
         "2026": {
-          "wins": 4,
-          "losses": 5,
+          "wins": 6,
+          "losses": 6,
           "ties": 0,
-          "total": 9
+          "total": 12
         },
         "2025": {
           "wins": 4,
@@ -2427,12 +2537,78 @@
       "teamAId": 6,
       "teamBId": 1,
       "summary": {
-        "wins": 49,
-        "losses": 30,
+        "wins": 50,
+        "losses": 32,
         "ties": 0,
-        "total": 79
+        "total": 82
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 12,
+          "teamAId": 6,
+          "teamBId": 1,
+          "teamA": {
+            "teamId": 6,
+            "name": "LOVE MEEEE",
+            "logo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp"
+          },
+          "teamB": {
+            "teamId": 1,
+            "name": "Brian's Original Fried Haddock",
+            "logo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp"
+          },
+          "teamAScore": 87.36,
+          "teamBScore": 133.34,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "teamAId": 6,
+          "teamBId": 1,
+          "teamA": {
+            "teamId": 6,
+            "name": "LOVE MEEEE",
+            "logo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp"
+          },
+          "teamB": {
+            "teamId": 1,
+            "name": "Brian's Original Fried Haddock",
+            "logo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp"
+          },
+          "teamAScore": 97.2,
+          "teamBScore": 90.06,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "teamAId": 6,
+          "teamBId": 1,
+          "teamA": {
+            "teamId": 6,
+            "name": "LOVE MEEEE",
+            "logo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp"
+          },
+          "teamB": {
+            "teamId": 1,
+            "name": "Brian's Original Fried Haddock",
+            "logo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp"
+          },
+          "teamAScore": 111.28,
+          "teamBScore": 123.04,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 9,
@@ -4182,10 +4358,10 @@
       ],
       "seasonSummaries": {
         "2026": {
-          "wins": 5,
-          "losses": 4,
+          "wins": 6,
+          "losses": 6,
           "ties": 0,
-          "total": 9
+          "total": 12
         },
         "2025": {
           "wins": 10,

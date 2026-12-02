@@ -22,7 +22,7 @@
       "team": "CAR"
     }
   },
-  "metadataGeneratedAt": "2026-11-16T05:26:00.299966+00:00",
+  "metadataGeneratedAt": "2026-12-02T22:41:55.363960+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,25 +47,25 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 9,
-        "points": 131.0,
-        "average": 14.56,
+        "weeks": 11,
+        "points": 163.8,
+        "average": 14.89,
         "high": {
           "season": 2026,
           "week": 4,
           "points": 45.2
         },
-        "starts": 9,
-        "starterPoints": 131.0
+        "starts": 10,
+        "starterPoints": 150.1
       },
       "seasonStats": {
-        "gp": 8,
-        "points": 124.5,
-        "fppg": 15.56,
+        "gp": 10,
+        "points": 150.1,
+        "fppg": 15.01,
         "nflStats": {
-          "receptions": 49.0,
-          "recYards": 660.0,
-          "recTD": 3.0,
+          "receptions": 61.0,
+          "recYards": 808.0,
+          "recTD": 4.0,
           "rushYards": 0
         },
         "participationComplete": true,
@@ -464,7 +464,7 @@
           },
           "season": 2026,
           "week": 10,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 6.5,
           "nflTeam": "CAR",
@@ -484,28 +484,90 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 6.0,
+            "recYards": 71.0,
+            "recTD": 1.0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 11,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 19.1,
           "nflTeam": "CAR",
           "nflOpponent": "BAL",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Juwan's Team",
+                "logo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg"
+              },
+              "slot": "WR",
+              "points": 19.1,
+              "nflTeam": "CAR",
+              "nflOpponent": "BAL"
+            }
+          ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 6.0,
+            "recYards": 77.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 12,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 13.7,
           "nflTeam": "CAR",
           "nflOpponent": "TB",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Juwan's Team",
+                "logo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg"
+              },
+              "slot": "BE",
+              "points": 13.7,
+              "nflTeam": "CAR",
+              "nflOpponent": "TB"
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -517,7 +579,19 @@
           "points": null,
           "nflTeam": "CAR",
           "nflOpponent": "MIN",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Juwan's Team",
+                "logo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg"
+              },
+              "slot": "BE",
+              "points": null,
+              "nflTeam": "CAR",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -588,7 +662,10 @@
             "logo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg"
           },
           "weeks": [
-            10
+            10,
+            11,
+            12,
+            13
           ],
           "evidence": [
             "current_roster",
@@ -1505,15 +1582,15 @@
     }
   ],
   "career": {
-    "weeks": 26,
-    "points": 342.4,
-    "average": 13.17,
+    "weeks": 28,
+    "points": 375.2,
+    "average": 13.4,
     "high": {
       "season": 2026,
       "week": 4,
       "points": 45.2
     },
-    "starts": 19,
-    "starterPoints": 271.0
+    "starts": 20,
+    "starterPoints": 290.1
   }
 }

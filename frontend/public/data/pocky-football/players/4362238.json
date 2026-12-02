@@ -22,7 +22,7 @@
       "team": "CIN"
     }
   },
-  "metadataGeneratedAt": "2026-11-16T05:26:00.299966+00:00",
+  "metadataGeneratedAt": "2026-12-02T22:41:55.363960+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,27 +55,27 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 9,
-        "points": 129.7,
-        "average": 14.41,
+        "weeks": 11,
+        "points": 142.3,
+        "average": 12.94,
         "high": {
           "season": 2026,
           "week": 10,
           "points": 28.3
         },
-        "starts": 8,
-        "starterPoints": 119.2
+        "starts": 10,
+        "starterPoints": 131.8
       },
       "seasonStats": {
-        "gp": 7,
-        "points": 90.9,
-        "fppg": 12.99,
+        "gp": 10,
+        "points": 131.8,
+        "fppg": 13.18,
         "nflStats": {
-          "rushAttempts": 113.0,
-          "rushYards": 441.0,
+          "rushAttempts": 131.0,
+          "rushYards": 474.0,
           "rushTD": 1.0,
-          "receptions": 47.0,
-          "recYards": 246.0,
+          "receptions": 53.0,
+          "recYards": 279.0,
           "recTD": 2.0
         },
         "participationComplete": true,
@@ -474,7 +474,7 @@
           },
           "season": 2026,
           "week": 10,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 28.3,
           "nflTeam": "CIN",
@@ -494,28 +494,90 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 6.0,
+            "rushYards": 6.0,
+            "rushTD": 0,
+            "receptions": 5.0,
+            "recYards": 30.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 11,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 8.6,
           "nflTeam": "CIN",
           "nflOpponent": "WSH",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Juwan's Team",
+                "logo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg"
+              },
+              "slot": "RB",
+              "points": 8.6,
+              "nflTeam": "CIN",
+              "nflOpponent": "WSH"
+            }
+          ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 12.0,
+            "rushYards": 27.0,
+            "rushTD": 0,
+            "receptions": 1.0,
+            "recYards": 3.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 12,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 4.0,
           "nflTeam": "CIN",
           "nflOpponent": "NO",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Juwan's Team",
+                "logo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg"
+              },
+              "slot": "RB",
+              "points": 4.0,
+              "nflTeam": "CIN",
+              "nflOpponent": "NO"
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -527,7 +589,19 @@
           "points": null,
           "nflTeam": "CIN",
           "nflOpponent": "CLE",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Juwan's Team",
+                "logo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg"
+              },
+              "slot": "BE",
+              "points": null,
+              "nflTeam": "CIN",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -607,7 +681,10 @@
             7,
             8,
             9,
-            10
+            10,
+            11,
+            12,
+            13
           ],
           "evidence": [
             "current_roster",
@@ -2318,15 +2395,15 @@
     }
   ],
   "career": {
-    "weeks": 43,
-    "points": 667.3,
-    "average": 15.52,
+    "weeks": 45,
+    "points": 679.9,
+    "average": 15.11,
     "high": {
       "season": 2025,
       "week": 16,
       "points": 32.9
     },
-    "starts": 29,
-    "starterPoints": 508.2
+    "starts": 31,
+    "starterPoints": 520.8
   }
 }

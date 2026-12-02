@@ -22,7 +22,7 @@
       "team": "KC"
     }
   },
-  "metadataGeneratedAt": "2026-11-16T05:26:00.299966+00:00",
+  "metadataGeneratedAt": "2026-12-02T22:41:55.363960+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -51,26 +51,26 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 9,
-        "points": 177.4,
-        "average": 19.71,
+        "weeks": 11,
+        "points": 209.52,
+        "average": 19.05,
         "high": {
           "season": 2026,
           "week": 10,
           "points": 35.42
         },
-        "starts": 9,
-        "starterPoints": 177.4
+        "starts": 11,
+        "starterPoints": 209.52
       },
       "seasonStats": {
-        "gp": 8,
-        "points": 141.98,
-        "fppg": 17.75,
+        "gp": 11,
+        "points": 209.52,
+        "fppg": 19.05,
         "nflStats": {
-          "passYards": 2385.0,
-          "passTD": 19.0,
+          "passYards": 2883.0,
+          "passTD": 22.0,
           "interceptions": 4.0,
-          "rushYards": 100.0,
+          "rushYards": 102.0,
           "rushTD": 1.0
         },
         "participationComplete": true,
@@ -469,7 +469,7 @@
           },
           "season": 2026,
           "week": 10,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 35.42,
           "nflTeam": "KC",
@@ -489,28 +489,90 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 39.0,
+            "passYards": 324.0,
+            "passTD": 3.0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 11,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 24.96,
           "nflTeam": "KC",
           "nflOpponent": "ARI",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 12,
+                "name": "semanto gay and kissed allen ",
+                "logo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp"
+              },
+              "slot": "QB",
+              "points": 24.96,
+              "nflTeam": "KC",
+              "nflOpponent": "ARI"
+            }
+          ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 29.0,
+            "passYards": 174.0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 3.0,
+            "rushYards": 2.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 12,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 7.16,
           "nflTeam": "KC",
           "nflOpponent": "BUF",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 12,
+                "name": "semanto gay and kissed allen ",
+                "logo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp"
+              },
+              "slot": "QB",
+              "points": 7.16,
+              "nflTeam": "KC",
+              "nflOpponent": "BUF"
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -522,7 +584,19 @@
           "points": null,
           "nflTeam": "KC",
           "nflOpponent": "LAR",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 12,
+                "name": "semanto gay and kissed allen ",
+                "logo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp"
+              },
+              "slot": "QB",
+              "points": null,
+              "nflTeam": "KC",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -602,7 +676,10 @@
             7,
             8,
             9,
-            10
+            10,
+            11,
+            12,
+            13
           ],
           "evidence": [
             "current_roster",
@@ -4816,15 +4893,15 @@
     }
   ],
   "career": {
-    "weeks": 94,
-    "points": 1805.38,
-    "average": 19.21,
+    "weeks": 96,
+    "points": 1837.5,
+    "average": 19.14,
     "high": {
       "season": 2021,
       "week": 10,
       "points": 36.24
     },
-    "starts": 85,
-    "starterPoints": 1735.5
+    "starts": 87,
+    "starterPoints": 1767.62
   }
 }

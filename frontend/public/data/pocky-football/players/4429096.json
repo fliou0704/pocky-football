@@ -22,7 +22,7 @@
       "team": "LA"
     }
   },
-  "metadataGeneratedAt": "2026-11-16T05:26:00.299966+00:00",
+  "metadataGeneratedAt": "2026-12-02T22:41:55.363960+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,27 +55,27 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 10,
-        "points": 115.5,
-        "average": 11.55,
+        "weeks": 11,
+        "points": 144.0,
+        "average": 13.09,
         "high": {
           "season": 2026,
-          "week": 10,
-          "points": 20.9
+          "week": 12,
+          "points": 28.5
         },
-        "starts": 3,
-        "starterPoints": 46.0
+        "starts": 4,
+        "starterPoints": 74.5
       },
       "seasonStats": {
-        "gp": 2,
-        "points": 25.1,
-        "fppg": 12.55,
+        "gp": 4,
+        "points": 74.5,
+        "fppg": 18.62,
         "nflStats": {
-          "rushAttempts": 103.0,
-          "rushYards": 547.0,
-          "rushTD": 5.0,
-          "receptions": 13.0,
-          "recYards": 118.0,
+          "rushAttempts": 135.0,
+          "rushYards": 731.0,
+          "rushTD": 6.0,
+          "receptions": 15.0,
+          "recYards": 139.0,
           "recTD": 1.0
         },
         "participationComplete": true,
@@ -493,7 +493,7 @@
           },
           "season": 2026,
           "week": 10,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 20.9,
           "nflTeam": "LAR",
@@ -517,24 +517,67 @@
           "nflStats": {},
           "season": 2026,
           "week": 11,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
+          "fantasyStatus": "final",
+          "status": "final",
           "points": null,
           "nflTeam": "LAR",
           "nflOpponent": null,
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 1,
+                "name": "Brian's Original Fried Haddock",
+                "logo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp"
+              },
+              "slot": "BE",
+              "points": null,
+              "nflTeam": "LAR",
+              "nflOpponent": null
+            }
+          ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 32.0,
+            "rushYards": 184.0,
+            "rushTD": 1.0,
+            "receptions": 2.0,
+            "recYards": 21.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 12,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 28.5,
           "nflTeam": "LAR",
           "nflOpponent": "GB",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 1,
+                "name": "Brian's Original Fried Haddock",
+                "logo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp"
+              },
+              "slot": "RB",
+              "points": 28.5,
+              "nflTeam": "LAR",
+              "nflOpponent": "GB"
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -546,7 +589,19 @@
           "points": null,
           "nflTeam": "LAR",
           "nflOpponent": "KC",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 1,
+                "name": "Brian's Original Fried Haddock",
+                "logo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp"
+              },
+              "slot": "RB",
+              "points": null,
+              "nflTeam": "LAR",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -626,7 +681,10 @@
             7,
             8,
             9,
-            10
+            10,
+            11,
+            12,
+            13
           ],
           "evidence": [
             "current_roster",
@@ -1958,15 +2016,15 @@
     }
   ],
   "career": {
-    "weeks": 44,
-    "points": 271.2,
-    "average": 6.16,
+    "weeks": 45,
+    "points": 299.7,
+    "average": 6.66,
     "high": {
-      "season": 2025,
-      "week": 14,
-      "points": 26.1
+      "season": 2026,
+      "week": 12,
+      "points": 28.5
     },
-    "starts": 3,
-    "starterPoints": 46.0
+    "starts": 4,
+    "starterPoints": 74.5
   }
 }

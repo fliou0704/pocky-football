@@ -22,7 +22,7 @@
       "team": "BAL"
     }
   },
-  "metadataGeneratedAt": "2026-11-16T05:26:00.299966+00:00",
+  "metadataGeneratedAt": "2026-12-02T22:41:55.363960+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -43,21 +43,21 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 9,
+        "weeks": 12,
         "points": 66.0,
-        "average": 7.33,
+        "average": 5.5,
         "high": {
           "season": 2026,
           "week": 1,
           "points": 14.0
         },
-        "starts": 4,
+        "starts": 7,
         "starterPoints": 13.0
       },
       "seasonStats": {
-        "gp": 4,
+        "gp": 7,
         "points": 13.0,
-        "fppg": 3.25,
+        "fppg": 1.86,
         "nflStats": {
           "fgMade": 13.0,
           "fgAttempts": 17.0,
@@ -395,15 +395,144 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "did_not_play",
+          "nflStats": {
+            "passAttempts": null,
+            "passYards": null,
+            "passTD": null,
+            "interceptions": null,
+            "rushAttempts": null,
+            "rushYards": null,
+            "rushTD": null,
+            "receptions": null,
+            "recYards": null,
+            "recTD": null,
+            "fgMade": null,
+            "fgAttempts": null,
+            "extraPoints": null,
+            "sacks": null,
+            "defInterceptions": null,
+            "fumbleRecoveries": null,
+            "defTD": null,
+            "pointsAllowed": null
+          },
           "season": 2026,
           "week": 10,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 0.0,
+          "nflTeam": "BAL",
+          "nflOpponent": "LAC",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 16,
+                "name": "Eat the Booty Like Groceries",
+                "logo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp"
+              },
+              "slot": "K",
+              "points": 0.0,
+              "nflTeam": "BAL",
+              "nflOpponent": "LAC"
+            }
+          ]
+        },
+        {
+          "gameState": "did_not_play",
+          "nflStats": {
+            "passAttempts": null,
+            "passYards": null,
+            "passTD": null,
+            "interceptions": null,
+            "rushAttempts": null,
+            "rushYards": null,
+            "rushTD": null,
+            "receptions": null,
+            "recYards": null,
+            "recTD": null,
+            "fgMade": null,
+            "fgAttempts": null,
+            "extraPoints": null,
+            "sacks": null,
+            "defInterceptions": null,
+            "fumbleRecoveries": null,
+            "defTD": null,
+            "pointsAllowed": null
+          },
+          "season": 2026,
+          "week": 11,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 0.0,
+          "nflTeam": "BAL",
+          "nflOpponent": "CAR",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 16,
+                "name": "Eat the Booty Like Groceries",
+                "logo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp"
+              },
+              "slot": "K",
+              "points": 0.0,
+              "nflTeam": "BAL",
+              "nflOpponent": "CAR"
+            }
+          ]
+        },
+        {
+          "gameState": "did_not_play",
+          "nflStats": {
+            "passAttempts": null,
+            "passYards": null,
+            "passTD": null,
+            "interceptions": null,
+            "rushAttempts": null,
+            "rushYards": null,
+            "rushTD": null,
+            "receptions": null,
+            "recYards": null,
+            "recTD": null,
+            "fgMade": null,
+            "fgAttempts": null,
+            "extraPoints": null,
+            "sacks": null,
+            "defInterceptions": null,
+            "fumbleRecoveries": null,
+            "defTD": null,
+            "pointsAllowed": null
+          },
+          "season": 2026,
+          "week": 12,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 0.0,
+          "nflTeam": "BAL",
+          "nflOpponent": "HOU",
+          "rosters": [
+            {
+              "team": {
+                "teamId": 16,
+                "name": "Eat the Booty Like Groceries",
+                "logo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp"
+              },
+              "slot": "K",
+              "points": 0.0,
+              "nflTeam": "BAL",
+              "nflOpponent": "HOU"
+            }
+          ]
+        },
+        {
+          "gameState": "bye",
+          "nflStats": {},
+          "season": 2026,
+          "week": 13,
+          "fantasyStatus": "upcoming",
           "status": "upcoming",
           "points": null,
           "nflTeam": "BAL",
-          "nflOpponent": "LAC",
+          "nflOpponent": null,
           "rosters": [
             {
               "team": {
@@ -417,42 +546,6 @@
               "nflOpponent": null
             }
           ]
-        },
-        {
-          "gameState": "upcoming",
-          "nflStats": {},
-          "season": 2026,
-          "week": 11,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
-          "nflTeam": "BAL",
-          "nflOpponent": "CAR",
-          "rosters": []
-        },
-        {
-          "gameState": "upcoming",
-          "nflStats": {},
-          "season": 2026,
-          "week": 12,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
-          "nflTeam": "BAL",
-          "nflOpponent": "HOU",
-          "rosters": []
-        },
-        {
-          "gameState": "bye",
-          "nflStats": {},
-          "season": 2026,
-          "week": 13,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
-          "nflTeam": "BAL",
-          "nflOpponent": null,
-          "rosters": []
         },
         {
           "gameState": "upcoming",
@@ -527,7 +620,10 @@
             7,
             8,
             9,
-            10
+            10,
+            11,
+            12,
+            13
           ],
           "evidence": [
             "current_roster",
@@ -1347,15 +1443,15 @@
     }
   ],
   "career": {
-    "weeks": 26,
+    "weeks": 29,
     "points": 206.0,
-    "average": 7.92,
+    "average": 7.1,
     "high": {
       "season": 2026,
       "week": 1,
       "points": 14.0
     },
-    "starts": 13,
+    "starts": 16,
     "starterPoints": 87.0
   }
 }

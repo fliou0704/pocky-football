@@ -22,7 +22,7 @@
       "team": "DEN"
     }
   },
-  "metadataGeneratedAt": "2026-11-16T05:26:00.299966+00:00",
+  "metadataGeneratedAt": "2026-12-02T22:41:55.363960+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -51,26 +51,26 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 9,
-        "points": 130.8,
-        "average": 14.53,
+        "weeks": 11,
+        "points": 143.76,
+        "average": 13.07,
         "high": {
           "season": 2026,
           "week": 7,
           "points": 26.18
         },
-        "starts": 1,
-        "starterPoints": 15.68
+        "starts": 3,
+        "starterPoints": 28.64
       },
       "seasonStats": {
-        "gp": 1,
-        "points": 15.68,
-        "fppg": 15.68,
+        "gp": 3,
+        "points": 28.64,
+        "fppg": 9.55,
         "nflStats": {
-          "passYards": 1730.0,
-          "passTD": 11.0,
-          "interceptions": 4.0,
-          "rushYards": 116.0,
+          "passYards": 2124.0,
+          "passTD": 12.0,
+          "interceptions": 7.0,
+          "rushYards": 128.0,
           "rushTD": 2.0
         },
         "participationComplete": true,
@@ -469,8 +469,8 @@
           "nflStats": {},
           "season": 2026,
           "week": 10,
-          "fantasyStatus": "live",
-          "status": "upcoming",
+          "fantasyStatus": "final",
+          "status": "final",
           "points": null,
           "nflTeam": "DEN",
           "nflOpponent": null,
@@ -489,28 +489,90 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 35.0,
+            "passYards": 225.0,
+            "passTD": 1.0,
+            "interceptions": 1.0,
+            "rushAttempts": 6.0,
+            "rushYards": 5.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 11,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 11.5,
           "nflTeam": "DEN",
           "nflOpponent": "LV",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 6,
+                "name": "LOVE MEEEE",
+                "logo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp"
+              },
+              "slot": "QB",
+              "points": 11.5,
+              "nflTeam": "DEN",
+              "nflOpponent": "LV"
+            }
+          ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 40.0,
+            "passYards": 169.0,
+            "passTD": 0,
+            "interceptions": 2.0,
+            "rushAttempts": 1.0,
+            "rushYards": 7.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 12,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 1.46,
           "nflTeam": "DEN",
           "nflOpponent": "PIT",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 6,
+                "name": "LOVE MEEEE",
+                "logo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp"
+              },
+              "slot": "QB",
+              "points": 1.46,
+              "nflTeam": "DEN",
+              "nflOpponent": "PIT"
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -522,7 +584,19 @@
           "points": null,
           "nflTeam": "DEN",
           "nflOpponent": "MIA",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 6,
+                "name": "LOVE MEEEE",
+                "logo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp"
+              },
+              "slot": "BE",
+              "points": null,
+              "nflTeam": "DEN",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -594,7 +668,10 @@
           },
           "weeks": [
             9,
-            10
+            10,
+            11,
+            12,
+            13
           ],
           "evidence": [
             "current_roster",
@@ -2232,15 +2309,15 @@
     }
   ],
   "career": {
-    "weeks": 43,
-    "points": 752.84,
-    "average": 17.51,
+    "weeks": 45,
+    "points": 765.8,
+    "average": 17.02,
     "high": {
       "season": 2025,
       "week": 7,
       "points": 39.96
     },
-    "starts": 9,
-    "starterPoints": 141.82
+    "starts": 11,
+    "starterPoints": 154.78
   }
 }

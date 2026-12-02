@@ -8,7 +8,7 @@
     "nflTeam": "PIT",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png"
   },
-  "metadataGeneratedAt": "2026-11-16T05:26:00.299966+00:00",
+  "metadataGeneratedAt": "2026-12-02T22:41:55.363960+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -37,13 +37,13 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 9,
-        "points": 66.0,
-        "average": 7.33,
+        "weeks": 11,
+        "points": 99.0,
+        "average": 9.0,
         "high": {
           "season": 2026,
-          "week": 1,
-          "points": 19.0
+          "week": 12,
+          "points": 26.0
         },
         "starts": 8,
         "starterPoints": 73.0
@@ -53,11 +53,11 @@
         "points": 73.0,
         "fppg": 9.12,
         "nflStats": {
-          "sacks": 27.0,
-          "defInterceptions": 7.0,
-          "fumbleRecoveries": 6.0,
-          "defTD": 1.0,
-          "pointsAllowed": 176.0
+          "sacks": 32.0,
+          "defInterceptions": 9.0,
+          "fumbleRecoveries": 8.0,
+          "defTD": 3.0,
+          "pointsAllowed": 198.0
         },
         "participationComplete": true,
         "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
@@ -455,7 +455,7 @@
           },
           "season": 2026,
           "week": 10,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": -7.0,
           "nflTeam": "PIT",
@@ -475,28 +475,90 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 3.0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 1.0,
+            "defTD": 0,
+            "pointsAllowed": 19.0
+          },
           "season": 2026,
           "week": 11,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 7.0,
           "nflTeam": "PIT",
           "nflOpponent": "PHI",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 13,
+                "name": "The Trenches PerryG",
+                "logo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+              },
+              "slot": "BE",
+              "points": 7.0,
+              "nflTeam": "PIT",
+              "nflOpponent": "PHI"
+            }
+          ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 2.0,
+            "defInterceptions": 2.0,
+            "fumbleRecoveries": 1.0,
+            "defTD": 2.0,
+            "pointsAllowed": 3.0
+          },
           "season": 2026,
           "week": 12,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 26.0,
           "nflTeam": "PIT",
           "nflOpponent": "DEN",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 13,
+                "name": "The Trenches PerryG",
+                "logo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+              },
+              "slot": "BE",
+              "points": 26.0,
+              "nflTeam": "PIT",
+              "nflOpponent": "DEN"
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -508,7 +570,19 @@
           "points": null,
           "nflTeam": "PIT",
           "nflOpponent": "HOU",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 13,
+                "name": "The Trenches PerryG",
+                "logo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+              },
+              "slot": "BE",
+              "points": null,
+              "nflTeam": "PIT",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -588,7 +662,10 @@
             7,
             8,
             9,
-            10
+            10,
+            11,
+            12,
+            13
           ],
           "evidence": [
             "current_roster",
@@ -4583,13 +4660,13 @@
     }
   ],
   "career": {
-    "weeks": 94,
-    "points": 628.0,
-    "average": 6.68,
+    "weeks": 96,
+    "points": 661.0,
+    "average": 6.89,
     "high": {
-      "season": 2023,
-      "week": 2,
-      "points": 23.0
+      "season": 2026,
+      "week": 12,
+      "points": 26.0
     },
     "starts": 56,
     "starterPoints": 406.0

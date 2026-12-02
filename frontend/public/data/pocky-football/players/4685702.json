@@ -22,7 +22,7 @@
       "team": "CLE"
     }
   },
-  "metadataGeneratedAt": "2026-11-16T05:26:00.299966+00:00",
+  "metadataGeneratedAt": "2026-12-02T22:41:55.363960+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,27 +55,27 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 10,
-        "points": 108.2,
-        "average": 10.82,
+        "weeks": 11,
+        "points": 116.8,
+        "average": 10.62,
         "high": {
           "season": 2026,
           "week": 7,
           "points": 23.4
         },
-        "starts": 10,
-        "starterPoints": 108.2
+        "starts": 11,
+        "starterPoints": 116.8
       },
       "seasonStats": {
-        "gp": 9,
-        "points": 92.1,
-        "fppg": 10.23,
+        "gp": 11,
+        "points": 116.8,
+        "fppg": 10.62,
         "nflStats": {
-          "rushAttempts": 126.0,
-          "rushYards": 423.0,
+          "rushAttempts": 138.0,
+          "rushYards": 465.0,
           "rushTD": 4.0,
-          "receptions": 25.0,
-          "recYards": 169.0,
+          "receptions": 27.0,
+          "recYards": 193.0,
           "recTD": 0
         },
         "participationComplete": true,
@@ -493,7 +493,7 @@
           },
           "season": 2026,
           "week": 10,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 16.1,
           "nflTeam": "CLE",
@@ -517,24 +517,67 @@
           "nflStats": {},
           "season": 2026,
           "week": 11,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
+          "fantasyStatus": "final",
+          "status": "final",
           "points": null,
           "nflTeam": "CLE",
           "nflOpponent": null,
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 13,
+                "name": "The Trenches PerryG",
+                "logo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+              },
+              "slot": "BE",
+              "points": null,
+              "nflTeam": "CLE",
+              "nflOpponent": null
+            }
+          ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 12.0,
+            "rushYards": 42.0,
+            "rushTD": 0,
+            "receptions": 2.0,
+            "recYards": 24.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 12,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 8.6,
           "nflTeam": "CLE",
           "nflOpponent": "LV",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 13,
+                "name": "The Trenches PerryG",
+                "logo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+              },
+              "slot": "RB",
+              "points": 8.6,
+              "nflTeam": "CLE",
+              "nflOpponent": "LV"
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -546,7 +589,19 @@
           "points": null,
           "nflTeam": "CLE",
           "nflOpponent": "CIN",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 13,
+                "name": "The Trenches PerryG",
+                "logo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+              },
+              "slot": "RB",
+              "points": null,
+              "nflTeam": "CLE",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -626,7 +681,10 @@
             7,
             8,
             9,
-            10
+            10,
+            11,
+            12,
+            13
           ],
           "evidence": [
             "current_roster",
@@ -1490,15 +1548,15 @@
     }
   ],
   "career": {
-    "weeks": 27,
-    "points": 278.0,
-    "average": 10.3,
+    "weeks": 28,
+    "points": 286.6,
+    "average": 10.24,
     "high": {
       "season": 2025,
       "week": 7,
       "points": 26.4
     },
-    "starts": 24,
-    "starterPoints": 267.9
+    "starts": 25,
+    "starterPoints": 276.5
   }
 }

@@ -6,11 +6,33 @@
       "teamBId": 11,
       "summary": {
         "wins": 4,
-        "losses": 7,
+        "losses": 8,
         "ties": 0,
-        "total": 11
+        "total": 12
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 11,
+          "teamAId": 1,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 1,
+            "name": "Brian's Original Fried Haddock",
+            "logo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Choose Olave",
+            "logo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg"
+          },
+          "teamAScore": 90.06,
+          "teamBScore": 118.56,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 2,
@@ -265,9 +287,9 @@
       "seasonSummaries": {
         "2026": {
           "wins": 0,
-          "losses": 1,
+          "losses": 2,
           "ties": 0,
-          "total": 1
+          "total": 2
         },
         "2025": {
           "wins": 1,
@@ -302,9 +324,9 @@
       },
       "regularSummary": {
         "wins": 3,
-        "losses": 7,
+        "losses": 8,
         "ties": 0,
-        "total": 10
+        "total": 11
       },
       "playoffSummary": {
         "wins": 1,
@@ -317,12 +339,34 @@
       "teamAId": 11,
       "teamBId": 1,
       "summary": {
-        "wins": 7,
+        "wins": 8,
         "losses": 4,
         "ties": 0,
-        "total": 11
+        "total": 12
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 11,
+          "teamAId": 11,
+          "teamBId": 1,
+          "teamA": {
+            "teamId": 11,
+            "name": "Choose Olave",
+            "logo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg"
+          },
+          "teamB": {
+            "teamId": 1,
+            "name": "Brian's Original Fried Haddock",
+            "logo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp"
+          },
+          "teamAScore": 118.56,
+          "teamBScore": 90.06,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 2,
@@ -576,10 +620,10 @@
       ],
       "seasonSummaries": {
         "2026": {
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
           "ties": 0,
-          "total": 1
+          "total": 2
         },
         "2025": {
           "wins": 1,
@@ -613,10 +657,10 @@
         }
       },
       "regularSummary": {
-        "wins": 7,
+        "wins": 8,
         "losses": 3,
         "ties": 0,
-        "total": 10
+        "total": 11
       },
       "playoffSummary": {
         "wins": 0,
@@ -631,12 +675,78 @@
       "teamAId": 1,
       "teamBId": 11,
       "summary": {
-        "wins": 28,
-        "losses": 51,
+        "wins": 29,
+        "losses": 53,
         "ties": 0,
-        "total": 79
+        "total": 82
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 12,
+          "teamAId": 1,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 1,
+            "name": "Brian's Original Fried Haddock",
+            "logo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Choose Olave",
+            "logo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg"
+          },
+          "teamAScore": 133.34,
+          "teamBScore": 133.9,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "teamAId": 1,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 1,
+            "name": "Brian's Original Fried Haddock",
+            "logo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Choose Olave",
+            "logo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg"
+          },
+          "teamAScore": 90.06,
+          "teamBScore": 118.56,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "teamAId": 1,
+          "teamBId": 11,
+          "teamA": {
+            "teamId": 1,
+            "name": "Brian's Original Fried Haddock",
+            "logo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp"
+          },
+          "teamB": {
+            "teamId": 11,
+            "name": "Choose Olave",
+            "logo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg"
+          },
+          "teamAScore": 123.04,
+          "teamBScore": 95.06,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
         {
           "season": 2026,
           "week": 9,
@@ -2386,10 +2496,10 @@
       ],
       "seasonSummaries": {
         "2026": {
-          "wins": 3,
-          "losses": 6,
+          "wins": 4,
+          "losses": 8,
           "ties": 0,
-          "total": 9
+          "total": 12
         },
         "2025": {
           "wins": 4,
@@ -2427,12 +2537,78 @@
       "teamAId": 11,
       "teamBId": 1,
       "summary": {
-        "wins": 51,
-        "losses": 28,
+        "wins": 53,
+        "losses": 29,
         "ties": 0,
-        "total": 79
+        "total": 82
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 12,
+          "teamAId": 11,
+          "teamBId": 1,
+          "teamA": {
+            "teamId": 11,
+            "name": "Choose Olave",
+            "logo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg"
+          },
+          "teamB": {
+            "teamId": 1,
+            "name": "Brian's Original Fried Haddock",
+            "logo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp"
+          },
+          "teamAScore": 133.9,
+          "teamBScore": 133.34,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "teamAId": 11,
+          "teamBId": 1,
+          "teamA": {
+            "teamId": 11,
+            "name": "Choose Olave",
+            "logo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg"
+          },
+          "teamB": {
+            "teamId": 1,
+            "name": "Brian's Original Fried Haddock",
+            "logo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp"
+          },
+          "teamAScore": 118.56,
+          "teamBScore": 90.06,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": true
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "teamAId": 11,
+          "teamBId": 1,
+          "teamA": {
+            "teamId": 11,
+            "name": "Choose Olave",
+            "logo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg"
+          },
+          "teamB": {
+            "teamId": 1,
+            "name": "Brian's Original Fried Haddock",
+            "logo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp"
+          },
+          "teamAScore": 95.06,
+          "teamBScore": 123.04,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
         {
           "season": 2026,
           "week": 9,
@@ -4182,10 +4358,10 @@
       ],
       "seasonSummaries": {
         "2026": {
-          "wins": 6,
-          "losses": 3,
+          "wins": 8,
+          "losses": 4,
           "ties": 0,
-          "total": 9
+          "total": 12
         },
         "2025": {
           "wins": 10,

@@ -22,7 +22,7 @@
       "team": "CAR"
     }
   },
-  "metadataGeneratedAt": "2026-11-16T05:26:00.299966+00:00",
+  "metadataGeneratedAt": "2026-12-02T22:41:55.363960+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,27 +55,27 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 9,
-        "points": 180.8,
-        "average": 20.09,
+        "weeks": 11,
+        "points": 250.8,
+        "average": 22.8,
         "high": {
           "season": 2026,
-          "week": 10,
-          "points": 34.2
+          "week": 12,
+          "points": 44.0
         },
-        "starts": 8,
-        "starterPoints": 157.1
+        "starts": 10,
+        "starterPoints": 227.1
       },
       "seasonStats": {
-        "gp": 7,
-        "points": 122.9,
-        "fppg": 17.56,
+        "gp": 10,
+        "points": 227.1,
+        "fppg": 22.71,
         "nflStats": {
-          "rushAttempts": 161.0,
-          "rushYards": 711.0,
-          "rushTD": 7.0,
-          "receptions": 31.0,
-          "recYards": 247.0,
+          "rushAttempts": 213.0,
+          "rushYards": 1029.0,
+          "rushTD": 12.0,
+          "receptions": 35.0,
+          "recYards": 269.0,
           "recTD": 2.0
         },
         "participationComplete": true,
@@ -474,7 +474,7 @@
           },
           "season": 2026,
           "week": 10,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 34.2,
           "nflTeam": "CAR",
@@ -494,28 +494,90 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 27.0,
+            "rushYards": 120.0,
+            "rushTD": 2.0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 11,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 26.0,
           "nflTeam": "CAR",
           "nflOpponent": "BAL",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 15,
+                "name": "Gibb me dak",
+                "logo": "data/pocky-football/team-logos/6b6c4939f9e8ccf128fdc02b01b352c60b9ef0e94c3736c7dc5faf96ffa2b6d5.webp"
+              },
+              "slot": "RB",
+              "points": 26.0,
+              "nflTeam": "CAR",
+              "nflOpponent": "BAL"
+            }
+          ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 25.0,
+            "rushYards": 198.0,
+            "rushTD": 3.0,
+            "receptions": 4.0,
+            "recYards": 22.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 12,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 44.0,
           "nflTeam": "CAR",
           "nflOpponent": "TB",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 15,
+                "name": "Gibb me dak",
+                "logo": "data/pocky-football/team-logos/6b6c4939f9e8ccf128fdc02b01b352c60b9ef0e94c3736c7dc5faf96ffa2b6d5.webp"
+              },
+              "slot": "RB",
+              "points": 44.0,
+              "nflTeam": "CAR",
+              "nflOpponent": "TB"
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -527,7 +589,19 @@
           "points": null,
           "nflTeam": "CAR",
           "nflOpponent": "MIN",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 15,
+                "name": "Gibb me dak",
+                "logo": "data/pocky-football/team-logos/6b6c4939f9e8ccf128fdc02b01b352c60b9ef0e94c3736c7dc5faf96ffa2b6d5.webp"
+              },
+              "slot": "RB",
+              "points": null,
+              "nflTeam": "CAR",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -607,7 +681,10 @@
             7,
             8,
             9,
-            10
+            10,
+            11,
+            12,
+            13
           ],
           "evidence": [
             "current_roster",
@@ -4659,15 +4736,15 @@
     }
   ],
   "career": {
-    "weeks": 94,
-    "points": 955.6,
-    "average": 10.17,
+    "weeks": 96,
+    "points": 1025.6,
+    "average": 10.68,
     "high": {
       "season": 2026,
-      "week": 10,
-      "points": 34.2
+      "week": 12,
+      "points": 44.0
     },
-    "starts": 38,
-    "starterPoints": 574.8
+    "starts": 40,
+    "starterPoints": 644.8
   }
 }

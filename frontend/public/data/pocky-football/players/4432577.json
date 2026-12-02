@@ -22,7 +22,7 @@
       "team": "HOU"
     }
   },
-  "metadataGeneratedAt": "2026-11-16T05:26:00.299966+00:00",
+  "metadataGeneratedAt": "2026-12-02T22:41:55.363960+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -51,26 +51,26 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 9,
-        "points": 184.48,
-        "average": 20.5,
+        "weeks": 11,
+        "points": 229.48,
+        "average": 20.86,
         "high": {
           "season": 2026,
           "week": 9,
           "points": 35.36
         },
-        "starts": 3,
-        "starterPoints": 72.32
+        "starts": 5,
+        "starterPoints": 117.32
       },
       "seasonStats": {
-        "gp": 2,
-        "points": 51.88,
-        "fppg": 25.94,
+        "gp": 5,
+        "points": 117.32,
+        "fppg": 23.46,
         "nflStats": {
-          "passYards": 2462.0,
-          "passTD": 19.0,
-          "interceptions": 3.0,
-          "rushYards": 120.0,
+          "passYards": 3002.0,
+          "passTD": 24.0,
+          "interceptions": 4.0,
+          "rushYards": 174.0,
           "rushTD": 1.0
         },
         "participationComplete": true,
@@ -397,7 +397,7 @@
           },
           "season": 2026,
           "week": 10,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 20.44,
           "nflTeam": "HOU",
@@ -417,28 +417,90 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 27.0,
+            "passYards": 194.0,
+            "passTD": 3.0,
+            "interceptions": 1.0,
+            "rushAttempts": 6.0,
+            "rushYards": 27.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 11,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 20.46,
           "nflTeam": "HOU",
           "nflOpponent": "IND",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 1,
+                "name": "Brian's Original Fried Haddock",
+                "logo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp"
+              },
+              "slot": "QB",
+              "points": 20.46,
+              "nflTeam": "HOU",
+              "nflOpponent": "IND"
+            }
+          ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 42.0,
+            "passYards": 346.0,
+            "passTD": 2.0,
+            "interceptions": 0,
+            "rushAttempts": 5.0,
+            "rushYards": 27.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 12,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 24.54,
           "nflTeam": "HOU",
           "nflOpponent": "BAL",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 1,
+                "name": "Brian's Original Fried Haddock",
+                "logo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp"
+              },
+              "slot": "QB",
+              "points": 24.54,
+              "nflTeam": "HOU",
+              "nflOpponent": "BAL"
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -450,7 +512,19 @@
           "points": null,
           "nflTeam": "HOU",
           "nflOpponent": "PIT",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 1,
+                "name": "Brian's Original Fried Haddock",
+                "logo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp"
+              },
+              "slot": "QB",
+              "points": null,
+              "nflTeam": "HOU",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -524,7 +598,10 @@
             7,
             8,
             9,
-            10
+            10,
+            11,
+            12,
+            13
           ],
           "evidence": [
             "current_roster",
@@ -2916,15 +2993,15 @@
     }
   ],
   "career": {
-    "weeks": 60,
-    "points": 889.42,
-    "average": 14.82,
+    "weeks": 62,
+    "points": 934.42,
+    "average": 15.07,
     "high": {
       "season": 2023,
       "week": 9,
       "points": 41.8
     },
-    "starts": 24,
-    "starterPoints": 352.26
+    "starts": 26,
+    "starterPoints": 397.26
   }
 }

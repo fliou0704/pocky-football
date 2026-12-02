@@ -22,7 +22,7 @@
       "team": "NE"
     }
   },
-  "metadataGeneratedAt": "2026-11-16T05:26:00.299966+00:00",
+  "metadataGeneratedAt": "2026-12-02T22:41:55.363960+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,13 +55,13 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 10,
-        "points": 115.2,
-        "average": 11.52,
+        "weeks": 11,
+        "points": 157.2,
+        "average": 14.29,
         "high": {
           "season": 2026,
-          "week": 7,
-          "points": 22.5
+          "week": 12,
+          "points": 42.0
         },
         "starts": 6,
         "starterPoints": 66.0
@@ -71,12 +71,12 @@
         "points": 66.0,
         "fppg": 11.0,
         "nflStats": {
-          "rushAttempts": 108.0,
-          "rushYards": 403.0,
-          "rushTD": 2.0,
-          "receptions": 27.0,
-          "recYards": 259.0,
-          "recTD": 2.0
+          "rushAttempts": 126.0,
+          "rushYards": 512.0,
+          "rushTD": 5.0,
+          "receptions": 31.0,
+          "recYards": 290.0,
+          "recTD": 3.0
         },
         "participationComplete": true,
         "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
@@ -493,7 +493,7 @@
           },
           "season": 2026,
           "week": 10,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 1.5,
           "nflTeam": "NE",
@@ -517,24 +517,67 @@
           "nflStats": {},
           "season": 2026,
           "week": 11,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
+          "fantasyStatus": "final",
+          "status": "final",
           "points": null,
           "nflTeam": "NE",
           "nflOpponent": null,
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 15,
+                "name": "Gibb me dak",
+                "logo": "data/pocky-football/team-logos/6b6c4939f9e8ccf128fdc02b01b352c60b9ef0e94c3736c7dc5faf96ffa2b6d5.webp"
+              },
+              "slot": "BE",
+              "points": null,
+              "nflTeam": "NE",
+              "nflOpponent": null
+            }
+          ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 18.0,
+            "rushYards": 109.0,
+            "rushTD": 3.0,
+            "receptions": 4.0,
+            "recYards": 31.0,
+            "recTD": 1.0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 12,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 42.0,
           "nflTeam": "NE",
           "nflOpponent": "LAC",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 15,
+                "name": "Gibb me dak",
+                "logo": "data/pocky-football/team-logos/6b6c4939f9e8ccf128fdc02b01b352c60b9ef0e94c3736c7dc5faf96ffa2b6d5.webp"
+              },
+              "slot": "BE",
+              "points": 42.0,
+              "nflTeam": "NE",
+              "nflOpponent": "LAC"
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -546,7 +589,19 @@
           "points": null,
           "nflTeam": "NE",
           "nflOpponent": "BUF",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 15,
+                "name": "Gibb me dak",
+                "logo": "data/pocky-football/team-logos/6b6c4939f9e8ccf128fdc02b01b352c60b9ef0e94c3736c7dc5faf96ffa2b6d5.webp"
+              },
+              "slot": "BE",
+              "points": null,
+              "nflTeam": "NE",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -626,7 +681,10 @@
             7,
             8,
             9,
-            10
+            10,
+            11,
+            12,
+            13
           ],
           "evidence": [
             "current_roster",
@@ -4711,13 +4769,13 @@
     }
   ],
   "career": {
-    "weeks": 95,
-    "points": 979.6,
-    "average": 10.31,
+    "weeks": 96,
+    "points": 1021.6,
+    "average": 10.64,
     "high": {
-      "season": 2025,
-      "week": 18,
-      "points": 35.3
+      "season": 2026,
+      "week": 12,
+      "points": 42.0
     },
     "starts": 53,
     "starterPoints": 612.2

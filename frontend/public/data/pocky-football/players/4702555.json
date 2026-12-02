@@ -22,7 +22,7 @@
       "team": "DEN"
     }
   },
-  "metadataGeneratedAt": "2026-11-16T05:26:00.299966+00:00",
+  "metadataGeneratedAt": "2026-12-02T22:41:55.363960+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,27 +55,27 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 9,
-        "points": 62.9,
-        "average": 6.99,
+        "weeks": 11,
+        "points": 113.0,
+        "average": 10.27,
         "high": {
           "season": 2026,
-          "week": 8,
-          "points": 20.4
+          "week": 11,
+          "points": 34.9
         },
-        "starts": 0,
-        "starterPoints": null
+        "starts": 2,
+        "starterPoints": 50.1
       },
       "seasonStats": {
-        "gp": 0,
-        "points": 0,
-        "fppg": null,
+        "gp": 2,
+        "points": 50.1,
+        "fppg": 25.05,
         "nflStats": {
-          "rushAttempts": 47.0,
-          "rushYards": 191.0,
-          "rushTD": 3.0,
-          "receptions": 13.0,
-          "recYards": 128.0,
+          "rushAttempts": 86.0,
+          "rushYards": 328.0,
+          "rushTD": 6.0,
+          "receptions": 25.0,
+          "recYards": 192.0,
           "recTD": 0
         },
         "participationComplete": true,
@@ -474,8 +474,8 @@
           "nflStats": {},
           "season": 2026,
           "week": 10,
-          "fantasyStatus": "live",
-          "status": "upcoming",
+          "fantasyStatus": "final",
+          "status": "final",
           "points": null,
           "nflTeam": "DEN",
           "nflOpponent": null,
@@ -494,28 +494,90 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 24.0,
+            "rushYards": 111.0,
+            "rushTD": 3.0,
+            "receptions": 4.0,
+            "recYards": 18.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 11,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 34.9,
           "nflTeam": "DEN",
           "nflOpponent": "LV",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Juwan's Team",
+                "logo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg"
+              },
+              "slot": "FLEX",
+              "points": 34.9,
+              "nflTeam": "DEN",
+              "nflOpponent": "LV"
+            }
+          ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 15.0,
+            "rushYards": 26.0,
+            "rushTD": 0,
+            "receptions": 8.0,
+            "recYards": 46.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 12,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "final",
+          "status": "final",
+          "points": 15.2,
           "nflTeam": "DEN",
           "nflOpponent": "PIT",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Juwan's Team",
+                "logo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg"
+              },
+              "slot": "FLEX",
+              "points": 15.2,
+              "nflTeam": "DEN",
+              "nflOpponent": "PIT"
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -527,7 +589,19 @@
           "points": null,
           "nflTeam": "DEN",
           "nflOpponent": "MIA",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Juwan's Team",
+                "logo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg"
+              },
+              "slot": "FLEX",
+              "points": null,
+              "nflTeam": "DEN",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -607,7 +681,10 @@
             7,
             8,
             9,
-            10
+            10,
+            11,
+            12,
+            13
           ],
           "evidence": [
             "current_roster",
@@ -646,15 +723,15 @@
     }
   ],
   "career": {
-    "weeks": 9,
-    "points": 62.9,
-    "average": 6.99,
+    "weeks": 11,
+    "points": 113.0,
+    "average": 10.27,
     "high": {
       "season": 2026,
-      "week": 8,
-      "points": 20.4
+      "week": 11,
+      "points": 34.9
     },
-    "starts": 0,
-    "starterPoints": null
+    "starts": 2,
+    "starterPoints": 50.1
   }
 }
