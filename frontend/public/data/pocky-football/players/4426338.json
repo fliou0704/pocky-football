@@ -22,7 +22,7 @@
       "team": "DEN"
     }
   },
-  "metadataGeneratedAt": "2026-12-02T22:41:55.363960+00:00",
+  "metadataGeneratedAt": "2026-12-04T14:38:28.144892+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -579,24 +579,12 @@
           "nflStats": {},
           "season": 2026,
           "week": 13,
-          "fantasyStatus": "upcoming",
+          "fantasyStatus": "live",
           "status": "upcoming",
           "points": null,
           "nflTeam": "DEN",
           "nflOpponent": "MIA",
-          "rosters": [
-            {
-              "team": {
-                "teamId": 6,
-                "name": "LOVE MEEEE",
-                "logo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp"
-              },
-              "slot": "BE",
-              "points": null,
-              "nflTeam": "DEN",
-              "nflOpponent": null
-            }
-          ]
+          "rosters": []
         },
         {
           "gameState": "upcoming",
@@ -670,11 +658,9 @@
             9,
             10,
             11,
-            12,
-            13
+            12
           ],
           "evidence": [
-            "current_roster",
             "transaction",
             "weekly_roster"
           ]
@@ -702,13 +688,7 @@
           ]
         }
       ],
-      "rosterSnapshot": [
-        {
-          "teamId": 6,
-          "name": "LOVE MEEEE",
-          "logo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp"
-        }
-      ],
+      "rosterSnapshot": [],
       "rosterSnapshotLabel": "Current roster",
       "draft": [
         {
@@ -725,6 +705,20 @@
         }
       ],
       "transactions": [
+        {
+          "type": "drop",
+          "timestamp": "2026-12-04T03:39:50.517000+00:00",
+          "timestampKind": "proposed",
+          "week": 13,
+          "fromTeams": [
+            {
+              "teamId": 6,
+              "name": "LOVE MEEEE",
+              "logo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp"
+            }
+          ],
+          "toTeams": []
+        },
         {
           "type": "waiver_add",
           "timestamp": "2026-11-07T08:56:47.867000+00:00",

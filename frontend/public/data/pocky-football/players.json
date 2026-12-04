@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T22:41:55.363960+00:00",
+  "generatedAt": "2026-12-04T14:38:28.144892+00:00",
   "seasons": [
     2021,
     2022,
@@ -13,8 +13,8 @@
   "sources": {
     "nflverse": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv",
-      "sha256": "9f8c28d9bc004ee9ed5da016828e7261bfc021b1b3165919fad0c220e94cebb1",
-      "cachedAt": "2026-12-02T22:41:54.530920+00:00"
+      "sha256": "c07ef2620cd55c00f72921146d171025de587649202eaaf5b4c50d01db48fd61",
+      "cachedAt": "2026-12-04T14:38:27.423009+00:00"
     }
   },
   "players": [
@@ -13541,7 +13541,7 @@
       "birthDate": "1994-10-10",
       "college": "University of South Florida; N.C. State",
       "jerseyNumber": null,
-      "nflTeam": "PIT",
+      "nflTeam": "DAL",
       "rookieSeason": 2018,
       "lastSeason": 2026,
       "ids": {
@@ -20548,7 +20548,8 @@
       "name": "Sam Darnold",
       "seasons": [
         2024,
-        2025
+        2025,
+        2026
       ],
       "observedIn": [
         "2024/activity.json",
@@ -20569,7 +20570,10 @@
         "2025/lineups/14.json",
         "2025/lineups/15.json",
         "2025/lineups/9.json",
-        "2025/teams.json"
+        "2025/teams.json",
+        "2026/activity.json",
+        "2026/lineups/13.json",
+        "2026/teams.json"
       ],
       "match": {
         "method": "nflverse_espn_id",
@@ -27782,8 +27786,8 @@
       "weightPounds": 247,
       "birthDate": "1998-05-02",
       "college": "Boston College",
-      "jerseyNumber": "28",
-      "nflTeam": "CAR",
+      "jerseyNumber": null,
+      "nflTeam": "PHI",
       "rookieSeason": 2020,
       "lastSeason": 2026,
       "ids": {
@@ -27807,7 +27811,6 @@
         "weightPounds": "nflverse",
         "birthDate": "nflverse",
         "college": "nflverse",
-        "jerseyNumber": "nflverse",
         "nflTeam": "nflverse",
         "rookieSeason": "nflverse",
         "lastSeason": "nflverse",
@@ -30353,7 +30356,6 @@
         "2026/lineups/10.json",
         "2026/lineups/11.json",
         "2026/lineups/12.json",
-        "2026/lineups/13.json",
         "2026/lineups/2.json",
         "2026/lineups/3.json",
         "2026/lineups/4.json",
@@ -33952,6 +33954,61 @@
       }
     },
     {
+      "espnId": 4360698,
+      "entityType": "player",
+      "name": "Joe Milton III",
+      "seasons": [
+        2026
+      ],
+      "observedIn": [
+        "2026/activity.json",
+        "2026/lineups/13.json",
+        "2026/teams.json"
+      ],
+      "match": {
+        "method": "nflverse_espn_id",
+        "sleeperEspnIdMatch": false,
+        "nflverseIdCollision": false
+      },
+      "position": "QB",
+      "positionGroup": "QB",
+      "heightInches": 77,
+      "weightPounds": 236,
+      "birthDate": "2000-03-06",
+      "college": "Tennessee; Michigan",
+      "jerseyNumber": "14",
+      "nflTeam": "PHI",
+      "rookieSeason": 2024,
+      "lastSeason": 2026,
+      "ids": {
+        "gsis": "00-0039398",
+        "nfl": "57313",
+        "pfr": "MiltJo00"
+      },
+      "nflDraft": {
+        "year": 2024,
+        "round": 6,
+        "overallPick": 193,
+        "team": "NE"
+      },
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/q1lvxvmbqvuugstosnv1",
+      "headshotValidation": "valid",
+      "fieldSources": {
+        "name": "espn",
+        "position": "espn",
+        "positionGroup": "nflverse",
+        "heightInches": "nflverse",
+        "weightPounds": "nflverse",
+        "birthDate": "nflverse",
+        "college": "nflverse",
+        "jerseyNumber": "nflverse",
+        "nflTeam": "nflverse",
+        "rookieSeason": "nflverse",
+        "lastSeason": "nflverse",
+        "headshot": "nflverse"
+      }
+    },
+    {
       "espnId": 4360761,
       "entityType": "player",
       "name": "Michael Wilson",
@@ -35978,6 +36035,7 @@
         "2026/activity.json",
         "2026/draft.json",
         "2026/lineups/1.json",
+        "2026/lineups/13.json",
         "2026/lineups/2.json",
         "2026/lineups/3.json",
         "2026/lineups/4.json",
@@ -36832,7 +36890,6 @@
         "2026/lineups/10.json",
         "2026/lineups/11.json",
         "2026/lineups/12.json",
-        "2026/lineups/13.json",
         "2026/lineups/2.json",
         "2026/lineups/3.json",
         "2026/lineups/4.json",
@@ -38296,7 +38353,6 @@
         "2026/lineups/10.json",
         "2026/lineups/11.json",
         "2026/lineups/12.json",
-        "2026/lineups/13.json",
         "2026/lineups/2.json",
         "2026/lineups/3.json",
         "2026/lineups/4.json",

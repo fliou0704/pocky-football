@@ -22,7 +22,7 @@
       "team": null
     }
   },
-  "metadataGeneratedAt": "2026-12-02T22:41:55.363960+00:00",
+  "metadataGeneratedAt": "2026-12-04T14:38:28.144892+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -43,24 +43,24 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 9,
-        "points": 0.0,
-        "average": 0.0,
+        "weeks": 10,
+        "points": 9.0,
+        "average": 0.9,
         "high": {
           "season": 2026,
-          "week": 4,
-          "points": 0.0
+          "week": 13,
+          "points": 9.0
         },
-        "starts": 0,
-        "starterPoints": null
+        "starts": 1,
+        "starterPoints": 9.0
       },
       "seasonStats": {
         "gp": 0,
         "points": 0,
         "fppg": null,
         "nflStats": {
-          "fgMade": 0,
-          "fgAttempts": 0,
+          "fgMade": 3.0,
+          "fgAttempts": 4.0,
           "extraPoints": 0
         },
         "participationComplete": true,
@@ -383,13 +383,32 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 3.0,
+            "fgAttempts": 4.0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 13,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "live",
+          "status": "final",
+          "points": 9.0,
           "nflTeam": "KC",
           "nflOpponent": "LAR",
           "rosters": [
@@ -400,9 +419,9 @@
                 "logo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp"
               },
               "slot": "K",
-              "points": null,
+              "points": 9.0,
               "nflTeam": "KC",
-              "nflOpponent": null
+              "nflOpponent": "LAR"
             }
           ]
         },
@@ -3864,15 +3883,15 @@
     }
   ],
   "career": {
-    "weeks": 77,
-    "points": 609.0,
-    "average": 7.91,
+    "weeks": 78,
+    "points": 618.0,
+    "average": 7.92,
     "high": {
       "season": 2023,
       "week": 6,
       "points": 19.0
     },
-    "starts": 60,
-    "starterPoints": 541.0
+    "starts": 61,
+    "starterPoints": 550.0
   }
 }

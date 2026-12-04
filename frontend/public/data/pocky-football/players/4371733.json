@@ -22,7 +22,7 @@
       "team": "PHI"
     }
   },
-  "metadataGeneratedAt": "2026-12-02T22:41:55.363960+00:00",
+  "metadataGeneratedAt": "2026-12-04T14:38:28.144892+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -584,24 +584,12 @@
           "nflStats": {},
           "season": 2026,
           "week": 13,
-          "fantasyStatus": "upcoming",
+          "fantasyStatus": "live",
           "status": "upcoming",
           "points": null,
           "nflTeam": "TB",
           "nflOpponent": "LAC",
-          "rosters": [
-            {
-              "team": {
-                "teamId": 13,
-                "name": "The Trenches PerryG",
-                "logo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
-              },
-              "slot": "BE",
-              "points": null,
-              "nflTeam": "TB",
-              "nflOpponent": null
-            }
-          ]
+          "rosters": []
         },
         {
           "gameState": "upcoming",
@@ -697,23 +685,15 @@
             9,
             10,
             11,
-            12,
-            13
+            12
           ],
           "evidence": [
-            "current_roster",
             "transaction",
             "weekly_roster"
           ]
         }
       ],
-      "rosterSnapshot": [
-        {
-          "teamId": 13,
-          "name": "The Trenches PerryG",
-          "logo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
-        }
-      ],
+      "rosterSnapshot": [],
       "rosterSnapshotLabel": "Current roster",
       "draft": [
         {
@@ -730,6 +710,20 @@
         }
       ],
       "transactions": [
+        {
+          "type": "drop",
+          "timestamp": "2026-12-03T23:36:49.035000+00:00",
+          "timestampKind": "proposed",
+          "week": 13,
+          "fromTeams": [
+            {
+              "teamId": 13,
+              "name": "The Trenches PerryG",
+              "logo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+            }
+          ],
+          "toTeams": []
+        },
         {
           "type": "waiver_add",
           "timestamp": "2026-10-02T07:09:25.655000+00:00",

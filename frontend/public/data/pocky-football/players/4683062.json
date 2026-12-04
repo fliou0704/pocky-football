@@ -22,7 +22,7 @@
       "team": "KC"
     }
   },
-  "metadataGeneratedAt": "2026-12-02T22:41:55.363960+00:00",
+  "metadataGeneratedAt": "2026-12-04T14:38:28.144892+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,9 +47,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 11,
-        "points": 78.6,
-        "average": 7.15,
+        "weeks": 12,
+        "points": 87.1,
+        "average": 7.26,
         "high": {
           "season": 2026,
           "week": 6,
@@ -63,8 +63,8 @@
         "points": 18.4,
         "fppg": 9.2,
         "nflStats": {
-          "receptions": 35.0,
-          "recYards": 316.0,
+          "receptions": 38.0,
+          "recYards": 371.0,
           "recTD": 2.0,
           "rushYards": 0
         },
@@ -570,13 +570,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 3.0,
+            "recYards": 55.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 13,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "live",
+          "status": "final",
+          "points": 8.5,
           "nflTeam": "KC",
           "nflOpponent": "LAR",
           "rosters": [
@@ -587,9 +606,9 @@
                 "logo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp"
               },
               "slot": "BE",
-              "points": null,
+              "points": 8.5,
               "nflTeam": "KC",
-              "nflOpponent": null
+              "nflOpponent": "LAR"
             }
           ]
         },
@@ -2414,8 +2433,8 @@
     }
   ],
   "career": {
-    "weeks": 45,
-    "points": 375.7,
+    "weeks": 46,
+    "points": 384.2,
     "average": 8.35,
     "high": {
       "season": 2024,

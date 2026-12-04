@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "season": 2026,
-  "generatedAt": "2026-12-02T22:41:48.944438+00:00",
+  "generatedAt": "2026-12-04T14:38:20.920193+00:00",
   "coverage": {
     "complete": true,
     "status": "independently_verified_counts",
@@ -52,26 +52,26 @@
     "playerUniverseSweepCompleted": true,
     "playerUniverseReturnedCount": 1064,
     "knownPlayerCoverageCompleted": true,
-    "requestedPlayerCount": 232,
+    "requestedPlayerCount": 234,
     "returnedPlayerCount": 1064,
     "missingPlayerCount": 0,
     "failedCardPlayerCount": 0,
     "unknownPlayerNames": 0,
-    "sourceEventCount": 699,
+    "sourceEventCount": 709,
     "sourceUniqueCounts": {
-      "period": 698,
-      "playercard": 290
+      "period": 708,
+      "playercard": 293
     },
-    "sourceAppearances": 1107,
-    "repeatedSourceIdAppearancesMerged": 408,
-    "overlappingSourceIds": 289,
+    "sourceAppearances": 1143,
+    "repeatedSourceIdAppearancesMerged": 434,
+    "overlappingSourceIds": 292,
     "playercardOnlyExecutedCounts": {
       "trade": 1
     },
     "executedPayloadConflictCount": 0,
     "excludedSourceCounts": {
       "FUTURE_ROSTER:EXECUTED": 44,
-      "ROSTER:EXECUTED": 342,
+      "ROSTER:EXECUTED": 349,
       "TRADE_ACCEPT:unspecified": 1,
       "TRADE_DECLINE:EXECUTED": 3,
       "TRADE_PROPOSAL:CANCELED": 1,
@@ -80,9 +80,9 @@
       "WAIVER:FAILED_PLAYERALREADYDROPPED": 4,
       "WAIVER:PENDING": 10
     },
-    "executedMovementCount": 290,
+    "executedMovementCount": 293,
     "firstTimestamp": "2026-09-08T23:52:26.964000+00:00",
-    "lastTimestamp": "2026-12-02T19:10:30.605000+00:00",
+    "lastTimestamp": "2026-12-04T03:39:50.517000+00:00",
     "usesFaab": false,
     "independentCounters": {
       "available": true,
@@ -134,13 +134,13 @@
         {
           "teamId": 5,
           "source": {
-            "acquisitions": 16,
-            "drops": 15,
+            "acquisitions": 17,
+            "drops": 16,
             "trades": 0
           },
           "observed": {
-            "acquisitions": 16,
-            "drops": 15,
+            "acquisitions": 17,
+            "drops": 16,
             "trades": 0
           },
           "acquisitionPeriodDifferences": []
@@ -148,13 +148,13 @@
         {
           "teamId": 6,
           "source": {
-            "acquisitions": 12,
-            "drops": 11,
+            "acquisitions": 13,
+            "drops": 12,
             "trades": 1
           },
           "observed": {
-            "acquisitions": 12,
-            "drops": 11,
+            "acquisitions": 13,
+            "drops": 12,
             "trades": 1
           },
           "acquisitionPeriodDifferences": []
@@ -190,13 +190,13 @@
         {
           "teamId": 13,
           "source": {
-            "acquisitions": 2,
-            "drops": 2,
+            "acquisitions": 3,
+            "drops": 3,
             "trades": 0
           },
           "observed": {
-            "acquisitions": 2,
-            "drops": 2,
+            "acquisitions": 3,
+            "drops": 3,
             "trades": 0
           },
           "acquisitionPeriodDifferences": []
@@ -240,7 +240,7 @@
     "limitation": "Counts verify quantities, not every historical detail. Historical acquisition counters differ for some boundary-period moves; discrepancies remain explicit. No failed claims, private member IDs, or inferred historical waiver priority are published.",
     "communicationFeed": {
       "status": "returned",
-      "topicCount": 130,
+      "topicCount": 133,
       "usedForExecutedMovements": false
     },
     "draft": {
@@ -264,9 +264,9 @@
     "semanticDuplicateGroups": [],
     "issues": [],
     "ownership": {
-      "arrivalsChecked": 270,
-      "departuresChecked": 103,
-      "reAcquisitionsChecked": 38,
+      "arrivalsChecked": 273,
+      "departuresChecked": 106,
+      "reAcquisitionsChecked": 39,
       "anomalies": [],
       "scope": "Executed movement chain including drafts; internal sanity check, not an independent roster reconstruction."
     },
@@ -7398,6 +7398,90 @@
             {
               "playerId": 4697815,
               "name": "Rachaad White"
+            }
+          ]
+        }
+      ],
+      "faab": null,
+      "waiverType": null
+    },
+    {
+      "id": "event-cd756e81ef3c9830c1b6",
+      "season": 2026,
+      "timestamp": "2026-12-03T00:32:00.814000+00:00",
+      "timestampKind": "proposed",
+      "type": "free_agent_add",
+      "week": 13,
+      "status": "executed",
+      "teams": [
+        {
+          "teamId": 5,
+          "playersAdded": [
+            {
+              "playerId": 4360698,
+              "name": "Joe Milton III"
+            }
+          ],
+          "playersDropped": [
+            {
+              "playerId": 4241985,
+              "name": "J.K. Dobbins"
+            }
+          ]
+        }
+      ],
+      "faab": null,
+      "waiverType": null
+    },
+    {
+      "id": "event-0d37741fbe0287b84866",
+      "season": 2026,
+      "timestamp": "2026-12-03T23:36:49.035000+00:00",
+      "timestampKind": "proposed",
+      "type": "free_agent_add",
+      "week": 13,
+      "status": "executed",
+      "teams": [
+        {
+          "teamId": 13,
+          "playersAdded": [
+            {
+              "playerId": 4362619,
+              "name": "Chris Rodriguez Jr."
+            }
+          ],
+          "playersDropped": [
+            {
+              "playerId": 4371733,
+              "name": "Kenny Gainwell"
+            }
+          ]
+        }
+      ],
+      "faab": null,
+      "waiverType": null
+    },
+    {
+      "id": "event-e9669813384be75ecdbf",
+      "season": 2026,
+      "timestamp": "2026-12-04T03:39:50.517000+00:00",
+      "timestampKind": "proposed",
+      "type": "free_agent_add",
+      "week": 13,
+      "status": "executed",
+      "teams": [
+        {
+          "teamId": 6,
+          "playersAdded": [
+            {
+              "playerId": 3912547,
+              "name": "Sam Darnold"
+            }
+          ],
+          "playersDropped": [
+            {
+              "playerId": 4426338,
+              "name": "Bo Nix"
             }
           ]
         }
