@@ -22,7 +22,7 @@
       "week": 13,
       "homeTeamId": 2,
       "awayTeamId": 15,
-      "homeScore": 10.8,
+      "homeScore": 17.3,
       "awayScore": 8.0,
       "status": "live",
       "winnerTeamId": null,
@@ -37,7 +37,7 @@
       "homeTeamId": 3,
       "awayTeamId": 12,
       "homeScore": 7.5,
-      "awayScore": 28.24,
+      "awayScore": 34.72,
       "status": "live",
       "winnerTeamId": null,
       "bracket": "regular",
@@ -178,7 +178,7 @@
           "position": "RB",
           "nflTeam": "KC",
           "injuryStatus": "ACTIVE",
-          "points": 10.8
+          "points": 17.3
         },
         {
           "playerId": 4596448,
@@ -1160,7 +1160,7 @@
         {
           "playerId": 14880,
           "name": "Kirk Cousins",
-          "slot": "QB",
+          "slot": "BE",
           "position": "QB",
           "nflTeam": "MIN",
           "injuryStatus": "ACTIVE",
@@ -1185,6 +1185,15 @@
           "points": 0.0
         },
         {
+          "playerId": 3912547,
+          "name": "Sam Darnold",
+          "slot": "QB",
+          "position": "QB",
+          "nflTeam": "SEA",
+          "injuryStatus": "ACTIVE",
+          "points": 0.0
+        },
+        {
           "playerId": 3953687,
           "name": "Brandon Aubrey",
           "slot": "K",
@@ -1199,15 +1208,6 @@
           "slot": "TE",
           "position": "TE",
           "nflTeam": "ARI",
-          "injuryStatus": "ACTIVE",
-          "points": 0.0
-        },
-        {
-          "playerId": 4426338,
-          "name": "Bo Nix",
-          "slot": "BE",
-          "position": "QB",
-          "nflTeam": "DEN",
           "injuryStatus": "ACTIVE",
           "points": 0.0
         },
@@ -1474,7 +1474,7 @@
           "position": "TE",
           "nflTeam": "KC",
           "injuryStatus": "ACTIVE",
-          "points": 2.6
+          "points": 6.4
         },
         {
           "playerId": 16737,
@@ -1510,7 +1510,7 @@
           "position": "QB",
           "nflTeam": "KC",
           "injuryStatus": "ACTIVE",
-          "points": 8.44
+          "points": 11.12
         },
         {
           "playerId": 3929630,
@@ -1624,6 +1624,6 @@
     "pocky-football/2026/home.json": "6e28465bace787a40f4f90ee2188ed998c31a9800ad0666d2fc7cb867403bde5",
     "pocky-football/2026/teams.json": "2d128c97138988d73db2dcbc6c5268e432efb8f1b29552c0114fea916cc7886a"
   },
-  "snapshotId": "01edb055c6ef7e480c80d68ba64986110df1e9129bc21c813b6f0008e909b126",
-  "fetchedAt": "2026-12-04T03:35:30.111657+00:00"
+  "snapshotId": "61a9985707ddd4040bd27f4227cb4670d2f64b06eb380dfc63d82119a62a144b",
+  "fetchedAt": "2026-12-04T03:40:34.672407+00:00"
 }
