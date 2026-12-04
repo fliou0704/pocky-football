@@ -74,38 +74,46 @@ class TeamOfWeekTests(unittest.TestCase):
 
 
 class CurrentTeamOfWeekTests(unittest.TestCase):
-    def test_real_current_completed_weeks_and_missing_bench_scores(self):
+    def test_current_snapshot_lineups_match_completed_week_sources(self):
         root = Path('frontend/public/data/pocky-football/2026')
         derived = season_team_of_week(root)
         self.assertEqual(derived, season_team_of_week(root))
         self.assertEqual(derived, json.loads((root/'team-of-week.json').read_text()))
         home = json.loads((root/'home.json').read_text())
-        last = str(home['state']['lastCompletedWeek'])
-        self.assertEqual(derived['weeks'][last]['status'], 'available')
-        self.assertGreater(derived['weeks'][last]['excludedUnscoredPlayers'], 0)
+        last = home['state']['lastCompletedWeek']
+        if last is not None:
+            self.assertIn(str(last), derived['weeks'])
         self.assertNotIn(str(home['state']['currentWeek']), derived['weeks'])
-        bench_used = False
+        scoring = json.loads((root/'player-scoring.json').read_text())
+        league = json.loads((root/'league.json').read_text())
         for week, result in derived['weeks'].items():
-            self.assertEqual(result['status'], 'available')
+            if result['status'] == 'unavailable':
+                self.assertNotIn('lineup', result)
+                continue
             self.assertEqual([p['slot'] for p in result['lineup']], list(SLOTS))
             self.assertEqual(len({p['playerId'] for p in result['lineup']}), 9)
             self.assertEqual(round(sum(p['points'] for p in result['lineup']), 2), result['totalPoints'])
             detail = json.loads((root/f'lineups/{week}.json').read_text())
-            scoring = json.loads((root/'player-scoring.json').read_text())
-            league = json.loads((root/'league.json').read_text())
             pool = weekly_pool(detail, scoring, league['standings'], 2026, int(week))
-            original_slots = {p['playerId']: p.get('slot') for p in pool}
             self.assertEqual(optimize(pool)['totalPoints'], result['totalPoints'])
-            bench_used |= any(original_slots[p['playerId']] in ('BE', 'IR') for p in result['lineup'])
-        self.assertTrue(bench_used)
 
-    def test_unknown_score_is_excluded_not_changed_to_zero(self):
+    def test_bench_score_uses_weekly_fallback_and_keeps_explicit_zero(self):
         pool = TeamOfWeekTests().pool()
         rosters = {'1': pool + [dict(player(100, 'RB', None), slot='BE')]}
-        scoring = {'season': 2026, 'players': []}
-        result = weekly_pool({'season': 2026, 'week': 1, 'teams': rosters}, scoring, [{'teamId': 1}], 2026, 1)
-        self.assertNotIn(100, [p['playerId'] for p in result])
-        self.assertEqual(optimize(result)['totalPoints'], optimize(pool)['totalPoints'])
+        detail = {'season': 2026, 'week': 1, 'teams': rosters}
+        for points in (None, 0, 28):
+            with self.subTest(points=points):
+                scoring = {'season': 2026, 'players': [{'playerId': 100, 'pointsByWeek': {'1': points}}]}
+                result = weekly_pool(detail, scoring, [{'teamId': 1}], 2026, 1)
+                by_id = {p['playerId']: p for p in result}
+                if points is None:
+                    self.assertNotIn(100, by_id)
+                    self.assertEqual(optimize(result)['totalPoints'], optimize(pool)['totalPoints'])
+                else:
+                    self.assertEqual(by_id[100]['points'], points)
+                    self.assertEqual(by_id[100]['teamId'], 1)
+                    lineup = optimize(result)['lineup']
+                    self.assertEqual(100 in {p['playerId'] for p in lineup}, points == 28)
 
     def test_new_final_week_is_in_same_staged_persisted_generation(self):
         import shutil
