@@ -140,7 +140,7 @@ export function App() {
     if (!manifest || !season) return;
     let active = true; setData(null); setError(null);
     const prefix = manifest.leaguePath.replace(/\d+\/league\.json$/, `${season}/`);
-    (season === currentSeason ? loadLive(getData) : Promise.resolve(null)).then(bundle => loadCurrent(
+    (season === currentSeason ? loadLive(getData, season) : Promise.resolve(null)).then(bundle => loadCurrent(
       [`${prefix}league.json`, ['teams', 'scoreboard'].includes(route.page) ? `${prefix}teams.json` : null,
        season === currentSeason ? `${prefix}home.json` : null], getData, bundle))
       .then(([league, teamsData, homeData]) => { if (active) { setData({league, teamsData}); if (homeData) setHome(homeData); document.title = league.league.name; } })

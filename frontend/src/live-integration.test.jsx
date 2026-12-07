@@ -25,7 +25,7 @@ beforeEach(()=>{
   return {ok:true,json:async()=>JSON.parse(text),text:async()=>text};
  }));
 });
-afterEach(()=>{cleanup();vi.unstubAllGlobals();window.location.hash='';});
+afterEach(()=>{cleanup();vi.unstubAllGlobals();vi.unstubAllEnvs();window.location.hash='';});
 
 test('current scoreboard uses one coherent live overlay and keeps selected week',async()=>{
  window.location.hash='#/scoreboard/2026';render(<App/>);
@@ -44,4 +44,57 @@ test('current roster displays week points while full season overview is preserve
  expect(screen.getAllByText('1.25')).toHaveLength(9);
  expect(screen.getAllByText('0.75').length).toBeGreaterThan(0);
  expect(screen.getByText('Points for')).toBeTruthy();
+});
+
+function mockPublishedSnapshot(change = {}, ok = true) {
+ const baseGenerationId = 'a'.repeat(64);
+ const revision = 'b'.repeat(64);
+ const fetchedAt = '2020-12-01T18:02:00Z';
+ const full = {schemaVersion:1, mode:'full', generationId:baseGenerationId,
+  latestMatchupPeriod:week, lastSuccessfulEspnFetchAt:'2020-12-01T18:00:00Z'};
+ const snapshot = {...live, leagueId:668411840, snapshotId:revision, baseGenerationId, fetchedAt,
+  lineups:{...live.lineups, season:2026, week}, ...change};
+ const oldTeams = {...teams, matchups:teams.matchups.map(m => m.week === week ?
+  {...m, status:'upcoming', homeScore:null, awayScore:null} : m)};
+ const oldTeamsText = JSON.stringify(oldTeams);
+ if (!change.sourceFileHashes) {
+  snapshot.sourceFileHashes = {...live.sourceFileHashes, [prefix+'teams.json']:hash(oldTeamsText)};
+ }
+ vi.stubEnv('VITE_FOOTBALL_LIVE_PUBLIC_KEY','sb_publishable_test');
+ return vi.mocked(fetch).mockImplementation(async url => {
+  const path = String(url);
+  const parsed = new URL(path, 'http://localhost');
+  if (parsed.hostname.endsWith('.supabase.co')) return {ok, json:async()=>[
+   {week, revision, generation_id:'c'.repeat(64), source_at:snapshot.fetchedAt, snapshot},
+  ]};
+  const file = parsed.pathname.split('data/')[1];
+  const text = file.endsWith('/refresh.json') ? JSON.stringify(full) :
+   file === prefix+'teams.json' ? oldTeamsText : raw(file);
+  return {ok:true,json:async()=>JSON.parse(text),text:async()=>text};
+ });
+}
+
+test('scoreboard prefers verified Supabase scores over Upcoming cards on full Pages data',async()=>{
+ const fetcher = mockPublishedSnapshot();
+ window.location.hash='#/scoreboard/2026';render(<App/>);
+ await screen.findAllByText('11.25');
+ expect(screen.getAllByText('In Progress')).toHaveLength(live.matchups.length);
+ expect(screen.queryByText('Upcoming')).toBeNull();
+ const [url, options] = fetcher.mock.calls.find(([url])=>String(url).includes('.supabase.co'));
+ expect(url.searchParams.get('season')).toBe('eq.2026');
+ expect(url.searchParams.get('league_id')).toBe('eq.668411840');
+ expect(options.headers).toEqual({apikey:'sb_publishable_test'});
+});
+
+test.each([
+ ['different base',{baseGenerationId:'d'.repeat(64)}],
+ ['different week',{week:week + 1}],
+ ['an older timestamp',{fetchedAt:'2020-12-01T17:59:00Z'}],
+ ['mismatched source bytes',{sourceFileHashes:live.sourceFileHashes}],
+ ['an unavailable endpoint',{},false],
+])('scoreboard keeps the Pages scores if Supabase has %s',async(_label, change, ok)=>{
+ mockPublishedSnapshot(change, ok);
+ window.location.hash='#/scoreboard/2026';render(<App/>);
+ expect(await screen.findAllByText('Upcoming')).toHaveLength(live.matchups.length);
+ expect(screen.queryByText('11.25')).toBeNull();
 });

@@ -1,13 +1,50 @@
 // A single verified overlay supplies Home, Scoreboard and current rosters.
 // No timers: browser auto-refresh is intentionally a later stage.
+const liveEndpoint = 'https://gkrqrlvimigznlbqcxie.supabase.co/rest/v1/football_live_snapshots';
+const leagueId = 668411840;
+const revisionPattern = /^[a-f0-9]{64}$/;
+
 export async function contentHash(value) {
   const bytes = new TextEncoder().encode(value);
   return Array.from(new Uint8Array(await globalThis.crypto.subtle.digest('SHA-256', bytes)), n => n.toString(16).padStart(2, '0')).join('');
 }
 
-export async function loadLive(load) {
+async function loadPublishedLive(meta, season) {
+  const key = import.meta.env?.VITE_FOOTBALL_LIVE_PUBLIC_KEY;
+  if (!key?.startsWith('sb_publishable_') || !Number.isInteger(season)) return null;
+  try {
+    const url = new URL(liveEndpoint);
+    url.search = new URLSearchParams({league_id:`eq.${leagueId}`, season:`eq.${season}`,
+      select:'week,revision,generation_id,source_at,snapshot'});
+    const response = await fetch(url, {headers:{apikey:key}, cache:'no-store', redirect:'error',
+      signal:AbortSignal.timeout(2500)});
+    if (!response.ok) return null;
+    const rows = await response.json();
+    if (!Array.isArray(rows) || rows.length !== 1) return null;
+    const {week, revision, generation_id: generationId, source_at: sourceAt, snapshot: live} = rows[0];
+    const baseGenerationId = meta.mode === 'live' ? meta.baseGenerationId : meta.generationId;
+    const fetched = Date.parse(live?.fetchedAt);
+    const baseline = Date.parse(meta.lastSuccessfulEspnFetchAt);
+    if (live?.schemaVersion !== 1 || live.leagueId !== leagueId || live.season !== season ||
+        !Number.isInteger(week) || week < 1 || week > 25 || week !== live.week ||
+        week !== meta.latestMatchupPeriod || live.baseGenerationId !== baseGenerationId ||
+        !revisionPattern.test(revision) || revision !== live.snapshotId || !revisionPattern.test(generationId) ||
+        fetched !== Date.parse(sourceAt) || !(fetched >= baseline) || fetched > Date.now() + 300_000 ||
+        !Array.isArray(live.matchups) || !live.matchups.length || !live.matchups.every(match =>
+          match?.week === week && ['upcoming', 'live', 'final', 'bye'].includes(match.status)) ||
+        !live.lineups?.teams || !Object.values(live.lineups.teams).every(Array.isArray) ||
+        live.lineups.week !== week || live.lineups.season !== season ||
+        !['league', 'home', 'teams'].every(name =>
+          revisionPattern.test(live.sourceFileHashes?.[`pocky-football/${season}/${name}.json`]))) return null;
+    return {meta:{...meta, generationId}, live};
+  } catch { return null; }
+}
+
+export async function loadLive(load, season) {
   try {
     const meta = await load('pocky-football/refresh.json', {cache:'no-store'});
+    const published = await loadPublishedLive(meta, season);
+    if (published) return published;
     if (meta.mode !== 'live') return null;
     const path = 'pocky-football/live.json';
     const text = await load(`${path}?generation=${meta.generationId}`, {raw:true, cache:'no-store'});

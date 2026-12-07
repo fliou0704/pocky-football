@@ -133,6 +133,8 @@ jobs:
       - name: Test and build frontend
         if: github.event_name == 'push' || (steps.refresh.outputs.changed == 'true' && steps.refresh.outputs.mode == 'full')
         working-directory: frontend
+        env:
+          SUPABASE_PUBLISHABLE_KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
         run: |
           if [[ "${{ github.event_name }}" == 'push' || "${{ steps.refresh.outputs.mode }}" != 'live' ]]; then
             pnpm test
