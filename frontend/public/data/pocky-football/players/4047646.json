@@ -22,7 +22,7 @@
       "team": "TEN"
     }
   },
-  "metadataGeneratedAt": "2026-12-04T21:49:17.407364+00:00",
+  "metadataGeneratedAt": "2026-12-07T05:11:08.491739+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,9 +47,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 11,
+        "weeks": 12,
         "points": 23.8,
-        "average": 2.16,
+        "average": 1.98,
         "high": {
           "season": 2026,
           "week": 7,
@@ -570,13 +570,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "did_not_play",
+          "nflStats": {
+            "passAttempts": null,
+            "passYards": null,
+            "passTD": null,
+            "interceptions": null,
+            "rushAttempts": null,
+            "rushYards": null,
+            "rushTD": null,
+            "receptions": null,
+            "recYards": null,
+            "recTD": null,
+            "fgMade": null,
+            "fgAttempts": null,
+            "extraPoints": null,
+            "sacks": null,
+            "defInterceptions": null,
+            "fumbleRecoveries": null,
+            "defTD": null,
+            "pointsAllowed": null
+          },
           "season": 2026,
           "week": 13,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 0.0,
           "nflTeam": "NE",
           "nflOpponent": "BUF",
           "rosters": [
@@ -587,9 +606,9 @@
                 "logo": "data/pocky-football/team-logos/6b6c4939f9e8ccf128fdc02b01b352c60b9ef0e94c3736c7dc5faf96ffa2b6d5.webp"
               },
               "slot": "BE",
-              "points": null,
+              "points": 0.0,
               "nflTeam": "NE",
-              "nflOpponent": null
+              "nflOpponent": "BUF"
             }
           ]
         },
@@ -4916,9 +4935,9 @@
     }
   ],
   "career": {
-    "weeks": 96,
+    "weeks": 97,
     "points": 1231.1,
-    "average": 12.82,
+    "average": 12.69,
     "high": {
       "season": 2022,
       "week": 8,

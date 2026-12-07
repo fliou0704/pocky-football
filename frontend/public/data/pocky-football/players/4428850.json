@@ -22,7 +22,7 @@
       "team": "GB"
     }
   },
-  "metadataGeneratedAt": "2026-12-04T21:49:17.407364+00:00",
+  "metadataGeneratedAt": "2026-12-07T05:11:08.491739+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,9 +47,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 11,
+        "weeks": 12,
         "points": 53.4,
-        "average": 4.85,
+        "average": 4.45,
         "high": {
           "season": 2026,
           "week": 1,
@@ -474,13 +474,32 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "did_not_play",
+          "nflStats": {
+            "passAttempts": null,
+            "passYards": null,
+            "passTD": null,
+            "interceptions": null,
+            "rushAttempts": null,
+            "rushYards": null,
+            "rushTD": null,
+            "receptions": null,
+            "recYards": null,
+            "recTD": null,
+            "fgMade": null,
+            "fgAttempts": null,
+            "extraPoints": null,
+            "sacks": null,
+            "defInterceptions": null,
+            "fumbleRecoveries": null,
+            "defTD": null,
+            "pointsAllowed": null
+          },
           "season": 2026,
           "week": 13,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 0.0,
           "nflTeam": "PHI",
           "nflOpponent": "ARI",
           "rosters": []
@@ -1294,9 +1313,9 @@
     }
   ],
   "career": {
-    "weeks": 28,
+    "weeks": 29,
     "points": 163.9,
-    "average": 5.85,
+    "average": 5.65,
     "high": {
       "season": 2024,
       "week": 4,

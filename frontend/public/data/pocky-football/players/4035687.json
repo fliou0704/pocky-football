@@ -22,7 +22,7 @@
       "team": "IND"
     }
   },
-  "metadataGeneratedAt": "2026-12-04T21:49:17.407364+00:00",
+  "metadataGeneratedAt": "2026-12-07T05:11:08.491739+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,9 +47,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 11,
-        "points": 17.6,
-        "average": 1.6,
+        "weeks": 12,
+        "points": 22.5,
+        "average": 1.88,
         "high": {
           "season": 2026,
           "week": 1,
@@ -63,8 +63,8 @@
         "points": 0,
         "fppg": null,
         "nflStats": {
-          "receptions": 8.0,
-          "recYards": 96.0,
+          "receptions": 10.0,
+          "recYards": 125.0,
           "recTD": 0,
           "rushYards": 0
         },
@@ -570,13 +570,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 2.0,
+            "recYards": 29.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 13,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 4.9,
           "nflTeam": "PIT",
           "nflOpponent": "HOU",
           "rosters": [
@@ -587,9 +606,9 @@
                 "logo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
               },
               "slot": "BE",
-              "points": null,
+              "points": 4.9,
               "nflTeam": "PIT",
-              "nflOpponent": null
+              "nflOpponent": "HOU"
             }
           ]
         },
@@ -4941,9 +4960,9 @@
     }
   ],
   "career": {
-    "weeks": 96,
-    "points": 1091.1,
-    "average": 11.37,
+    "weeks": 97,
+    "points": 1096.0,
+    "average": 11.3,
     "high": {
       "season": 2021,
       "week": 8,

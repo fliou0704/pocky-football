@@ -22,7 +22,7 @@
       "team": "HOU"
     }
   },
-  "metadataGeneratedAt": "2026-12-04T21:49:17.407364+00:00",
+  "metadataGeneratedAt": "2026-12-07T05:11:08.491739+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,8 +55,8 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 11,
-        "points": 87.2,
+        "weeks": 12,
+        "points": 95.1,
         "average": 7.93,
         "high": {
           "season": 2026,
@@ -71,11 +71,11 @@
         "points": 19.2,
         "fppg": 9.6,
         "nflStats": {
-          "rushAttempts": 114.0,
-          "rushYards": 404.0,
+          "rushAttempts": 124.0,
+          "rushYards": 449.0,
           "rushTD": 2.0,
-          "receptions": 20.0,
-          "recYards": 148.0,
+          "receptions": 22.0,
+          "recYards": 162.0,
           "recTD": 0
         },
         "participationComplete": true,
@@ -580,13 +580,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 10.0,
+            "rushYards": 45.0,
+            "rushTD": 0,
+            "receptions": 2.0,
+            "recYards": 14.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 13,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 7.9,
           "nflTeam": "HOU",
           "nflOpponent": "PIT",
           "rosters": [
@@ -597,9 +616,9 @@
                 "logo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp"
               },
               "slot": "BE",
-              "points": null,
+              "points": 7.9,
               "nflTeam": "HOU",
-              "nflOpponent": null
+              "nflOpponent": "PIT"
             }
           ]
         },
@@ -1522,9 +1541,9 @@
     }
   ],
   "career": {
-    "weeks": 28,
-    "points": 238.3,
-    "average": 8.51,
+    "weeks": 29,
+    "points": 246.2,
+    "average": 8.49,
     "high": {
       "season": 2025,
       "week": 4,

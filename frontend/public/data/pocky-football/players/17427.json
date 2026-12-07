@@ -22,7 +22,7 @@
       "team": null
     }
   },
-  "metadataGeneratedAt": "2026-12-04T21:49:17.407364+00:00",
+  "metadataGeneratedAt": "2026-12-07T05:11:08.491739+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -43,9 +43,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 11,
-        "points": 95.0,
-        "average": 8.64,
+        "weeks": 12,
+        "points": 104.0,
+        "average": 8.67,
         "high": {
           "season": 2026,
           "week": 7,
@@ -59,9 +59,9 @@
         "points": 79.0,
         "fppg": 8.78,
         "nflStats": {
-          "fgMade": 18.0,
-          "fgAttempts": 22.0,
-          "extraPoints": 33.0
+          "fgMade": 20.0,
+          "fgAttempts": 25.0,
+          "extraPoints": 36.0
         },
         "participationComplete": true,
         "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
@@ -541,13 +541,32 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 2.0,
+            "fgAttempts": 3.0,
+            "extraPoints": 3.0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 13,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 9.0,
           "nflTeam": "CHI",
           "nflOpponent": "JAX",
           "rosters": []
@@ -2043,9 +2062,9 @@
     }
   ],
   "career": {
-    "weeks": 45,
-    "points": 302.0,
-    "average": 6.71,
+    "weeks": 46,
+    "points": 311.0,
+    "average": 6.76,
     "high": {
       "season": 2022,
       "week": 7,

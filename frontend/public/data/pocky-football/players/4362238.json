@@ -22,7 +22,7 @@
       "team": "CIN"
     }
   },
-  "metadataGeneratedAt": "2026-12-04T21:49:17.407364+00:00",
+  "metadataGeneratedAt": "2026-12-07T05:11:08.491739+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 11,
-        "points": 142.3,
-        "average": 12.94,
+        "weeks": 12,
+        "points": 152.6,
+        "average": 12.72,
         "high": {
           "season": 2026,
           "week": 10,
@@ -71,11 +71,11 @@
         "points": 131.8,
         "fppg": 13.18,
         "nflStats": {
-          "rushAttempts": 131.0,
-          "rushYards": 474.0,
+          "rushAttempts": 135.0,
+          "rushYards": 500.0,
           "rushTD": 1.0,
-          "receptions": 53.0,
-          "recYards": 279.0,
+          "receptions": 57.0,
+          "recYards": 316.0,
           "recTD": 2.0
         },
         "participationComplete": true,
@@ -580,13 +580,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 4.0,
+            "rushYards": 26.0,
+            "rushTD": 0,
+            "receptions": 4.0,
+            "recYards": 37.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 13,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 10.3,
           "nflTeam": "CIN",
           "nflOpponent": "CLE",
           "rosters": [
@@ -597,9 +616,9 @@
                 "logo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg"
               },
               "slot": "BE",
-              "points": null,
+              "points": 10.3,
               "nflTeam": "CIN",
-              "nflOpponent": null
+              "nflOpponent": "CLE"
             }
           ]
         },
@@ -2395,9 +2414,9 @@
     }
   ],
   "career": {
-    "weeks": 45,
-    "points": 679.9,
-    "average": 15.11,
+    "weeks": 46,
+    "points": 690.2,
+    "average": 15.0,
     "high": {
       "season": 2025,
       "week": 16,

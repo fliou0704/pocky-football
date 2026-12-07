@@ -22,7 +22,7 @@
       "team": "GB"
     }
   },
-  "metadataGeneratedAt": "2026-12-04T21:49:17.407364+00:00",
+  "metadataGeneratedAt": "2026-12-07T05:11:08.491739+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -51,9 +51,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 11,
-        "points": 204.44,
-        "average": 18.59,
+        "weeks": 12,
+        "points": 228.2,
+        "average": 19.02,
         "high": {
           "season": 2026,
           "week": 9,
@@ -67,9 +67,9 @@
         "points": 105.7,
         "fppg": 21.14,
         "nflStats": {
-          "passYards": 3036.0,
-          "passTD": 21.0,
-          "interceptions": 9.0,
+          "passYards": 3380.0,
+          "passTD": 24.0,
+          "interceptions": 10.0,
           "rushYards": 30.0,
           "rushTD": 2.0
         },
@@ -515,13 +515,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 31.0,
+            "passYards": 344.0,
+            "passTD": 3.0,
+            "interceptions": 1.0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 13,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 23.76,
           "nflTeam": "GB",
           "nflOpponent": "NO",
           "rosters": [
@@ -532,9 +551,9 @@
                 "logo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp"
               },
               "slot": "BE",
-              "points": null,
+              "points": 23.76,
               "nflTeam": "GB",
-              "nflOpponent": null
+              "nflOpponent": "NO"
             }
           ]
         },
@@ -3246,9 +3265,9 @@
     }
   ],
   "career": {
-    "weeks": 62,
-    "points": 992.5,
-    "average": 16.01,
+    "weeks": 63,
+    "points": 1016.26,
+    "average": 16.13,
     "high": {
       "season": 2026,
       "week": 9,

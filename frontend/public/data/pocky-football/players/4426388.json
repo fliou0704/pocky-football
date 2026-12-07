@@ -22,7 +22,7 @@
       "team": "DET"
     }
   },
-  "metadataGeneratedAt": "2026-12-04T21:49:17.407364+00:00",
+  "metadataGeneratedAt": "2026-12-07T05:11:08.491739+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,26 +47,26 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 11,
-        "points": 148.0,
-        "average": 13.45,
+        "weeks": 12,
+        "points": 151.4,
+        "average": 12.62,
         "high": {
           "season": 2026,
           "week": 7,
           "points": 26.1
         },
-        "starts": 3,
-        "starterPoints": 22.5
+        "starts": 4,
+        "starterPoints": 25.9
       },
       "seasonStats": {
         "gp": 3,
         "points": 22.5,
         "fppg": 7.5,
         "nflStats": {
-          "receptions": 42.0,
-          "recYards": 679.0,
+          "receptions": 43.0,
+          "recYards": 707.0,
           "recTD": 6.0,
-          "rushYards": 21.0
+          "rushYards": 17.0
         },
         "participationComplete": true,
         "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
@@ -570,13 +570,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 1.0,
+            "rushYards": -4.0,
+            "rushTD": 0,
+            "receptions": 1.0,
+            "recYards": 28.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 13,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 3.4,
           "nflTeam": "DET",
           "nflOpponent": "ATL",
           "rosters": [
@@ -586,10 +605,10 @@
                 "name": "semanto gay and kissed allen ",
                 "logo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp"
               },
-              "slot": "FLEX",
-              "points": null,
+              "slot": "WR",
+              "points": 3.4,
               "nflTeam": "DET",
-              "nflOpponent": null
+              "nflOpponent": "ATL"
             }
           ]
         },
@@ -3820,15 +3839,15 @@
     }
   ],
   "career": {
-    "weeks": 79,
-    "points": 675.5,
-    "average": 8.55,
+    "weeks": 80,
+    "points": 678.9,
+    "average": 8.49,
     "high": {
       "season": 2025,
       "week": 13,
       "points": 26.9
     },
-    "starts": 13,
-    "starterPoints": 146.6
+    "starts": 14,
+    "starterPoints": 150.0
   }
 }

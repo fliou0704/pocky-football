@@ -22,7 +22,7 @@
       "team": "CHI"
     }
   },
-  "metadataGeneratedAt": "2026-12-04T21:49:17.407364+00:00",
+  "metadataGeneratedAt": "2026-12-07T05:11:08.491739+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,13 +47,13 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 11,
-        "points": 124.0,
-        "average": 11.27,
+        "weeks": 12,
+        "points": 153.9,
+        "average": 12.83,
         "high": {
           "season": 2026,
-          "week": 12,
-          "points": 26.7
+          "week": 13,
+          "points": 29.9
         },
         "starts": 1,
         "starterPoints": 5.0
@@ -63,9 +63,9 @@
         "points": 5.0,
         "fppg": 5.0,
         "nflStats": {
-          "receptions": 42.0,
-          "recYards": 660.0,
-          "recTD": 3.0,
+          "receptions": 47.0,
+          "recYards": 789.0,
+          "recTD": 5.0,
           "rushYards": 0
         },
         "participationComplete": true,
@@ -570,13 +570,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 5.0,
+            "recYards": 129.0,
+            "recTD": 2.0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 13,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 29.9,
           "nflTeam": "CHI",
           "nflOpponent": "JAX",
           "rosters": [
@@ -587,9 +606,9 @@
                 "logo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp"
               },
               "slot": "BE",
-              "points": null,
+              "points": 29.9,
               "nflTeam": "CHI",
-              "nflOpponent": null
+              "nflOpponent": "JAX"
             }
           ]
         },
@@ -2338,9 +2357,9 @@
     }
   ],
   "career": {
-    "weeks": 45,
-    "points": 415.0,
-    "average": 9.22,
+    "weeks": 46,
+    "points": 444.9,
+    "average": 9.67,
     "high": {
       "season": 2025,
       "week": 2,

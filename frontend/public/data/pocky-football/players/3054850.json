@@ -22,7 +22,7 @@
       "team": "NO"
     }
   },
-  "metadataGeneratedAt": "2026-12-04T21:49:17.407364+00:00",
+  "metadataGeneratedAt": "2026-12-07T05:11:08.491739+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 11,
-        "points": 99.6,
-        "average": 9.05,
+        "weeks": 12,
+        "points": 101.1,
+        "average": 8.42,
         "high": {
           "season": 2026,
           "week": 4,
@@ -71,11 +71,11 @@
         "points": 24.4,
         "fppg": 8.13,
         "nflStats": {
-          "rushAttempts": 50.0,
-          "rushYards": 162.0,
+          "rushAttempts": 51.0,
+          "rushYards": 159.0,
           "rushTD": 3.0,
-          "receptions": 30.0,
-          "recYards": 174.0,
+          "receptions": 31.0,
+          "recYards": 182.0,
           "recTD": 3.0
         },
         "participationComplete": true,
@@ -556,13 +556,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 1.0,
+            "rushYards": -3.0,
+            "rushTD": 0,
+            "receptions": 1.0,
+            "recYards": 8.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 13,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 1.5,
           "nflTeam": "NO",
           "nflOpponent": "GB",
           "rosters": [
@@ -573,9 +592,9 @@
                 "logo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp"
               },
               "slot": "BE",
-              "points": null,
+              "points": 1.5,
               "nflTeam": "NO",
-              "nflOpponent": null
+              "nflOpponent": "GB"
             }
           ]
         },
@@ -4879,9 +4898,9 @@
     }
   ],
   "career": {
-    "weeks": 96,
-    "points": 1145.0,
-    "average": 11.93,
+    "weeks": 97,
+    "points": 1146.5,
+    "average": 11.82,
     "high": {
       "season": 2024,
       "week": 2,

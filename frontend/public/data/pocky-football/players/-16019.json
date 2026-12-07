@@ -8,7 +8,7 @@
     "nflTeam": "NYG",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png"
   },
-  "metadataGeneratedAt": "2026-12-04T21:49:17.407364+00:00",
+  "metadataGeneratedAt": "2026-12-07T05:11:08.491739+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -37,9 +37,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 11,
-        "points": 67.0,
-        "average": 6.09,
+        "weeks": 12,
+        "points": 68.0,
+        "average": 5.67,
         "high": {
           "season": 2026,
           "week": 4,
@@ -53,11 +53,11 @@
         "points": 14.0,
         "fppg": 14.0,
         "nflStats": {
-          "sacks": 20.0,
+          "sacks": 23.0,
           "defInterceptions": 11.0,
-          "fumbleRecoveries": 4.0,
+          "fumbleRecoveries": 5.0,
           "defTD": 2.0,
-          "pointsAllowed": 244.0
+          "pointsAllowed": 277.0
         },
         "participationComplete": true,
         "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
@@ -429,13 +429,32 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 3.0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 1.0,
+            "defTD": 0,
+            "pointsAllowed": 33.0
+          },
           "season": 2026,
           "week": 13,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 1.0,
           "nflTeam": "NYG",
           "nflOpponent": "SF",
           "rosters": []
@@ -3282,9 +3301,9 @@
     }
   ],
   "career": {
-    "weeks": 79,
-    "points": 409.0,
-    "average": 5.18,
+    "weeks": 80,
+    "points": 410.0,
+    "average": 5.12,
     "high": {
       "season": 2023,
       "week": 11,

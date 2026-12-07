@@ -22,7 +22,7 @@
       "team": "MIN"
     }
   },
-  "metadataGeneratedAt": "2026-12-04T21:49:17.407364+00:00",
+  "metadataGeneratedAt": "2026-12-07T05:11:08.491739+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,9 +47,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 11,
-        "points": 132.7,
-        "average": 12.06,
+        "weeks": 12,
+        "points": 138.7,
+        "average": 11.56,
         "high": {
           "season": 2026,
           "week": 2,
@@ -63,8 +63,8 @@
         "points": 79.1,
         "fppg": 11.3,
         "nflStats": {
-          "receptions": 47.0,
-          "recYards": 497.0,
+          "receptions": 50.0,
+          "recYards": 527.0,
           "recTD": 6.0,
           "rushYards": 0
         },
@@ -570,13 +570,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 3.0,
+            "recYards": 30.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 13,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 6.0,
           "nflTeam": "WSH",
           "nflOpponent": "TEN",
           "rosters": [
@@ -586,10 +605,10 @@
                 "name": "semanto gay and kissed allen ",
                 "logo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp"
               },
-              "slot": "WR",
-              "points": null,
+              "slot": "BE",
+              "points": 6.0,
               "nflTeam": "WSH",
-              "nflOpponent": null
+              "nflOpponent": "TEN"
             }
           ]
         },
@@ -4841,9 +4860,9 @@
     }
   ],
   "career": {
-    "weeks": 95,
-    "points": 1340.82,
-    "average": 14.11,
+    "weeks": 96,
+    "points": 1346.82,
+    "average": 14.03,
     "high": {
       "season": 2022,
       "week": 2,

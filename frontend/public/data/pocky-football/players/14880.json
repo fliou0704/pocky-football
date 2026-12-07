@@ -22,7 +22,7 @@
       "team": "WAS"
     }
   },
-  "metadataGeneratedAt": "2026-12-04T21:49:17.407364+00:00",
+  "metadataGeneratedAt": "2026-12-07T05:11:08.491739+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -51,9 +51,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 12,
-        "points": 204.32,
-        "average": 17.03,
+        "weeks": 13,
+        "points": 226.0,
+        "average": 17.38,
         "high": {
           "season": 2026,
           "week": 8,
@@ -67,10 +67,10 @@
         "points": 15.38,
         "fppg": 15.38,
         "nflStats": {
-          "passYards": 2968.0,
-          "passTD": 23.0,
-          "interceptions": 11.0,
-          "rushYards": 16.0,
+          "passYards": 3350.0,
+          "passTD": 25.0,
+          "interceptions": 12.0,
+          "rushYards": 20.0,
           "rushTD": 2.0
         },
         "participationComplete": true,
@@ -498,13 +498,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 42.0,
+            "passYards": 382.0,
+            "passTD": 2.0,
+            "interceptions": 1.0,
+            "rushAttempts": 6.0,
+            "rushYards": 4.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 13,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 21.68,
           "nflTeam": "MIN",
           "nflOpponent": "CAR",
           "rosters": [
@@ -515,9 +534,9 @@
                 "logo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp"
               },
               "slot": "BE",
-              "points": null,
+              "points": 21.68,
               "nflTeam": "MIN",
-              "nflOpponent": null
+              "nflOpponent": "CAR"
             }
           ]
         },
@@ -3897,9 +3916,9 @@
     }
   ],
   "career": {
-    "weeks": 80,
-    "points": 1122.3,
-    "average": 14.03,
+    "weeks": 81,
+    "points": 1143.98,
+    "average": 14.12,
     "high": {
       "season": 2024,
       "week": 5,

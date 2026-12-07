@@ -22,7 +22,7 @@
       "team": "NYG"
     }
   },
-  "metadataGeneratedAt": "2026-12-04T21:49:17.407364+00:00",
+  "metadataGeneratedAt": "2026-12-07T05:11:08.491739+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,15 +55,15 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 11,
+        "weeks": 12,
         "points": 110.7,
-        "average": 10.06,
+        "average": 9.22,
         "high": {
           "season": 2026,
           "week": 10,
           "points": 27.2
         },
-        "starts": 11,
+        "starts": 12,
         "starterPoints": 110.7
       },
       "seasonStats": {
@@ -580,13 +580,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "did_not_play",
+          "nflStats": {
+            "passAttempts": null,
+            "passYards": null,
+            "passTD": null,
+            "interceptions": null,
+            "rushAttempts": null,
+            "rushYards": null,
+            "rushTD": null,
+            "receptions": null,
+            "recYards": null,
+            "recTD": null,
+            "fgMade": null,
+            "fgAttempts": null,
+            "extraPoints": null,
+            "sacks": null,
+            "defInterceptions": null,
+            "fumbleRecoveries": null,
+            "defTD": null,
+            "pointsAllowed": null
+          },
           "season": 2026,
           "week": 13,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 0.0,
           "nflTeam": "NYG",
           "nflOpponent": "SF",
           "rosters": [
@@ -597,9 +616,9 @@
                 "logo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp"
               },
               "slot": "RB",
-              "points": null,
+              "points": 0.0,
               "nflTeam": "NYG",
-              "nflOpponent": null
+              "nflOpponent": "SF"
             }
           ]
         },
@@ -1490,15 +1509,15 @@
     }
   ],
   "career": {
-    "weeks": 28,
+    "weeks": 29,
     "points": 238.4,
-    "average": 8.51,
+    "average": 8.22,
     "high": {
       "season": 2025,
       "week": 6,
       "points": 31.0
     },
-    "starts": 15,
+    "starts": 16,
     "starterPoints": 184.5
   }
 }

@@ -22,7 +22,7 @@
       "team": "DET"
     }
   },
-  "metadataGeneratedAt": "2026-12-04T21:49:17.407364+00:00",
+  "metadataGeneratedAt": "2026-12-07T05:11:08.491739+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,24 +47,24 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 11,
-        "points": 219.7,
-        "average": 19.97,
+        "weeks": 12,
+        "points": 231.8,
+        "average": 19.32,
         "high": {
           "season": 2026,
           "week": 2,
           "points": 35.2
         },
-        "starts": 11,
-        "starterPoints": 219.7
+        "starts": 12,
+        "starterPoints": 231.8
       },
       "seasonStats": {
         "gp": 11,
         "points": 219.7,
         "fppg": 19.97,
         "nflStats": {
-          "receptions": 77.0,
-          "recYards": 938.0,
+          "receptions": 83.0,
+          "recYards": 999.0,
           "recTD": 8.0,
           "rushYards": 9.0
         },
@@ -570,13 +570,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 6.0,
+            "recYards": 61.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 13,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 12.1,
           "nflTeam": "DET",
           "nflOpponent": "ATL",
           "rosters": [
@@ -587,9 +606,9 @@
                 "logo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg"
               },
               "slot": "WR",
-              "points": null,
+              "points": 12.1,
               "nflTeam": "DET",
-              "nflOpponent": null
+              "nflOpponent": "ATL"
             }
           ]
         },
@@ -4725,15 +4744,15 @@
     }
   ],
   "career": {
-    "weeks": 96,
-    "points": 1685.68,
-    "average": 17.56,
+    "weeks": 97,
+    "points": 1697.78,
+    "average": 17.5,
     "high": {
       "season": 2025,
       "week": 15,
       "points": 41.4
     },
-    "starts": 70,
-    "starterPoints": 1331.18
+    "starts": 71,
+    "starterPoints": 1343.28
   }
 }

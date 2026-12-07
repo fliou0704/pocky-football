@@ -22,7 +22,7 @@
       "team": "DEN"
     }
   },
-  "metadataGeneratedAt": "2026-12-04T21:49:17.407364+00:00",
+  "metadataGeneratedAt": "2026-12-07T05:11:08.491739+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -51,9 +51,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 11,
-        "points": 143.76,
-        "average": 13.07,
+        "weeks": 12,
+        "points": 166.18,
+        "average": 13.85,
         "high": {
           "season": 2026,
           "week": 7,
@@ -67,10 +67,10 @@
         "points": 28.64,
         "fppg": 9.55,
         "nflStats": {
-          "passYards": 2124.0,
-          "passTD": 12.0,
+          "passYards": 2382.0,
+          "passTD": 15.0,
           "interceptions": 7.0,
-          "rushYards": 128.0,
+          "rushYards": 129.0,
           "rushTD": 2.0
         },
         "participationComplete": true,
@@ -575,13 +575,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 27.0,
+            "passYards": 258.0,
+            "passTD": 3.0,
+            "interceptions": 0,
+            "rushAttempts": 2.0,
+            "rushYards": 1.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 13,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 22.42,
           "nflTeam": "DEN",
           "nflOpponent": "MIA",
           "rosters": []
@@ -2303,9 +2322,9 @@
     }
   ],
   "career": {
-    "weeks": 45,
-    "points": 765.8,
-    "average": 17.02,
+    "weeks": 46,
+    "points": 788.22,
+    "average": 17.14,
     "high": {
       "season": 2025,
       "week": 7,
