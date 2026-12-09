@@ -530,11 +530,33 @@
       "teamBId": 13,
       "summary": {
         "wins": 39,
-        "losses": 29,
+        "losses": 30,
         "ties": 0,
-        "total": 68
+        "total": 69
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 13,
+          "teamAId": 12,
+          "teamBId": 13,
+          "teamA": {
+            "teamId": 12,
+            "name": "semanto gay and kissed allen ",
+            "logo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp"
+          },
+          "teamB": {
+            "teamId": 13,
+            "name": "The Trenches PerryG",
+            "logo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 66.2,
+          "teamBScore": 114.36,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
         {
           "season": 2026,
           "week": 12,
@@ -2042,9 +2064,9 @@
       "seasonSummaries": {
         "2026": {
           "wins": 6,
-          "losses": 6,
+          "losses": 7,
           "ties": 0,
-          "total": 12
+          "total": 13
         },
         "2025": {
           "wins": 11,
@@ -2076,12 +2098,34 @@
       "teamAId": 13,
       "teamBId": 12,
       "summary": {
-        "wins": 29,
+        "wins": 30,
         "losses": 39,
         "ties": 0,
-        "total": 68
+        "total": 69
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 13,
+          "teamAId": 13,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 13,
+            "name": "The Trenches PerryG",
+            "logo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "semanto gay and kissed allen ",
+            "logo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp"
+          },
+          "teamAScore": 114.36,
+          "teamBScore": 66.2,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
         {
           "season": 2026,
           "week": 12,
@@ -3588,10 +3632,10 @@
       ],
       "seasonSummaries": {
         "2026": {
-          "wins": 6,
+          "wins": 7,
           "losses": 6,
           "ties": 0,
-          "total": 12
+          "total": 13
         },
         "2025": {
           "wins": 3,

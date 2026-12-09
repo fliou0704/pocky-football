@@ -8,7 +8,7 @@
     "nflTeam": "SF",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png"
   },
-  "metadataGeneratedAt": "2026-12-08T05:11:11.035685+00:00",
+  "metadataGeneratedAt": "2026-12-09T00:33:01.962962+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -49,9 +49,9 @@
         "starterPoints": 46.0
       },
       "seasonStats": {
-        "gp": 7,
-        "points": 39.0,
-        "fppg": 5.57,
+        "gp": 8,
+        "points": 46.0,
+        "fppg": 5.75,
         "nflStats": {
           "sacks": 27.0,
           "defInterceptions": 12.0,
@@ -524,7 +524,7 @@
           },
           "season": 2026,
           "week": 13,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 7.0,
           "nflTeam": "SF",
@@ -553,7 +553,19 @@
           "points": null,
           "nflTeam": "SF",
           "nflOpponent": "LAR",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Juwan's Team",
+                "logo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg"
+              },
+              "slot": "D/ST",
+              "points": null,
+              "nflTeam": "SF",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -612,7 +624,8 @@
             "logo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg"
           },
           "weeks": [
-            13
+            13,
+            14
           ],
           "evidence": [
             "current_roster",

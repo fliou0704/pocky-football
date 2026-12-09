@@ -8,7 +8,7 @@
     "nflTeam": "PHI",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png"
   },
-  "metadataGeneratedAt": "2026-12-08T05:11:11.035685+00:00",
+  "metadataGeneratedAt": "2026-12-09T00:33:01.962962+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -49,9 +49,9 @@
         "starterPoints": 43.0
       },
       "seasonStats": {
-        "gp": 11,
-        "points": 35.0,
-        "fppg": 3.18,
+        "gp": 12,
+        "points": 43.0,
+        "fppg": 3.58,
         "nflStats": {
           "sacks": 28.0,
           "defInterceptions": 5.0,
@@ -584,7 +584,7 @@
           },
           "season": 2026,
           "week": 13,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 8.0,
           "nflTeam": "PHI",
@@ -613,7 +613,19 @@
           "points": null,
           "nflTeam": "PHI",
           "nflOpponent": "IND",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 11,
+                "name": "Choose Olave",
+                "logo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg"
+              },
+              "slot": "D/ST",
+              "points": null,
+              "nflTeam": "PHI",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -684,7 +696,8 @@
             10,
             11,
             12,
-            13
+            13,
+            14
           ],
           "evidence": [
             "current_roster",

@@ -8,7 +8,7 @@
     "nflTeam": "SEA",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png"
   },
-  "metadataGeneratedAt": "2026-12-08T05:11:11.035685+00:00",
+  "metadataGeneratedAt": "2026-12-09T00:33:01.962962+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -584,7 +584,7 @@
           },
           "season": 2026,
           "week": 13,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 13.0,
           "nflTeam": "SEA",
@@ -613,7 +613,19 @@
           "points": null,
           "nflTeam": "SEA",
           "nflOpponent": "NYG",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 15,
+                "name": "Gibb me dak",
+                "logo": "data/pocky-football/team-logos/6b6c4939f9e8ccf128fdc02b01b352c60b9ef0e94c3736c7dc5faf96ffa2b6d5.webp"
+              },
+              "slot": "D/ST",
+              "points": null,
+              "nflTeam": "SEA",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -684,7 +696,8 @@
             10,
             11,
             12,
-            13
+            13,
+            14
           ],
           "evidence": [
             "current_roster",

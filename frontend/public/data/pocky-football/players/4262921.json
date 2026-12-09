@@ -22,7 +22,7 @@
       "team": "MIN"
     }
   },
-  "metadataGeneratedAt": "2026-12-08T05:11:11.035685+00:00",
+  "metadataGeneratedAt": "2026-12-09T00:33:01.962962+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -59,9 +59,9 @@
         "starterPoints": 181.6
       },
       "seasonStats": {
-        "gp": 10,
-        "points": 140.7,
-        "fppg": 14.07,
+        "gp": 11,
+        "points": 181.6,
+        "fppg": 16.51,
         "nflStats": {
           "receptions": 68.0,
           "recYards": 846.0,
@@ -593,7 +593,7 @@
           },
           "season": 2026,
           "week": 13,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 40.9,
           "nflTeam": "MIN",
@@ -622,7 +622,19 @@
           "points": null,
           "nflTeam": "MIN",
           "nflOpponent": "NE",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 1,
+                "name": "Brian's Original Fried Haddock",
+                "logo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp"
+              },
+              "slot": "WR",
+              "points": null,
+              "nflTeam": "MIN",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -693,7 +705,8 @@
             10,
             11,
             12,
-            13
+            13,
+            14
           ],
           "evidence": [
             "current_roster",

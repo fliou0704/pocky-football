@@ -22,7 +22,7 @@
       "team": "SEA"
     }
   },
-  "metadataGeneratedAt": "2026-12-08T05:11:11.035685+00:00",
+  "metadataGeneratedAt": "2026-12-09T00:33:01.962962+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -67,9 +67,9 @@
         "starterPoints": 36.1
       },
       "seasonStats": {
-        "gp": 1,
-        "points": 9.6,
-        "fppg": 9.6,
+        "gp": 2,
+        "points": 36.1,
+        "fppg": 18.05,
         "nflStats": {
           "rushAttempts": 80.0,
           "rushYards": 363.0,
@@ -603,7 +603,7 @@
           },
           "season": 2026,
           "week": 13,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 26.5,
           "nflTeam": "SEA",
@@ -632,7 +632,19 @@
           "points": null,
           "nflTeam": "SEA",
           "nflOpponent": "NYG",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 6,
+                "name": "LOVE MEEEE",
+                "logo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp"
+              },
+              "slot": "RB",
+              "points": null,
+              "nflTeam": "SEA",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -703,7 +715,8 @@
             10,
             11,
             12,
-            13
+            13,
+            14
           ],
           "evidence": [
             "current_roster",

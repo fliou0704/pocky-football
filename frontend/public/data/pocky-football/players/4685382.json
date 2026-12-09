@@ -22,7 +22,7 @@
       "team": "LAC"
     }
   },
-  "metadataGeneratedAt": "2026-12-08T05:11:11.035685+00:00",
+  "metadataGeneratedAt": "2026-12-09T00:33:01.962962+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -67,9 +67,9 @@
         "starterPoints": 84.7
       },
       "seasonStats": {
-        "gp": 7,
-        "points": 79.8,
-        "fppg": 11.4,
+        "gp": 8,
+        "points": 84.7,
+        "fppg": 10.59,
         "nflStats": {
           "rushAttempts": 176.0,
           "rushYards": 712.0,
@@ -603,7 +603,7 @@
           },
           "season": 2026,
           "week": 13,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 4.9,
           "nflTeam": "LAC",
@@ -632,7 +632,19 @@
           "points": null,
           "nflTeam": "LAC",
           "nflOpponent": "LV",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 16,
+                "name": "Eat the Booty Like Groceries",
+                "logo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp"
+              },
+              "slot": "RB",
+              "points": null,
+              "nflTeam": "LAC",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -703,7 +715,8 @@
             10,
             11,
             12,
-            13
+            13,
+            14
           ],
           "evidence": [
             "current_roster",

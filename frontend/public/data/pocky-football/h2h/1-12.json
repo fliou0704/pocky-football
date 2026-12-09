@@ -397,12 +397,34 @@
       "teamAId": 1,
       "teamBId": 12,
       "summary": {
-        "wins": 38,
+        "wins": 39,
         "losses": 44,
         "ties": 0,
-        "total": 82
+        "total": 83
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 13,
+          "teamAId": 1,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 1,
+            "name": "Brian's Original Fried Haddock",
+            "logo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "semanto gay and kissed allen ",
+            "logo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp"
+          },
+          "teamAScore": 128.22,
+          "teamBScore": 66.2,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
         {
           "season": 2026,
           "week": 12,
@@ -2218,10 +2240,10 @@
       ],
       "seasonSummaries": {
         "2026": {
-          "wins": 7,
+          "wins": 8,
           "losses": 5,
           "ties": 0,
-          "total": 12
+          "total": 13
         },
         "2025": {
           "wins": 5,
@@ -2260,11 +2282,33 @@
       "teamBId": 1,
       "summary": {
         "wins": 44,
-        "losses": 38,
+        "losses": 39,
         "ties": 0,
-        "total": 82
+        "total": 83
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 13,
+          "teamAId": 12,
+          "teamBId": 1,
+          "teamA": {
+            "teamId": 12,
+            "name": "semanto gay and kissed allen ",
+            "logo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp"
+          },
+          "teamB": {
+            "teamId": 1,
+            "name": "Brian's Original Fried Haddock",
+            "logo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp"
+          },
+          "teamAScore": 66.2,
+          "teamBScore": 128.22,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
         {
           "season": 2026,
           "week": 12,
@@ -4081,9 +4125,9 @@
       "seasonSummaries": {
         "2026": {
           "wins": 5,
-          "losses": 7,
+          "losses": 8,
           "ties": 0,
-          "total": 12
+          "total": 13
         },
         "2025": {
           "wins": 9,

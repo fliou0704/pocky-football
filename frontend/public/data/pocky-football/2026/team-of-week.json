@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "algorithmVersion": 2,
   "season": 2026,
-  "sourceHash": "4b54b071d64994a26f5d5d70478406b6a0ed18a68f35a839756d57b4cf266dd0",
+  "sourceHash": "11acaeae54e827b2ac383c4d2e5e76909c1e5e612651d43550ac1e4ffcad7a9c",
   "weeks": {
     "1": {
       "totalPoints": 273.56,
@@ -1604,6 +1604,138 @@
       "status": "available",
       "playerCount": 734,
       "excludedUnscoredPlayers": 0,
+      "pool": "Players with reliable recorded actual weekly scores, including benches and unrostered players."
+    },
+    "13": {
+      "totalPoints": 235.42,
+      "lineup": [
+        {
+          "playerId": 4361741,
+          "name": "Brock Purdy",
+          "slot": "QB",
+          "nflTeam": "SF",
+          "position": "QB",
+          "points": 29.32,
+          "nflOpponent": "NYG",
+          "teamId": 2,
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xs2fyj1sqdgwvt9ihbri",
+          "logo": null,
+          "entityType": "player",
+          "hasProfile": true
+        },
+        {
+          "playerId": 3117251,
+          "name": "Christian McCaffrey",
+          "slot": "RB",
+          "nflTeam": "SF",
+          "position": "RB",
+          "points": 24.8,
+          "nflOpponent": "NYG",
+          "teamId": 3,
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/st82s2ytyzanatcmkqck",
+          "logo": null,
+          "entityType": "player",
+          "hasProfile": true
+        },
+        {
+          "playerId": 4426385,
+          "name": "Zach Charbonnet",
+          "slot": "RB",
+          "nflTeam": "SEA",
+          "position": "RB",
+          "points": 26.5,
+          "nflOpponent": "DAL",
+          "teamId": 6,
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cuuyog0lpxfaj0y0huvp",
+          "logo": null,
+          "entityType": "player",
+          "hasProfile": true
+        },
+        {
+          "playerId": 4262921,
+          "name": "Justin Jefferson",
+          "slot": "WR",
+          "nflTeam": "MIN",
+          "position": "WR",
+          "points": 40.9,
+          "nflOpponent": "CAR",
+          "teamId": 1,
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tzx1iqbxxa1807m6olwj",
+          "logo": null,
+          "entityType": "player",
+          "hasProfile": true
+        },
+        {
+          "playerId": 4600981,
+          "name": "Pat Bryant",
+          "position": "WR",
+          "nflTeam": "DEN",
+          "points": 31.5,
+          "teamId": null,
+          "slot": "WR",
+          "headshot": null,
+          "logo": null,
+          "entityType": null,
+          "hasProfile": false
+        },
+        {
+          "playerId": 4361050,
+          "name": "Isaiah Likely",
+          "slot": "TE",
+          "nflTeam": "NYG",
+          "position": "TE",
+          "points": 18.7,
+          "nflOpponent": "SF",
+          "teamId": 13,
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/b1pahldt9ixp9lssxi2d",
+          "logo": null,
+          "entityType": "player",
+          "hasProfile": true
+        },
+        {
+          "playerId": 4871023,
+          "name": "Carnell Tate",
+          "slot": "FLEX",
+          "nflTeam": "TEN",
+          "position": "WR",
+          "points": 30.7,
+          "nflOpponent": "WSH",
+          "teamId": 6,
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xlva68qwhtm0n36pwyad",
+          "logo": null,
+          "entityType": "player",
+          "hasProfile": true
+        },
+        {
+          "playerId": -16003,
+          "name": "Bears D/ST",
+          "position": "D/ST",
+          "nflTeam": "CHI",
+          "points": 15.0,
+          "teamId": null,
+          "slot": "D/ST",
+          "headshot": null,
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+          "entityType": "team_defense",
+          "hasProfile": true
+        },
+        {
+          "playerId": 4869461,
+          "name": "Trey Smack",
+          "position": "K",
+          "nflTeam": "GB",
+          "points": 18.0,
+          "teamId": null,
+          "slot": "K",
+          "headshot": null,
+          "logo": null,
+          "entityType": null,
+          "hasProfile": false
+        }
+      ],
+      "status": "available",
+      "playerCount": 657,
+      "excludedUnscoredPlayers": 16,
       "pool": "Players with reliable recorded actual weekly scores, including benches and unrostered players."
     }
   }

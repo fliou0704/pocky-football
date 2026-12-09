@@ -8,7 +8,7 @@
     "nflTeam": "CIN",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png"
   },
-  "metadataGeneratedAt": "2026-12-08T05:11:11.035685+00:00",
+  "metadataGeneratedAt": "2026-12-09T00:33:01.962962+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -49,9 +49,9 @@
         "starterPoints": 26.0
       },
       "seasonStats": {
-        "gp": 5,
-        "points": 23.0,
-        "fppg": 4.6,
+        "gp": 6,
+        "points": 26.0,
+        "fppg": 4.33,
         "nflStats": {
           "sacks": 33.0,
           "defInterceptions": 6.0,
@@ -500,7 +500,7 @@
           },
           "season": 2026,
           "week": 13,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 3.0,
           "nflTeam": "CIN",
@@ -529,7 +529,19 @@
           "points": null,
           "nflTeam": "CIN",
           "nflOpponent": "KC",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 1,
+                "name": "Brian's Original Fried Haddock",
+                "logo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp"
+              },
+              "slot": "D/ST",
+              "points": null,
+              "nflTeam": "CIN",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -592,7 +604,8 @@
             10,
             11,
             12,
-            13
+            13,
+            14
           ],
           "evidence": [
             "current_roster",

@@ -515,12 +515,34 @@
       "teamAId": 3,
       "teamBId": 16,
       "summary": {
-        "wins": 47,
+        "wins": 48,
         "losses": 21,
         "ties": 0,
-        "total": 68
+        "total": 69
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 13,
+          "teamAId": 3,
+          "teamBId": 16,
+          "teamA": {
+            "teamId": 3,
+            "name": "Good Christians Hate Sinners",
+            "logo": "data/pocky-football/team-logos/5fab3b832731a39a3558b5f2ef16465538bb9a79c9cb2bdc64fc7df9b13c2e68.webp"
+          },
+          "teamB": {
+            "teamId": 16,
+            "name": "Eat the Booty Like Groceries",
+            "logo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp"
+          },
+          "teamAScore": 113.78,
+          "teamBScore": 31.76,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
         {
           "season": 2026,
           "week": 12,
@@ -2027,10 +2049,10 @@
       ],
       "seasonSummaries": {
         "2026": {
-          "wins": 6,
+          "wins": 7,
           "losses": 6,
           "ties": 0,
-          "total": 12
+          "total": 13
         },
         "2025": {
           "wins": 10,
@@ -2063,11 +2085,33 @@
       "teamBId": 3,
       "summary": {
         "wins": 21,
-        "losses": 47,
+        "losses": 48,
         "ties": 0,
-        "total": 68
+        "total": 69
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 13,
+          "teamAId": 16,
+          "teamBId": 3,
+          "teamA": {
+            "teamId": 16,
+            "name": "Eat the Booty Like Groceries",
+            "logo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp"
+          },
+          "teamB": {
+            "teamId": 3,
+            "name": "Good Christians Hate Sinners",
+            "logo": "data/pocky-football/team-logos/5fab3b832731a39a3558b5f2ef16465538bb9a79c9cb2bdc64fc7df9b13c2e68.webp"
+          },
+          "teamAScore": 31.76,
+          "teamBScore": 113.78,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
         {
           "season": 2026,
           "week": 12,
@@ -3575,9 +3619,9 @@
       "seasonSummaries": {
         "2026": {
           "wins": 6,
-          "losses": 6,
+          "losses": 7,
           "ties": 0,
-          "total": 12
+          "total": 13
         },
         "2025": {
           "wins": 4,

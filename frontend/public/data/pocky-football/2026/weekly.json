@@ -3,58 +3,57 @@
   "season": 2026,
   "allPlay": {
     "1": {
-      "wins": 55,
+      "wins": 64,
       "losses": 53,
       "ties": 0
     },
     "2": {
-      "wins": 73,
-      "losses": 35,
+      "wins": 78,
+      "losses": 39,
       "ties": 0
     },
     "3": {
-      "wins": 39,
-      "losses": 69,
+      "wins": 45,
+      "losses": 72,
       "ties": 0
     },
     "5": {
-      "wins": 53,
-      "losses": 55,
+      "wins": 57,
+      "losses": 60,
       "ties": 0
     },
     "6": {
-      "wins": 54,
-      "losses": 54,
+      "wins": 62,
+      "losses": 55,
       "ties": 0
     },
     "11": {
-      "wins": 62,
-      "losses": 46,
+      "wins": 64,
+      "losses": 53,
       "ties": 0
     },
     "12": {
-      "wins": 44,
-      "losses": 64,
+      "wins": 45,
+      "losses": 72,
       "ties": 0
     },
     "13": {
-      "wins": 50,
-      "losses": 58,
+      "wins": 57,
+      "losses": 60,
       "ties": 0
     },
     "15": {
-      "wins": 76,
-      "losses": 32,
+      "wins": 79,
+      "losses": 38,
       "ties": 0
     },
     "16": {
       "wins": 34,
-      "losses": 74,
+      "losses": 83,
       "ties": 0
     }
   },
   "excludedAllPlayWeeks": [
-    13,
     14
   ],
   "weeks": {
@@ -1945,6 +1944,147 @@
           "count": 6
         }
       ]
+    },
+    "13": {
+      "week": 13,
+      "phase": "regular",
+      "topTeam": {
+        "teamId": 1,
+        "points": 128.22,
+        "rank": 1
+      },
+      "leaderboard": [
+        {
+          "teamId": 1,
+          "points": 128.22,
+          "rank": 1
+        },
+        {
+          "teamId": 6,
+          "points": 126.68,
+          "rank": 2
+        },
+        {
+          "teamId": 13,
+          "points": 114.36,
+          "rank": 3
+        },
+        {
+          "teamId": 3,
+          "points": 113.78,
+          "rank": 4
+        },
+        {
+          "teamId": 2,
+          "points": 106.84,
+          "rank": 5
+        },
+        {
+          "teamId": 5,
+          "points": 102.3,
+          "rank": 6
+        },
+        {
+          "teamId": 15,
+          "points": 91.22,
+          "rank": 7
+        },
+        {
+          "teamId": 11,
+          "points": 67.0,
+          "rank": 8
+        },
+        {
+          "teamId": 12,
+          "points": 66.2,
+          "rank": 9
+        },
+        {
+          "teamId": 16,
+          "points": 31.76,
+          "rank": 10
+        }
+      ],
+      "topPlayers": [
+        {
+          "playerId": 4262921,
+          "name": "Justin Jefferson",
+          "slot": "WR",
+          "nflTeam": "MIN",
+          "position": "WR",
+          "points": 40.9,
+          "nflOpponent": "CAR",
+          "teamId": 1,
+          "bench": false
+        },
+        {
+          "playerId": 4871023,
+          "name": "Carnell Tate",
+          "slot": "WR",
+          "nflTeam": "TEN",
+          "position": "WR",
+          "points": 30.7,
+          "nflOpponent": "WSH",
+          "teamId": 6,
+          "bench": false
+        },
+        {
+          "playerId": 4431299,
+          "name": "Rome Odunze",
+          "slot": "BE",
+          "nflTeam": "CHI",
+          "position": "WR",
+          "points": 29.9,
+          "nflOpponent": "JAX",
+          "teamId": 12,
+          "bench": true
+        },
+        {
+          "playerId": 4361741,
+          "name": "Brock Purdy",
+          "slot": "BE",
+          "nflTeam": "SF",
+          "position": "QB",
+          "points": 29.32,
+          "nflOpponent": "NYG",
+          "teamId": 2,
+          "bench": true
+        },
+        {
+          "playerId": 4362628,
+          "name": "Ja'Marr Chase",
+          "slot": "WR",
+          "nflTeam": "CIN",
+          "position": "WR",
+          "points": 29.2,
+          "nflOpponent": "CLE",
+          "teamId": 13,
+          "bench": false
+        }
+      ],
+      "awards": [
+        {
+          "id": "2026-13-1-13",
+          "match": {
+            "week": 13,
+            "homeTeamId": 1,
+            "awayTeamId": 13,
+            "homeScore": 128.22,
+            "awayScore": 114.36,
+            "status": "final",
+            "winnerTeamId": 1,
+            "bracket": "regular",
+            "phase": "regular",
+            "roundLabel": null,
+            "isPlayoff": false,
+            "isBye": false
+          },
+          "labels": [
+            "Closest Matchup"
+          ]
+        }
+      ],
+      "stories": []
     }
   },
   "previews": {
@@ -1960,14 +2100,7 @@
     "10": {},
     "11": {},
     "12": {},
-    "13": {
-      "2026-13-2-15": [
-        "Top Two Showdown"
-      ],
-      "2026-13-5-6": [
-        "Rivalry Tied 5–5"
-      ]
-    },
+    "13": {},
     "14": {}
   },
   "rules": {

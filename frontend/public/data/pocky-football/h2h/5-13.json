@@ -486,11 +486,33 @@
       "teamBId": 13,
       "summary": {
         "wins": 45,
-        "losses": 23,
+        "losses": 24,
         "ties": 0,
-        "total": 68
+        "total": 69
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 13,
+          "teamAId": 5,
+          "teamBId": 13,
+          "teamA": {
+            "teamId": 5,
+            "name": "The Concep",
+            "logo": "data/pocky-football/team-logos/52961a8fa3c825dafddd4bbc1a77f78ae42496d74055855682046fe1d88e816e.svg"
+          },
+          "teamB": {
+            "teamId": 13,
+            "name": "The Trenches PerryG",
+            "logo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 102.3,
+          "teamBScore": 114.36,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
         {
           "season": 2026,
           "week": 12,
@@ -1998,9 +2020,9 @@
       "seasonSummaries": {
         "2026": {
           "wins": 5,
-          "losses": 7,
+          "losses": 8,
           "ties": 0,
-          "total": 12
+          "total": 13
         },
         "2025": {
           "wins": 11,
@@ -2032,12 +2054,34 @@
       "teamAId": 13,
       "teamBId": 5,
       "summary": {
-        "wins": 23,
+        "wins": 24,
         "losses": 45,
         "ties": 0,
-        "total": 68
+        "total": 69
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 13,
+          "teamAId": 13,
+          "teamBId": 5,
+          "teamA": {
+            "teamId": 13,
+            "name": "The Trenches PerryG",
+            "logo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 5,
+            "name": "The Concep",
+            "logo": "data/pocky-football/team-logos/52961a8fa3c825dafddd4bbc1a77f78ae42496d74055855682046fe1d88e816e.svg"
+          },
+          "teamAScore": 114.36,
+          "teamBScore": 102.3,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
         {
           "season": 2026,
           "week": 12,
@@ -3544,10 +3588,10 @@
       ],
       "seasonSummaries": {
         "2026": {
-          "wins": 7,
+          "wins": 8,
           "losses": 5,
           "ties": 0,
-          "total": 12
+          "total": 13
         },
         "2025": {
           "wins": 3,
