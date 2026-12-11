@@ -22,7 +22,7 @@
       "team": null
     }
   },
-  "metadataGeneratedAt": "2026-12-09T00:33:01.962962+00:00",
+  "metadataGeneratedAt": "2026-12-11T05:27:56.308016+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -603,24 +603,12 @@
           "nflStats": {},
           "season": 2026,
           "week": 14,
-          "fantasyStatus": "upcoming",
+          "fantasyStatus": "live",
           "status": "upcoming",
           "points": null,
           "nflTeam": "PIT",
           "nflOpponent": "JAX",
-          "rosters": [
-            {
-              "team": {
-                "teamId": 5,
-                "name": "The Concep",
-                "logo": "data/pocky-football/team-logos/52961a8fa3c825dafddd4bbc1a77f78ae42496d74055855682046fe1d88e816e.svg"
-              },
-              "slot": "BE",
-              "points": null,
-              "nflTeam": "PIT",
-              "nflOpponent": null
-            }
-          ]
+          "rosters": []
         },
         {
           "gameState": "upcoming",
@@ -681,11 +669,9 @@
           "weeks": [
             11,
             12,
-            13,
-            14
+            13
           ],
           "evidence": [
-            "current_roster",
             "transaction",
             "weekly_roster"
           ]
@@ -713,13 +699,7 @@
           ]
         }
       ],
-      "rosterSnapshot": [
-        {
-          "teamId": 5,
-          "name": "The Concep",
-          "logo": "data/pocky-football/team-logos/52961a8fa3c825dafddd4bbc1a77f78ae42496d74055855682046fe1d88e816e.svg"
-        }
-      ],
+      "rosterSnapshot": [],
       "rosterSnapshotLabel": "Current roster",
       "draft": [
         {
@@ -736,6 +716,20 @@
         }
       ],
       "transactions": [
+        {
+          "type": "drop",
+          "timestamp": "2026-12-10T22:26:15.238000+00:00",
+          "timestampKind": "proposed",
+          "week": 14,
+          "fromTeams": [
+            {
+              "teamId": 5,
+              "name": "The Concep",
+              "logo": "data/pocky-football/team-logos/52961a8fa3c825dafddd4bbc1a77f78ae42496d74055855682046fe1d88e816e.svg"
+            }
+          ],
+          "toTeams": []
+        },
         {
           "type": "free_agent_add",
           "timestamp": "2026-11-22T01:54:38.551000+00:00",

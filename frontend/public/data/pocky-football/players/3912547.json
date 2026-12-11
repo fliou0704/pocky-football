@@ -22,7 +22,7 @@
       "team": "NYJ"
     }
   },
-  "metadataGeneratedAt": "2026-12-09T00:33:01.962962+00:00",
+  "metadataGeneratedAt": "2026-12-11T05:27:56.308016+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -478,24 +478,12 @@
           "nflStats": {},
           "season": 2026,
           "week": 14,
-          "fantasyStatus": "upcoming",
+          "fantasyStatus": "live",
           "status": "upcoming",
           "points": null,
           "nflTeam": "SEA",
           "nflOpponent": "NYG",
-          "rosters": [
-            {
-              "team": {
-                "teamId": 6,
-                "name": "LOVE MEEEE",
-                "logo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp"
-              },
-              "slot": "BE",
-              "points": null,
-              "nflTeam": "SEA",
-              "nflOpponent": null
-            }
-          ]
+          "rosters": []
         },
         {
           "gameState": "upcoming",
@@ -554,26 +542,32 @@
             "logo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp"
           },
           "weeks": [
-            13,
-            14
+            13
           ],
           "evidence": [
-            "current_roster",
             "transaction",
             "weekly_roster"
           ]
         }
       ],
-      "rosterSnapshot": [
-        {
-          "teamId": 6,
-          "name": "LOVE MEEEE",
-          "logo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp"
-        }
-      ],
+      "rosterSnapshot": [],
       "rosterSnapshotLabel": "Current roster",
       "draft": [],
       "transactions": [
+        {
+          "type": "drop",
+          "timestamp": "2026-12-09T19:48:55.183000+00:00",
+          "timestampKind": "proposed",
+          "week": 14,
+          "fromTeams": [
+            {
+              "teamId": 6,
+              "name": "LOVE MEEEE",
+              "logo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp"
+            }
+          ],
+          "toTeams": []
+        },
         {
           "type": "free_agent_add",
           "timestamp": "2026-12-04T03:39:50.517000+00:00",
