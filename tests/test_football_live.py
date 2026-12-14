@@ -113,11 +113,19 @@ class LiveTests(unittest.TestCase):
         with self.assertRaises(ValueError):live.normalize(self.raw,*[pipeline.read(p/(n+'.json')) for n in ('league','home','teams')])
 
     def test_committed_team_identity_and_historical_layout(self):
-        p=pipeline.PUBLIC_DATA/pipeline.SLUG/'2026'
-        league,home,teams=[pipeline.read(p/(n+'.json')) for n in ('league','home','teams')]
+        # A completed historical season provides a stable real matchup/roster shape.
+        p=pipeline.PUBLIC_DATA/pipeline.SLUG/'2021'
+        league,teams=[pipeline.read(p/(n+'.json')) for n in ('league','teams')]
+        league['league']['complete'] = False
+        home = {'state': {'currentWeek': 1}}
+        rosters = pipeline.read(p/'lineups/1.json')['teams']
+        for tid, team in teams['teams'].items():
+            team['roster'] = [{**player, 'group': 'bench' if player['slot'] in ('BE', 'IR') else 'starter'}
+                              for player in rosters[tid]]
         from espn_api.football.constant import POSITION_MAP
         slots={v:k for k,v in POSITION_MAP.items()}
-        raw={'id':league['league']['id'],'seasonId':2026,'scoringPeriodId':home['state']['currentWeek'],
+        slots['FLEX'] = slots['RB/WR/TE']
+        raw={'id':league['league']['id'],'seasonId':league['league']['season'],'scoringPeriodId':home['state']['currentWeek'],
              'status':{'currentMatchupPeriod':home['state']['currentWeek']},'schedule':[]}
         positions={'QB':1,'RB':2,'WR':3,'TE':4,'K':5,'D/ST':16}
         for match in teams['matchups']:
@@ -131,7 +139,7 @@ class LiveTests(unittest.TestCase):
             raw['schedule'].append(item)
         result=live.normalize(raw,league,home,teams)
         self.assertEqual(set(result['lineups']['teams']),set(teams['teams']))
-        self.assertEqual(len(result['matchups']),5)
+        self.assertEqual(len(result['matchups']),len(raw['schedule']))
 
 
 class HttpTests(unittest.TestCase):

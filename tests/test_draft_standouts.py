@@ -76,7 +76,9 @@ class DraftStandouts(unittest.TestCase):
 
     def test_all_completed_rounds_and_actual_early_busts(self):
         seasons = committed_seasons(); rows = compare_methods(seasons)
-        self.assertEqual(len(rows), 80)
+        self.assertEqual({(r['season'], r['round']) for r in rows}, {
+            (s['season'], r['round']) for s in seasons.values() if s['performanceEligible'] for r in s['rounds']
+        })
         changed = sum({p['playerId'] for p in row['rawGainLeaders']} != {p['playerId'] for p in row['valueLeaders']} for row in rows)
         self.assertEqual(changed, 0)
         for season in seasons.values():

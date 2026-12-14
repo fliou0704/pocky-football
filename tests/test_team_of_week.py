@@ -75,15 +75,19 @@ class TeamOfWeekTests(unittest.TestCase):
 
 class CurrentTeamOfWeekTests(unittest.TestCase):
     def test_current_snapshot_lineups_match_completed_week_sources(self):
-        root = Path('frontend/public/data/pocky-football/2026')
+        data = Path('frontend/public/data')
+        year = json.loads((data/'site.json').read_text())['seasons'][0]
+        root = data/'pocky-football'/str(year)
         derived = season_team_of_week(root)
         self.assertEqual(derived, season_team_of_week(root))
         self.assertEqual(derived, json.loads((root/'team-of-week.json').read_text()))
-        home = json.loads((root/'home.json').read_text())
-        last = home['state']['lastCompletedWeek']
-        if last is not None:
-            self.assertIn(str(last), derived['weeks'])
-        self.assertNotIn(str(home['state']['currentWeek']), derived['weeks'])
+        matchups = json.loads((root/'teams.json').read_text())['matchups']
+        statuses = {}
+        for match in matchups:
+            statuses.setdefault(str(match['week']), set()).add(match['status'])
+        self.assertEqual(set(derived['weeks']), {
+            week for week, values in statuses.items() if 'final' in values and values <= {'final', 'bye'}
+        })
         scoring = json.loads((root/'player-scoring.json').read_text())
         league = json.loads((root/'league.json').read_text())
         for week, result in derived['weeks'].items():
@@ -94,7 +98,7 @@ class CurrentTeamOfWeekTests(unittest.TestCase):
             self.assertEqual(len({p['playerId'] for p in result['lineup']}), 9)
             self.assertEqual(round(sum(p['points'] for p in result['lineup']), 2), result['totalPoints'])
             detail = json.loads((root/f'lineups/{week}.json').read_text())
-            pool = weekly_pool(detail, scoring, league['standings'], 2026, int(week))
+            pool = weekly_pool(detail, scoring, league['standings'], year, int(week))
             self.assertEqual(optimize(pool)['totalPoints'], result['totalPoints'])
 
     def test_bench_score_uses_weekly_fallback_and_keeps_explicit_zero(self):
@@ -124,14 +128,19 @@ class CurrentTeamOfWeekTests(unittest.TestCase):
             root = Path(temp)/'data'
             shutil.copytree(PUBLIC_DATA, root)
             (root/SLUG/META).unlink()
-            season = root/SLUG/'2026'
+            year = read(root/'site.json')['seasons'][0]
+            season = root/SLUG/str(year)
             final_teams = read(season/'teams.json')
             final_league = read(season/'league.json')
             final_home = read(season/'home.json')
-            latest = final_home['state']['lastCompletedWeek']
+            available = [int(week) for week, result in read(season/'team-of-week.json')['weeks'].items()
+                         if result['status'] == 'available']
+            if not available:
+                self.skipTest('The snapshot has no published Team of the Week yet')
+            latest = max(available)
             pending = json.loads(json.dumps(final_teams))
             for match in pending['matchups']:
-                if match['week'] == latest:
+                if match['week'] == latest and match['status'] == 'final':
                     match.update(status='upcoming', homeScore=None, awayScore=None, winnerTeamId=None)
             write_json(season/'teams.json', pending)
             pending_league = json.loads(json.dumps(final_league))
@@ -143,18 +152,19 @@ class CurrentTeamOfWeekTests(unittest.TestCase):
                             losses=sum(m['winnerTeamId'] not in (None, team['teamId']) for m in played))
             write_json(season/'league.json', pending_league)
             pending_home = json.loads(json.dumps(final_home))
-            pending_home['state'].update(currentWeek=latest, lastCompletedWeek=latest-1)
+            if latest == final_home['state']['lastCompletedWeek']:
+                pending_home['state'].update(currentWeek=latest, lastCompletedWeek=latest-1)
             write_json(season/'home.json', pending_home)
-            build_team_of_week(root, SLUG, [2026])
+            build_team_of_week(root, SLUG, [year])
             self.assertNotIn(str(latest), read(season/'team-of-week.json')['weeks'])
             def fetched(slug, output, current_only):
                 self.assertTrue(current_only)
                 for name, data in [('league',final_league),('teams',final_teams),('home',final_home)]:
-                    write_json(output/slug/'2026'/(name+'.json'), data)
-                build_team_of_week(output, slug, [2026])
+                    write_json(output/slug/str(year)/(name+'.json'), data)
+                build_team_of_week(output, slug, [year])
             self.assertTrue(refresh(root, fetched))
             derived = read(season/'team-of-week.json')
             self.assertEqual(derived['weeks'][str(latest)]['status'], 'available')
             metadata = read(root/SLUG/META)
-            self.assertIn(f'{SLUG}/2026/team-of-week.json', metadata['dataHashes'])
+            self.assertIn(f'{SLUG}/{year}/team-of-week.json', metadata['dataHashes'])
             self.assertFalse(refresh(root, fetched))

@@ -61,14 +61,15 @@ class SummaryCleanup(unittest.TestCase):
     def test_committed_contract_has_current_names_and_ascending_round_tables(self):
         root = Path(__file__).resolve().parents[1] / 'frontend/public/data/pocky-football'
         data = json.loads((root/'draft-analysis.json').read_text())
-        latest = json.loads((root/'2026/league.json').read_text())
+        active = json.loads((root.parent/'site.json').read_text())['seasons'][0]
+        latest = json.loads((root/str(active)/'league.json').read_text())
         teams = {t['teamId']: t for t in latest['standings']}
         summary = data['summary']
         groups = [summary['teams'], *summary['positions'].values(), *summary['tendencies'].values(),
                   summary['rookies']['teams'], *summary['trends'].values()]
         for group in groups:
             for row in group:
-                self.assertEqual(row['team']['season'], 2026)
+                self.assertEqual(row['team']['season'], active)
                 self.assertEqual(row['team']['name'], teams[row['team']['teamId']]['name'])
                 self.assertEqual(row['team']['logo'], teams[row['team']['teamId']]['logo'])
         for group in [summary['teams'], *summary['trends'].values()]:

@@ -84,7 +84,7 @@ it('shows complete pick evidence inline with logos and unavailable values', asyn
 });
 
 import committedDraft from '../public/data/pocky-football/draft-analysis.json';
-for (const year of ['Summary', '2021', '2022', '2023', '2024', '2025', '2026']) {
+for (const year of ['Summary', ...committedDraft.years.map(String)]) {
   it(`renders committed Draft ${year} and expands actual evidence without runtime errors`, async () => {
     const errors = [];
     const capture = event => errors.push(event.error);
@@ -103,7 +103,9 @@ for (const year of ['Summary', '2021', '2022', '2023', '2024', '2025', '2026']) 
       expect(evidence.querySelector('.draft-player')).toBeTruthy();
       fireEvent.change(screen.getByLabelText('Draft season'), { target: { value: year === '2025' ? '2026' : '2025' } });
       expect(changed).toEqual([year === '2025' ? '2026' : '2025']);
-      if (year === '2026') expect(screen.getByText('Provisional season recap.')).toBeTruthy();
+      if (year !== 'Summary') {
+        expect(Boolean(screen.queryByText('Provisional season recap.'))).toBe(!committedDraft.seasons[year].performanceEligible);
+      }
       expect(errors).toEqual([]);
     } finally { window.removeEventListener('error', capture); }
   });

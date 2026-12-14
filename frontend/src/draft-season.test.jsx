@@ -64,7 +64,9 @@ it('renders missing positional benchmarks and provisional standouts safely', asy
   const title = screen.getByText('Round 1 · Value comparison unavailable',{exact:true});
   fireEvent.click(title);
   expect(within(title.closest('details')).getByText(/Partial round comparison/)).toBeTruthy();
-  view.rerender(<DraftPage path="draft.json" loadData={loadData} Team={Team} year="2026"/>);
+  const provisional = {...fixture, seasons:{...fixture.seasons, 2025:{...fixture.seasons['2025'],
+    complete:false, performanceEligible:false}}};
+  view.rerender(<DraftPage path="draft.json" loadData={async()=>provisional} Team={Team} year="2025"/>);
   await screen.findByText('Provisional season recap.');
   expect(screen.queryByText(/diagnostic/i)).toBeNull();
 });

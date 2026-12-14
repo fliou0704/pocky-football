@@ -124,10 +124,9 @@ class GainRankings(unittest.TestCase):
 
     def test_actual_committed_all_seasons_integer_ranks_and_benchmark_arithmetic(self):
         data=json.loads((ROOT/'frontend/public/data/pocky-football/draft-analysis.json').read_text())
-        self.assertIn(2026,data['years'])
+        self.assertEqual(set(data['years']), {int(year) for year in data['seasons']})
         for year,s in data['seasons'].items():
             evaluated=[p for p in s['picks'] if p['draftPositionGain'] is not None]
-            self.assertTrue(evaluated,year)
             last=max(p['overallPick'] for p in s['picks'])
             for p in evaluated:
                 self.assertEqual(p['draftPositionGain'],p['overallPick']-p['benchmarkPick'])

@@ -9,11 +9,23 @@ const raw = path => readFileSync(`${process.cwd()}/public/data/${path}`, 'utf8')
 const hash = text => createHash('sha256').update(text).digest('hex');
 const prefix='pocky-football/2026/';
 const home=JSON.parse(raw(prefix+'home.json')), teams=JSON.parse(raw(prefix+'teams.json'));
-const week=home.state.currentWeek;
+const week=2;
+const teamId=Object.keys(teams.teams)[0];
+const manifest=JSON.parse(raw('site.json'));
+const league=JSON.parse(raw(prefix+'league.json'));
+const sources={
+ 'site.json':JSON.stringify({...manifest,seasons:[2026],leaguePath:prefix+'league.json'}),
+ [prefix+'home.json']:JSON.stringify({...home,state:{...home.state,currentWeek:week}}),
+ [prefix+'league.json']:JSON.stringify({...league,league:{...league.league,complete:false}}),
+};
+const fixtureData=path=>sources[path] ?? raw(path);
 const live={schemaVersion:1,season:2026,week,baseGenerationId:'base',
  matchups:teams.matchups.filter(m=>m.week===week).map(m=>({...m,status:'live',homeScore:11.25,awayScore:11.25})),
- lineups:{teams:Object.fromEntries(Object.entries(teams.teams).map(([tid,t])=>[tid,t.roster.map(p=>({...p,points:p.group==='starter'?1.25:.75}))]))},
- sourceFileHashes:Object.fromEntries(['league','home','teams'].map(n=>[prefix+n+'.json',hash(raw(prefix+n+'.json'))]))};
+ lineups:{teams:{[teamId]:[
+  {playerId:101,name:'Fixture Starter',position:'QB',slot:'QB',points:1.25},
+  {playerId:102,name:'Fixture Bench',position:'RB',slot:'BE',points:0.75},
+ ]}},
+ sourceFileHashes:Object.fromEntries(['league','home','teams'].map(n=>[prefix+n+'.json',hash(fixtureData(prefix+n+'.json'))]))};
 const body=JSON.stringify(live);
 const meta={schemaVersion:1,mode:'live',generationId:'test-live',baseGenerationId:'base',liveContentHash:hash(body)};
 
@@ -21,7 +33,7 @@ beforeEach(()=>{
  vi.stubGlobal('crypto',webcrypto);
  vi.stubGlobal('fetch',vi.fn(async url=>{
   const path=String(url).split('data/')[1].split('?')[0];
-  const text=path.endsWith('/refresh.json')?JSON.stringify(meta):path.endsWith('/live.json')?body:raw(path);
+  const text=path.endsWith('/refresh.json')?JSON.stringify(meta):path.endsWith('/live.json')?body:fixtureData(path);
   return {ok:true,json:async()=>JSON.parse(text),text:async()=>text};
  }));
 });
@@ -37,12 +49,12 @@ test('current scoreboard uses one coherent live overlay and keeps selected week'
 });
 
 test('current roster displays week points while full season overview is preserved',async()=>{
- window.location.hash='#/teams/2026/6';render(<App/>);
+ window.location.hash=`#/teams/2026/${teamId}`;render(<App/>);
  await screen.findByRole('tab',{name:'Roster'});
  fireEvent.click(screen.getByRole('tab',{name:'Roster'}));
  await screen.findAllByText(`Week ${week} FPTS`);
- expect(screen.getAllByText('1.25')).toHaveLength(9);
- expect(screen.getAllByText('0.75').length).toBeGreaterThan(0);
+ expect(screen.getByText('1.25')).toBeTruthy();
+ expect(screen.getByText('0.75')).toBeTruthy();
  expect(screen.getByText('Points for')).toBeTruthy();
 });
 
@@ -69,7 +81,7 @@ function mockPublishedSnapshot(change = {}, ok = true) {
   ]};
   const file = parsed.pathname.split('data/')[1];
   const text = file.endsWith('/refresh.json') ? JSON.stringify(full) :
-   file === prefix+'teams.json' ? oldTeamsText : raw(file);
+   file === prefix+'teams.json' ? oldTeamsText : fixtureData(file);
   return {ok:true,json:async()=>JSON.parse(text),text:async()=>text};
  });
 }

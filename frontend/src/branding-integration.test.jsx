@@ -19,7 +19,8 @@ it('shares the branding context and override / automatic / initial fallback acro
   view.rerender(<TeamLogoCatalog.Provider value={{}}><BrandingSeason.Provider value={2021}><Team season={2026} team={{teamId:11,name:'Team',logo:'https://example.com/automatic.png'}}/></BrandingSeason.Provider></TeamLogoCatalog.Provider>);
   expect(view.container.querySelector('img').src).toContain('current.png');
 });
-for (const [route,heading] of [['#/', '2026 Season'], ['#/scoreboard/2021','Scoreboard'], ['#/teams/2026/1','Teams'], ['#/draft','Draft']]) {
+const active = JSON.parse(readFileSync(`${process.cwd()}/public/data/site.json`)).seasons[0];
+for (const [route,heading] of [['#/', `${active} Season`], ['#/scoreboard/2021','Scoreboard'], [`#/teams/${active}`,'Teams'], ['#/draft','Draft']]) {
   it(`renders integrated ${route} from existing snapshots`, async () => {
     vi.stubGlobal('fetch', vi.fn(async url => ({ok:true,json:async()=>JSON.parse(readFileSync(`${process.cwd()}/public/data/${String(url).split('data/')[1]}`,'utf8'))})));
     window.location.hash = route; render(<App/>);
