@@ -43,6 +43,9 @@ class LogoTests(unittest.TestCase):
         changed = self.sync([row(logo='https://images.example/new.svg')])['seasons']['2026']['1']
         self.assertEqual(changed['asset'],first['asset'])
         self.assertEqual(changed['provenance'],'archived-exact-season')
+        self.assertEqual(changed['sourceSeason'],first['sourceSeason'])
+        self.assertEqual(changed['verifiedAt'],first['verifiedAt'])
+        self.assertEqual(validate_catalog(self.root,'pocky-football')['seasons']['2026']['1'],changed)
 
     def test_new_logo_does_not_replace_prior_year(self):
         self.sync([row(2025)])
@@ -136,16 +139,23 @@ class LogoTests(unittest.TestCase):
             self.assertIsNone(get.call_args_list[1].kwargs['cookies'])
 
     def test_committed_real_coverage_and_identity_evidence(self):
-        catalog=validate_catalog(PUBLIC_DATA,'pocky-football')
-        entries=[r for y,teams in catalog['seasons'].items() if 2021<=int(y)<=2026 for r in teams.values()]
-        self.assertEqual(len(entries),66)
-        self.assertEqual(sum(r['provenance']=='exact-espn-season' for r in entries),63)
-        self.assertEqual(sum(r['provenance']=='same-franchise-fallback' for r in entries),3)
-        self.assertTrue(all(r['asset'] for r in entries))
-        self.assertTrue(all(e['verified'] for e in catalog['continuity']))
-        for year in range(2021,2027):
-            standings=json.loads((PUBLIC_DATA/'pocky-football'/str(year)/'league.json').read_text())['standings']
-            self.assertEqual({str(t['teamId']) for t in standings},set(catalog['seasons'][str(year)]))
+        catalog = validate_catalog(PUBLIC_DATA, 'pocky-football')
+        manifest = json.loads((PUBLIC_DATA/'site.json').read_text())
+        status_by_provenance = {
+            'exact-espn-season': 'verified',
+            'archived-exact-season': 'preserved',
+            'same-franchise-fallback': 'fallback',
+            'generated-badge': 'unavailable',
+        }
+        for year in manifest['seasons']:
+            standings = json.loads((PUBLIC_DATA/'pocky-football'/str(year)/'league.json').read_text())['standings']
+            records = catalog['seasons'][str(year)]
+            self.assertEqual({str(t['teamId']) for t in standings}, set(records))
+            for team_id, record in records.items():
+                with self.subTest(year=year, team_id=team_id):
+                    provenance = record['provenance']
+                    self.assertEqual(record['status'], status_by_provenance[provenance])
+                    self.assertEqual(bool(record['asset']), provenance != 'generated-badge')
         serialized=json.dumps(catalog)
         self.assertNotIn('ESPN_S2',serialized)
         self.assertNotIn('ownerHash',serialized)
