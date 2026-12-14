@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T05:27:56.308016+00:00",
+  "generatedAt": "2026-12-14T19:06:41.640553+00:00",
   "seasons": [
     2021,
     2022,
@@ -13,8 +13,8 @@
   "sources": {
     "nflverse": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv",
-      "sha256": "a400ccc3ebc560064023ea056185c0f43f7dceabf7f8e5c27f5a7f1d07768c96",
-      "cachedAt": "2026-12-11T05:27:55.291698+00:00"
+      "sha256": "c25a244359a1badd0d9cfd7191b80c35bdaf8717043b5e2f00b6170524545abd",
+      "cachedAt": "2026-12-14T19:06:40.903851+00:00"
     }
   },
   "players": [
@@ -578,6 +578,7 @@
         "2026/activity.json",
         "2026/lineups/10.json",
         "2026/lineups/13.json",
+        "2026/lineups/14.json",
         "2026/lineups/2.json",
         "2026/lineups/3.json",
         "2026/lineups/4.json",
@@ -2170,7 +2171,6 @@
         "2026/lineups/11.json",
         "2026/lineups/12.json",
         "2026/lineups/13.json",
-        "2026/lineups/14.json",
         "2026/lineups/5.json",
         "2026/lineups/8.json",
         "2026/teams.json"
@@ -9656,7 +9656,7 @@
         "overallPick": 91,
         "team": "NE"
       },
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qjswiunczrn5xmdiqhlz",
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hcfyuh47s3um8k7gwq7z",
       "headshotValidation": "valid",
       "fieldSources": {
         "name": "espn",
@@ -9726,7 +9726,7 @@
         "overallPick": null,
         "team": null
       },
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jx4io3owliw3l5xve6ta",
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bwjpmojyh2t7lhjpl3uw",
       "headshotValidation": "valid",
       "fieldSources": {
         "name": "espn",
@@ -18498,7 +18498,7 @@
         "overallPick": 36,
         "team": "SF"
       },
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ntgyhqg6hq7fanhhsqiw",
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bx7cvgnszdejmr2durbb",
       "headshotValidation": "valid",
       "fieldSources": {
         "name": "espn",
@@ -26326,7 +26326,7 @@
         "overallPick": 173,
         "team": "CHI"
       },
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/eaejonwaflt9drrs9ika",
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kia454gkscmvdtkvz0mx",
       "headshotValidation": "valid",
       "fieldSources": {
         "name": "espn",
@@ -35165,7 +35165,8 @@
         2022,
         2023,
         2024,
-        2025
+        2025,
+        2026
       ],
       "observedIn": [
         "2022/activity.json",
@@ -35234,7 +35235,10 @@
         "2025/lineups/6.json",
         "2025/lineups/7.json",
         "2025/lineups/8.json",
-        "2025/teams.json"
+        "2025/teams.json",
+        "2026/activity.json",
+        "2026/lineups/14.json",
+        "2026/teams.json"
       ],
       "match": {
         "method": "nflverse_espn_id",
@@ -47709,7 +47713,6 @@
         "2026/lineups/11.json",
         "2026/lineups/12.json",
         "2026/lineups/13.json",
-        "2026/lineups/14.json",
         "2026/lineups/2.json",
         "2026/lineups/3.json",
         "2026/lineups/4.json",
@@ -49556,7 +49559,7 @@
         "overallPick": 39,
         "team": "CLE"
       },
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/loaz6dx5hkl1r5nxi4sg",
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gewglvesah4ng9bznotk",
       "headshotValidation": "valid",
       "fieldSources": {
         "name": "espn",

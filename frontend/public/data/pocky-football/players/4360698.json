@@ -22,7 +22,7 @@
       "team": "NE"
     }
   },
-  "metadataGeneratedAt": "2026-12-11T05:27:56.308016+00:00",
+  "metadataGeneratedAt": "2026-12-14T19:06:41.640553+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -51,26 +51,26 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 7,
-        "points": 60.04,
-        "average": 8.58,
+        "weeks": 8,
+        "points": 62.0,
+        "average": 7.75,
         "high": {
           "season": 2026,
           "week": 12,
           "points": 30.74
         },
-        "starts": 1,
-        "starterPoints": 9.8
+        "starts": 2,
+        "starterPoints": 11.76
       },
       "seasonStats": {
         "gp": 1,
         "points": 9.8,
         "fppg": 9.8,
         "nflStats": {
-          "passYards": 796.0,
+          "passYards": 865.0,
           "passTD": 5.0,
-          "interceptions": 3.0,
-          "rushYards": 82.0,
+          "interceptions": 4.0,
+          "rushYards": 94.0,
           "rushTD": 1.0
         },
         "participationComplete": true,
@@ -379,13 +379,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 18.0,
+            "passYards": 69.0,
+            "passTD": 0,
+            "interceptions": 1.0,
+            "rushAttempts": 2.0,
+            "rushYards": 12.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 14,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 1.96,
           "nflTeam": "PHI",
           "nflOpponent": "IND",
           "rosters": [
@@ -396,9 +415,9 @@
                 "logo": "data/pocky-football/team-logos/52961a8fa3c825dafddd4bbc1a77f78ae42496d74055855682046fe1d88e816e.svg"
               },
               "slot": "QB",
-              "points": null,
+              "points": 1.96,
               "nflTeam": "PHI",
-              "nflOpponent": null
+              "nflOpponent": "IND"
             }
           ]
         },
@@ -501,15 +520,15 @@
     }
   ],
   "career": {
-    "weeks": 7,
-    "points": 60.04,
-    "average": 8.58,
+    "weeks": 8,
+    "points": 62.0,
+    "average": 7.75,
     "high": {
       "season": 2026,
       "week": 12,
       "points": 30.74
     },
-    "starts": 1,
-    "starterPoints": 9.8
+    "starts": 2,
+    "starterPoints": 11.76
   }
 }

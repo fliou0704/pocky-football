@@ -22,7 +22,7 @@
       "team": "IND"
     }
   },
-  "metadataGeneratedAt": "2026-12-11T05:27:56.308016+00:00",
+  "metadataGeneratedAt": "2026-12-14T19:06:41.640553+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,24 +47,24 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 119.2,
-        "average": 9.17,
+        "weeks": 14,
+        "points": 122.9,
+        "average": 8.78,
         "high": {
           "season": 2026,
           "week": 13,
           "points": 16.6
         },
-        "starts": 5,
-        "starterPoints": 37.5
+        "starts": 6,
+        "starterPoints": 41.2
       },
       "seasonStats": {
         "gp": 5,
         "points": 37.5,
         "fppg": 7.5,
         "nflStats": {
-          "receptions": 50.0,
-          "recYards": 565.0,
+          "receptions": 52.0,
+          "recYards": 582.0,
           "recTD": 2.0,
           "rushYards": 7.0
         },
@@ -632,13 +632,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 2.0,
+            "recYards": 17.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 14,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 3.7,
           "nflTeam": "KC",
           "nflOpponent": "CIN",
           "rosters": [
@@ -649,9 +668,9 @@
                 "logo": "data/pocky-football/team-logos/5fab3b832731a39a3558b5f2ef16465538bb9a79c9cb2bdc64fc7df9b13c2e68.webp"
               },
               "slot": "FLEX",
-              "points": null,
+              "points": 3.7,
               "nflTeam": "KC",
-              "nflOpponent": null
+              "nflOpponent": "CIN"
             }
           ]
         },
@@ -3157,15 +3176,15 @@
     }
   ],
   "career": {
-    "weeks": 64,
-    "points": 596.2,
-    "average": 9.32,
+    "weeks": 65,
+    "points": 599.9,
+    "average": 9.23,
     "high": {
       "season": 2023,
       "week": 7,
       "points": 23.5
     },
-    "starts": 14,
-    "starterPoints": 131.1
+    "starts": 15,
+    "starterPoints": 134.8
   }
 }

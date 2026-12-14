@@ -22,7 +22,7 @@
       "team": "DET"
     }
   },
-  "metadataGeneratedAt": "2026-12-11T05:27:56.308016+00:00",
+  "metadataGeneratedAt": "2026-12-14T19:06:41.640553+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,15 +55,15 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 12,
+        "weeks": 13,
         "points": 352.9,
-        "average": 29.41,
+        "average": 27.15,
         "high": {
           "season": 2026,
           "week": 12,
           "points": 48.2
         },
-        "starts": 12,
+        "starts": 13,
         "starterPoints": 352.9
       },
       "seasonStats": {
@@ -623,13 +623,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "did_not_play",
+          "nflStats": {
+            "passAttempts": null,
+            "passYards": null,
+            "passTD": null,
+            "interceptions": null,
+            "rushAttempts": null,
+            "rushYards": null,
+            "rushTD": null,
+            "receptions": null,
+            "recYards": null,
+            "recTD": null,
+            "fgMade": null,
+            "fgAttempts": null,
+            "extraPoints": null,
+            "sacks": null,
+            "defInterceptions": null,
+            "fumbleRecoveries": null,
+            "defTD": null,
+            "pointsAllowed": null
+          },
           "season": 2026,
           "week": 14,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 0.0,
           "nflTeam": "DET",
           "nflOpponent": "TEN",
           "rosters": [
@@ -640,9 +659,9 @@
                 "logo": "data/pocky-football/team-logos/6b6c4939f9e8ccf128fdc02b01b352c60b9ef0e94c3736c7dc5faf96ffa2b6d5.webp"
               },
               "slot": "RB",
-              "points": null,
+              "points": 0.0,
               "nflTeam": "DET",
-              "nflOpponent": null
+              "nflOpponent": "TEN"
             }
           ]
         },
@@ -3263,15 +3282,15 @@
     }
   ],
   "career": {
-    "weeks": 63,
+    "weeks": 64,
     "points": 1324.8,
-    "average": 21.03,
+    "average": 20.7,
     "high": {
       "season": 2025,
       "week": 12,
       "points": 55.4
     },
-    "starts": 58,
+    "starts": 59,
     "starterPoints": 1249.5
   }
 }

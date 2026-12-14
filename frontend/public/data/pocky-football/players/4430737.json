@@ -22,7 +22,7 @@
       "team": "LA"
     }
   },
-  "metadataGeneratedAt": "2026-12-11T05:27:56.308016+00:00",
+  "metadataGeneratedAt": "2026-12-14T19:06:41.640553+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 12,
-        "points": 183.3,
-        "average": 15.28,
+        "weeks": 13,
+        "points": 186.8,
+        "average": 14.37,
         "high": {
           "season": 2026,
           "week": 4,
@@ -71,8 +71,8 @@
         "points": 147.2,
         "fppg": 14.72,
         "nflStats": {
-          "rushAttempts": 155.0,
-          "rushYards": 676.0,
+          "rushAttempts": 161.0,
+          "rushYards": 711.0,
           "rushTD": 7.0,
           "receptions": 43.0,
           "recYards": 287.0,
@@ -623,13 +623,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 6.0,
+            "rushYards": 35.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 14,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 3.5,
           "nflTeam": "LAR",
           "nflOpponent": "SF",
           "rosters": [
@@ -639,10 +658,10 @@
                 "name": "semanto gay and kissed allen ",
                 "logo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp"
               },
-              "slot": "RB",
-              "points": null,
+              "slot": "BE",
+              "points": 3.5,
               "nflTeam": "LAR",
-              "nflOpponent": null
+              "nflOpponent": "SF"
             }
           ]
         },
@@ -4032,9 +4051,9 @@
     }
   ],
   "career": {
-    "weeks": 80,
-    "points": 1004.2,
-    "average": 12.55,
+    "weeks": 81,
+    "points": 1007.7,
+    "average": 12.44,
     "high": {
       "season": 2023,
       "week": 12,

@@ -22,7 +22,7 @@
       "team": "CLE"
     }
   },
-  "metadataGeneratedAt": "2026-12-11T05:27:56.308016+00:00",
+  "metadataGeneratedAt": "2026-12-14T19:06:41.640553+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 12,
+        "weeks": 13,
         "points": 127.2,
-        "average": 10.6,
+        "average": 9.78,
         "high": {
           "season": 2026,
           "week": 7,
@@ -623,13 +623,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "did_not_play",
+          "nflStats": {
+            "passAttempts": null,
+            "passYards": null,
+            "passTD": null,
+            "interceptions": null,
+            "rushAttempts": null,
+            "rushYards": null,
+            "rushTD": null,
+            "receptions": null,
+            "recYards": null,
+            "recTD": null,
+            "fgMade": null,
+            "fgAttempts": null,
+            "extraPoints": null,
+            "sacks": null,
+            "defInterceptions": null,
+            "fumbleRecoveries": null,
+            "defTD": null,
+            "pointsAllowed": null
+          },
           "season": 2026,
           "week": 14,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 0.0,
           "nflTeam": "CLE",
           "nflOpponent": "ATL",
           "rosters": [
@@ -639,10 +658,10 @@
                 "name": "The Trenches PerryG",
                 "logo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
               },
-              "slot": "RB",
-              "points": null,
+              "slot": "BE",
+              "points": 0.0,
               "nflTeam": "CLE",
-              "nflOpponent": null
+              "nflOpponent": "ATL"
             }
           ]
         },
@@ -1580,9 +1599,9 @@
     }
   ],
   "career": {
-    "weeks": 29,
+    "weeks": 30,
     "points": 297.0,
-    "average": 10.24,
+    "average": 9.9,
     "high": {
       "season": 2025,
       "week": 7,

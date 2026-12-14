@@ -22,7 +22,7 @@
       "team": null
     }
   },
-  "metadataGeneratedAt": "2026-12-11T05:27:56.308016+00:00",
+  "metadataGeneratedAt": "2026-12-14T19:06:41.640553+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,8 +55,8 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 12,
-        "points": 86.0,
+        "weeks": 13,
+        "points": 93.2,
         "average": 7.17,
         "high": {
           "season": 2026,
@@ -71,8 +71,8 @@
         "points": 63.9,
         "fppg": 15.97,
         "nflStats": {
-          "rushAttempts": 125.0,
-          "rushYards": 490.0,
+          "rushAttempts": 135.0,
+          "rushYards": 562.0,
           "rushTD": 3.0,
           "receptions": 7.0,
           "recYards": 80.0,
@@ -539,13 +539,32 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 10.0,
+            "rushYards": 72.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 14,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 7.2,
           "nflTeam": "SEA",
           "nflOpponent": "NYG",
           "rosters": []
@@ -1310,9 +1329,9 @@
     }
   ],
   "career": {
-    "weeks": 29,
-    "points": 180.5,
-    "average": 6.22,
+    "weeks": 30,
+    "points": 187.7,
+    "average": 6.26,
     "high": {
       "season": 2026,
       "week": 4,

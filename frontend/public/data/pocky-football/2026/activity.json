@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "season": 2026,
-  "generatedAt": "2026-12-11T05:27:43.201774+00:00",
+  "generatedAt": "2026-12-14T19:06:36.246900+00:00",
   "coverage": {
     "complete": true,
     "status": "independently_verified_counts",
@@ -52,28 +52,28 @@
     "failedPeriods": [],
     "sourceSweepCompleted": true,
     "playerUniverseSweepCompleted": true,
-    "playerUniverseReturnedCount": 1067,
+    "playerUniverseReturnedCount": 1069,
     "knownPlayerCoverageCompleted": true,
-    "requestedPlayerCount": 238,
-    "returnedPlayerCount": 1067,
+    "requestedPlayerCount": 239,
+    "returnedPlayerCount": 1069,
     "missingPlayerCount": 0,
     "failedCardPlayerCount": 0,
     "unknownPlayerNames": 0,
-    "sourceEventCount": 744,
+    "sourceEventCount": 753,
     "sourceUniqueCounts": {
-      "period": 743,
-      "playercard": 301
+      "period": 752,
+      "playercard": 303
     },
-    "sourceAppearances": 1180,
-    "repeatedSourceIdAppearancesMerged": 436,
-    "overlappingSourceIds": 300,
+    "sourceAppearances": 1211,
+    "repeatedSourceIdAppearancesMerged": 458,
+    "overlappingSourceIds": 302,
     "playercardOnlyExecutedCounts": {
       "trade": 1
     },
     "executedPayloadConflictCount": 0,
     "excludedSourceCounts": {
       "FUTURE_ROSTER:EXECUTED": 51,
-      "ROSTER:EXECUTED": 368,
+      "ROSTER:EXECUTED": 375,
       "TRADE_ACCEPT:unspecified": 1,
       "TRADE_DECLINE:EXECUTED": 3,
       "TRADE_PROPOSAL:CANCELED": 1,
@@ -82,9 +82,9 @@
       "WAIVER:FAILED_PLAYERALREADYDROPPED": 4,
       "WAIVER:PENDING": 10
     },
-    "executedMovementCount": 301,
+    "executedMovementCount": 303,
     "firstTimestamp": "2026-09-08T23:52:26.964000+00:00",
-    "lastTimestamp": "2026-12-10T22:26:15.238000+00:00",
+    "lastTimestamp": "2026-12-13T14:46:05.429000+00:00",
     "usesFaab": false,
     "independentCounters": {
       "available": true,
@@ -94,13 +94,13 @@
         {
           "teamId": 1,
           "source": {
-            "acquisitions": 17,
-            "drops": 16,
+            "acquisitions": 19,
+            "drops": 18,
             "trades": 0
           },
           "observed": {
-            "acquisitions": 17,
-            "drops": 16,
+            "acquisitions": 19,
+            "drops": 18,
             "trades": 0
           },
           "acquisitionPeriodDifferences": []
@@ -242,7 +242,7 @@
     "limitation": "Counts verify quantities, not every historical detail. Historical acquisition counters differ for some boundary-period moves; discrepancies remain explicit. No failed claims, private member IDs, or inferred historical waiver priority are published.",
     "communicationFeed": {
       "status": "returned",
-      "topicCount": 141,
+      "topicCount": 143,
       "usedForExecutedMovements": false
     },
     "draft": {
@@ -266,9 +266,9 @@
     "semanticDuplicateGroups": [],
     "issues": [],
     "ownership": {
-      "arrivalsChecked": 279,
-      "departuresChecked": 112,
-      "reAcquisitionsChecked": 41,
+      "arrivalsChecked": 281,
+      "departuresChecked": 114,
+      "reAcquisitionsChecked": 42,
       "anomalies": [],
       "scope": "Executed movement chain including drafts; internal sanity check, not an independent roster reconstruction."
     },
@@ -7689,6 +7689,62 @@
             {
               "playerId": 4038815,
               "name": "Rico Dowdle"
+            }
+          ]
+        }
+      ],
+      "faab": null,
+      "waiverType": null
+    },
+    {
+      "id": "event-44ee5023dd5daf28702c",
+      "season": 2026,
+      "timestamp": "2026-12-13T14:45:19.661000+00:00",
+      "timestampKind": "proposed",
+      "type": "free_agent_add",
+      "week": 14,
+      "status": "executed",
+      "teams": [
+        {
+          "teamId": 1,
+          "playersAdded": [
+            {
+              "playerId": -16025,
+              "name": "49ers D/ST"
+            }
+          ],
+          "playersDropped": [
+            {
+              "playerId": -16004,
+              "name": "Bengals D/ST"
+            }
+          ]
+        }
+      ],
+      "faab": null,
+      "waiverType": null
+    },
+    {
+      "id": "event-bffbf7ca49668b560662",
+      "season": 2026,
+      "timestamp": "2026-12-13T14:46:05.429000+00:00",
+      "timestampKind": "proposed",
+      "type": "free_agent_add",
+      "week": 14,
+      "status": "executed",
+      "teams": [
+        {
+          "teamId": 1,
+          "playersAdded": [
+            {
+              "playerId": 4361529,
+              "name": "Isiah Pacheco"
+            }
+          ],
+          "playersDropped": [
+            {
+              "playerId": 4685512,
+              "name": "Jadarian Price"
             }
           ]
         }

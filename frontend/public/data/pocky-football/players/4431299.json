@@ -22,7 +22,7 @@
       "team": "CHI"
     }
   },
-  "metadataGeneratedAt": "2026-12-11T05:27:56.308016+00:00",
+  "metadataGeneratedAt": "2026-12-14T19:06:41.640553+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,24 +47,24 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 12,
-        "points": 153.9,
-        "average": 12.83,
+        "weeks": 13,
+        "points": 164.2,
+        "average": 12.63,
         "high": {
           "season": 2026,
           "week": 13,
           "points": 29.9
         },
-        "starts": 1,
-        "starterPoints": 5.0
+        "starts": 2,
+        "starterPoints": 15.3
       },
       "seasonStats": {
         "gp": 1,
         "points": 5.0,
         "fppg": 5.0,
         "nflStats": {
-          "receptions": 47.0,
-          "recYards": 789.0,
+          "receptions": 51.0,
+          "recYards": 852.0,
           "recTD": 5.0,
           "rushYards": 0
         },
@@ -613,13 +613,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 4.0,
+            "recYards": 63.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 14,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 10.3,
           "nflTeam": "CHI",
           "nflOpponent": "MIA",
           "rosters": [
@@ -629,10 +648,10 @@
                 "name": "semanto gay and kissed allen ",
                 "logo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp"
               },
-              "slot": "BE",
-              "points": null,
+              "slot": "WR",
+              "points": 10.3,
               "nflTeam": "CHI",
-              "nflOpponent": null
+              "nflOpponent": "MIA"
             }
           ]
         },
@@ -2370,15 +2389,15 @@
     }
   ],
   "career": {
-    "weeks": 46,
-    "points": 444.9,
-    "average": 9.67,
+    "weeks": 47,
+    "points": 455.2,
+    "average": 9.69,
     "high": {
       "season": 2025,
       "week": 2,
       "points": 31.8
     },
-    "starts": 8,
-    "starterPoints": 108.2
+    "starts": 9,
+    "starterPoints": 118.5
   }
 }

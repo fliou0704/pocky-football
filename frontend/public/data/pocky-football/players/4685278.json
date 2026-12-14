@@ -22,7 +22,7 @@
       "team": "CHI"
     }
   },
-  "metadataGeneratedAt": "2026-12-11T05:27:56.308016+00:00",
+  "metadataGeneratedAt": "2026-12-14T19:06:41.640553+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,25 +47,25 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 12,
-        "points": 155.6,
-        "average": 12.97,
+        "weeks": 13,
+        "points": 169.7,
+        "average": 13.05,
         "high": {
           "season": 2026,
           "week": 7,
           "points": 23.7
         },
-        "starts": 7,
-        "starterPoints": 82.3
+        "starts": 8,
+        "starterPoints": 96.4
       },
       "seasonStats": {
         "gp": 7,
         "points": 82.3,
         "fppg": 11.76,
         "nflStats": {
-          "receptions": 59.0,
-          "recYards": 733.0,
-          "recTD": 4.0,
+          "receptions": 61.0,
+          "recYards": 794.0,
+          "recTD": 5.0,
           "rushYards": 33.0
         },
         "participationComplete": true,
@@ -613,13 +613,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 2.0,
+            "recYards": 61.0,
+            "recTD": 1.0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 14,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 14.1,
           "nflTeam": "CHI",
           "nflOpponent": "MIA",
           "rosters": [
@@ -630,9 +649,9 @@
                 "logo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
               },
               "slot": "WR",
-              "points": null,
+              "points": 14.1,
               "nflTeam": "CHI",
-              "nflOpponent": null
+              "nflOpponent": "MIA"
             }
           ]
         },
@@ -1412,15 +1431,15 @@
     }
   ],
   "career": {
-    "weeks": 29,
-    "points": 283.5,
-    "average": 9.78,
+    "weeks": 30,
+    "points": 297.6,
+    "average": 9.92,
     "high": {
       "season": 2025,
       "week": 17,
       "points": 27.8
     },
-    "starts": 8,
-    "starterPoints": 110.1
+    "starts": 9,
+    "starterPoints": 124.2
   }
 }

@@ -22,7 +22,7 @@
       "team": "CAR"
     }
   },
-  "metadataGeneratedAt": "2026-12-11T05:27:56.308016+00:00",
+  "metadataGeneratedAt": "2026-12-14T19:06:41.640553+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,13 +55,13 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 12,
-        "points": 12.1,
-        "average": 1.01,
+        "weeks": 13,
+        "points": 27.0,
+        "average": 2.08,
         "high": {
           "season": 2026,
-          "week": 1,
-          "points": 7.2
+          "week": 14,
+          "points": 14.9
         },
         "starts": 0,
         "starterPoints": null
@@ -71,12 +71,12 @@
         "points": 0,
         "fppg": null,
         "nflStats": {
-          "rushAttempts": 11.0,
-          "rushYards": 34.0,
+          "rushAttempts": 19.0,
+          "rushYards": 69.0,
           "rushTD": 0,
-          "receptions": 4.0,
-          "recYards": 47.0,
-          "recTD": 0
+          "receptions": 6.0,
+          "recYards": 81.0,
+          "recTD": 1.0
         },
         "participationComplete": true,
         "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
@@ -527,13 +527,32 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 8.0,
+            "rushYards": 35.0,
+            "rushTD": 0,
+            "receptions": 2.0,
+            "recYards": 34.0,
+            "recTD": 1.0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 14,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 14.9,
           "nflTeam": "CAR",
           "nflOpponent": "NO",
           "rosters": []
@@ -1483,13 +1502,13 @@
     }
   ],
   "career": {
-    "weeks": 29,
-    "points": 19.6,
-    "average": 0.68,
+    "weeks": 30,
+    "points": 34.5,
+    "average": 1.15,
     "high": {
       "season": 2026,
-      "week": 1,
-      "points": 7.2
+      "week": 14,
+      "points": 14.9
     },
     "starts": 0,
     "starterPoints": null

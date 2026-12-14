@@ -22,7 +22,7 @@
       "team": "HOU"
     }
   },
-  "metadataGeneratedAt": "2026-12-11T05:27:56.308016+00:00",
+  "metadataGeneratedAt": "2026-12-14T19:06:41.640553+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,24 +47,24 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 12,
-        "points": 151.5,
-        "average": 12.62,
+        "weeks": 13,
+        "points": 166.8,
+        "average": 12.83,
         "high": {
           "season": 2026,
           "week": 4,
           "points": 30.8
         },
-        "starts": 10,
-        "starterPoints": 151.5
+        "starts": 11,
+        "starterPoints": 166.8
       },
       "seasonStats": {
         "gp": 10,
         "points": 151.5,
         "fppg": 15.15,
         "nflStats": {
-          "receptions": 49.0,
-          "recYards": 653.0,
+          "receptions": 56.0,
+          "recYards": 736.0,
           "recTD": 6.0,
           "rushYards": 12.0
         },
@@ -613,13 +613,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 7.0,
+            "recYards": 83.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 14,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 15.3,
           "nflTeam": "HOU",
           "nflOpponent": "WSH",
           "rosters": [
@@ -630,9 +649,9 @@
                 "logo": "data/pocky-football/team-logos/6b6c4939f9e8ccf128fdc02b01b352c60b9ef0e94c3736c7dc5faf96ffa2b6d5.webp"
               },
               "slot": "WR",
-              "points": null,
+              "points": 15.3,
               "nflTeam": "HOU",
-              "nflOpponent": null
+              "nflOpponent": "WSH"
             }
           ]
         },
@@ -4081,15 +4100,15 @@
     }
   ],
   "career": {
-    "weeks": 80,
-    "points": 945.8,
-    "average": 11.82,
+    "weeks": 81,
+    "points": 961.1,
+    "average": 11.87,
     "high": {
       "season": 2023,
       "week": 4,
       "points": 35.8
     },
-    "starts": 50,
-    "starterPoints": 773.7
+    "starts": 51,
+    "starterPoints": 789.0
   }
 }

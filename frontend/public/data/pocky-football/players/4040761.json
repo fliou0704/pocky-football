@@ -22,7 +22,7 @@
       "team": "BUF"
     }
   },
-  "metadataGeneratedAt": "2026-12-11T05:27:56.308016+00:00",
+  "metadataGeneratedAt": "2026-12-14T19:06:41.640553+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 12,
-        "points": 55.8,
-        "average": 4.65,
+        "weeks": 13,
+        "points": 57.1,
+        "average": 4.39,
         "high": {
           "season": 2026,
           "week": 7,
@@ -71,8 +71,8 @@
         "points": 6.2,
         "fppg": 3.1,
         "nflStats": {
-          "rushAttempts": 57.0,
-          "rushYards": 169.0,
+          "rushAttempts": 61.0,
+          "rushYards": 182.0,
           "rushTD": 1.0,
           "receptions": 13.0,
           "recYards": 79.0,
@@ -527,13 +527,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 4.0,
+            "rushYards": 13.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 14,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 1.3,
           "nflTeam": "NYG",
           "nflOpponent": "SEA",
           "rosters": [
@@ -544,9 +563,9 @@
                 "logo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg"
               },
               "slot": "BE",
-              "points": null,
+              "points": 1.3,
               "nflTeam": "NYG",
-              "nflOpponent": null
+              "nflOpponent": "SEA"
             }
           ]
         },
@@ -3995,9 +4014,9 @@
     }
   ],
   "career": {
-    "weeks": 79,
-    "points": 695.44,
-    "average": 8.8,
+    "weeks": 80,
+    "points": 696.74,
+    "average": 8.71,
     "high": {
       "season": 2021,
       "week": 18,

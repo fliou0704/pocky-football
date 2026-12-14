@@ -22,7 +22,7 @@
       "team": "LV"
     }
   },
-  "metadataGeneratedAt": "2026-12-11T05:27:56.308016+00:00",
+  "metadataGeneratedAt": "2026-12-14T19:06:41.640553+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,9 +47,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 12,
-        "points": 121.6,
-        "average": 10.13,
+        "weeks": 13,
+        "points": 141.3,
+        "average": 10.87,
         "high": {
           "season": 2026,
           "week": 6,
@@ -63,9 +63,9 @@
         "points": 0,
         "fppg": null,
         "nflStats": {
-          "receptions": 37.0,
-          "recYards": 612.0,
-          "recTD": 4.0,
+          "receptions": 42.0,
+          "recYards": 699.0,
+          "recTD": 5.0,
           "rushYards": -6.0
         },
         "participationComplete": true,
@@ -553,13 +553,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 5.0,
+            "recYards": 87.0,
+            "recTD": 1.0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 14,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 19.7,
           "nflTeam": "LV",
           "nflOpponent": "LAC",
           "rosters": [
@@ -570,9 +589,9 @@
                 "logo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp"
               },
               "slot": "BE",
-              "points": null,
+              "points": 19.7,
               "nflTeam": "LV",
-              "nflOpponent": null
+              "nflOpponent": "LAC"
             }
           ]
         },
@@ -1371,9 +1390,9 @@
     }
   ],
   "career": {
-    "weeks": 29,
-    "points": 283.3,
-    "average": 9.77,
+    "weeks": 30,
+    "points": 303.0,
+    "average": 10.1,
     "high": {
       "season": 2025,
       "week": 3,

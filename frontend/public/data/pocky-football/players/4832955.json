@@ -22,7 +22,7 @@
       "team": "KC"
     }
   },
-  "metadataGeneratedAt": "2026-12-11T05:27:56.308016+00:00",
+  "metadataGeneratedAt": "2026-12-14T19:06:41.640553+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 12,
-        "points": 145.8,
-        "average": 12.15,
+        "weeks": 13,
+        "points": 146.2,
+        "average": 11.25,
         "high": {
           "season": 2026,
           "week": 10,
@@ -71,8 +71,8 @@
         "points": 85.0,
         "fppg": 21.25,
         "nflStats": {
-          "rushAttempts": 89.0,
-          "rushYards": 387.0,
+          "rushAttempts": 90.0,
+          "rushYards": 391.0,
           "rushTD": 3.0,
           "receptions": 31.0,
           "recYards": 401.0,
@@ -599,13 +599,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 1.0,
+            "rushYards": 4.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 14,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 0.4,
           "nflTeam": "KC",
           "nflOpponent": "CIN",
           "rosters": [
@@ -615,10 +634,10 @@
                 "name": "semanto gay and kissed allen ",
                 "logo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp"
               },
-              "slot": "RB",
-              "points": null,
+              "slot": "BE",
+              "points": 0.4,
               "nflTeam": "KC",
-              "nflOpponent": null
+              "nflOpponent": "CIN"
             }
           ]
         },
@@ -759,9 +778,9 @@
     }
   ],
   "career": {
-    "weeks": 12,
-    "points": 145.8,
-    "average": 12.15,
+    "weeks": 13,
+    "points": 146.2,
+    "average": 11.25,
     "high": {
       "season": 2026,
       "week": 10,

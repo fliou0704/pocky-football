@@ -22,7 +22,7 @@
       "team": "CAR"
     }
   },
-  "metadataGeneratedAt": "2026-12-11T05:27:56.308016+00:00",
+  "metadataGeneratedAt": "2026-12-14T19:06:41.640553+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -51,9 +51,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 12,
-        "points": 211.0,
-        "average": 17.58,
+        "weeks": 13,
+        "points": 239.18,
+        "average": 18.4,
         "high": {
           "season": 2026,
           "week": 1,
@@ -67,10 +67,10 @@
         "points": 106.84,
         "fppg": 15.26,
         "nflStats": {
-          "passYards": 3210.0,
-          "passTD": 22.0,
+          "passYards": 3522.0,
+          "passTD": 26.0,
           "interceptions": 7.0,
-          "rushYards": 46.0,
+          "rushYards": 43.0,
           "rushTD": 1.0
         },
         "participationComplete": true,
@@ -594,13 +594,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 30.0,
+            "passYards": 312.0,
+            "passTD": 4.0,
+            "interceptions": 0,
+            "rushAttempts": 3.0,
+            "rushYards": -3.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 14,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 28.18,
           "nflTeam": "CAR",
           "nflOpponent": "NO",
           "rosters": [
@@ -611,9 +630,9 @@
                 "logo": "data/pocky-football/team-logos/52961a8fa3c825dafddd4bbc1a77f78ae42496d74055855682046fe1d88e816e.svg"
               },
               "slot": "BE",
-              "points": null,
+              "points": 28.18,
               "nflTeam": "CAR",
-              "nflOpponent": null
+              "nflOpponent": "NO"
             }
           ]
         },
@@ -1468,9 +1487,9 @@
     }
   ],
   "career": {
-    "weeks": 29,
-    "points": 367.38,
-    "average": 12.67,
+    "weeks": 30,
+    "points": 395.56,
+    "average": 13.19,
     "high": {
       "season": 2026,
       "week": 1,

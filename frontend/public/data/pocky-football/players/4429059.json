@@ -22,7 +22,7 @@
       "team": "HOU"
     }
   },
-  "metadataGeneratedAt": "2026-12-11T05:27:56.308016+00:00",
+  "metadataGeneratedAt": "2026-12-14T19:06:41.640553+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 12,
-        "points": 95.1,
-        "average": 7.93,
+        "weeks": 13,
+        "points": 103.6,
+        "average": 7.97,
         "high": {
           "season": 2026,
           "week": 5,
@@ -71,11 +71,11 @@
         "points": 19.2,
         "fppg": 9.6,
         "nflStats": {
-          "rushAttempts": 124.0,
-          "rushYards": 449.0,
+          "rushAttempts": 137.0,
+          "rushYards": 489.0,
           "rushTD": 2.0,
-          "receptions": 22.0,
-          "recYards": 162.0,
+          "receptions": 25.0,
+          "recYards": 177.0,
           "recTD": 0
         },
         "participationComplete": true,
@@ -623,13 +623,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 13.0,
+            "rushYards": 40.0,
+            "rushTD": 0,
+            "receptions": 3.0,
+            "recYards": 15.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 14,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 8.5,
           "nflTeam": "HOU",
           "nflOpponent": "WSH",
           "rosters": [
@@ -640,9 +659,9 @@
                 "logo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp"
               },
               "slot": "BE",
-              "points": null,
+              "points": 8.5,
               "nflTeam": "HOU",
-              "nflOpponent": null
+              "nflOpponent": "WSH"
             }
           ]
         },
@@ -1554,8 +1573,8 @@
     }
   ],
   "career": {
-    "weeks": 29,
-    "points": 246.2,
+    "weeks": 30,
+    "points": 254.7,
     "average": 8.49,
     "high": {
       "season": 2025,

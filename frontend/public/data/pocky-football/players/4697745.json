@@ -22,7 +22,7 @@
       "team": "BAL"
     }
   },
-  "metadataGeneratedAt": "2026-12-11T05:27:56.308016+00:00",
+  "metadataGeneratedAt": "2026-12-14T19:06:41.640553+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -43,15 +43,15 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 12,
+        "weeks": 13,
         "points": 66.0,
-        "average": 5.5,
+        "average": 5.08,
         "high": {
           "season": 2026,
           "week": 1,
           "points": 14.0
         },
-        "starts": 7,
+        "starts": 8,
         "starterPoints": 13.0
       },
       "seasonStats": {
@@ -548,13 +548,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "did_not_play",
+          "nflStats": {
+            "passAttempts": null,
+            "passYards": null,
+            "passTD": null,
+            "interceptions": null,
+            "rushAttempts": null,
+            "rushYards": null,
+            "rushTD": null,
+            "receptions": null,
+            "recYards": null,
+            "recTD": null,
+            "fgMade": null,
+            "fgAttempts": null,
+            "extraPoints": null,
+            "sacks": null,
+            "defInterceptions": null,
+            "fumbleRecoveries": null,
+            "defTD": null,
+            "pointsAllowed": null
+          },
           "season": 2026,
           "week": 14,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 0.0,
           "nflTeam": "BAL",
           "nflOpponent": "TB",
           "rosters": [
@@ -565,9 +584,9 @@
                 "logo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp"
               },
               "slot": "K",
-              "points": null,
+              "points": 0.0,
               "nflTeam": "BAL",
-              "nflOpponent": null
+              "nflOpponent": "TB"
             }
           ]
         },
@@ -1456,15 +1475,15 @@
     }
   ],
   "career": {
-    "weeks": 29,
+    "weeks": 30,
     "points": 206.0,
-    "average": 7.1,
+    "average": 6.87,
     "high": {
       "season": 2026,
       "week": 1,
       "points": 14.0
     },
-    "starts": 16,
+    "starts": 17,
     "starterPoints": 87.0
   }
 }
