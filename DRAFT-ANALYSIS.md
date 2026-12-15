@@ -16,7 +16,7 @@ Python supplies every analytic result in `draft-analysis.json`. React resolves c
 
 ## Active manager scope
 
-Resolve managers using the existing explicit `draft-manager-identities.json` memberships with expected owner-name checks. Determine the active set from the **latest available season's standings**, currently 2026, not from historical team names or reused ESPN IDs. Apply this same set before every Summary aggregate, positional ranking, tendency, rookie analysis and historical trend. Historical seasons still include all draft entries and all participating managers. Unmapped or changed owners retain season-specific identities; duplicate memberships fail generation.
+Resolve managers using the existing explicit `leagues/<slug>/draft-manager-identities.json` memberships with expected owner-name checks. Determine the active set from the **latest available season's standings**, currently 2026, not from historical team names or reused ESPN IDs. Apply this same set before every Summary aggregate, positional ranking, tendency, rookie analysis and historical trend. Historical seasons still include all draft entries and all participating managers. Unmapped or changed owners retain season-specific identities; duplicate memberships fail generation.
 
 ## Unevaluable-pick investigation
 

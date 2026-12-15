@@ -15,9 +15,13 @@ def summary(rows):
     scored = [r for r in rows if r['status'] == 'final' and numeric(r['points'])]
     starters = [(r, s) for r in rows if r['status'] == 'final' for s in r['rosters']
                 if s['slot'] in STARTERS and numeric(s['points'])]
+    # Preserve the published Python 3.11 left-to-right total on newer runtimes.
+    total = 0
+    for row in scored:
+        total += row['points']
     best = max(scored, key=lambda r: (r['points'], -r['season'], -r['week']), default=None)
-    return {'weeks': len(scored), 'points': round(sum(r['points'] for r in scored), 2) if scored else None,
-            'average': round(sum(r['points'] for r in scored)/len(scored), 2) if scored else None,
+    return {'weeks': len(scored), 'points': round(total, 2) if scored else None,
+            'average': round(total/len(scored), 2) if scored else None,
             'high': {k:best[k] for k in ('season','week','points')} if best else None,
             'starts':len(starters), 'starterPoints':round(sum(s['points'] for _,s in starters),2) if starters else None}
 
@@ -79,7 +83,7 @@ def build_players(output, slug, years):
                     **{field:[team_map[tid] for tid in sorted(tids)] for field,tids in movement.items()}})
         score_map={p['playerId']:p for p in scoring['players']}
         status={}
-        for match in teams['matchups']:
+        for match in teams.get('weeklyMatchups', teams['matchups']):
             w=match['week']; current=match['status']
             if current not in ('bye','upcoming'):status[w]='live' if current=='live' or status.get(w)=='live' else 'final'
         for pid in sorted(present):

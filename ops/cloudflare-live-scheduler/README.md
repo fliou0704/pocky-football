@@ -3,6 +3,18 @@
 Football Worker only: `pocky-football-live-scheduler`. Do not deploy from the
 Basketball Brawl directory or alter its Worker/token/configuration.
 
+## Deployment targets
+
+Complete the [database cutover](../../supabase/README.md) before enabling dispatch.
+Keep the existing Worker name to avoid creating a competing cron. In
+`wrangler.jsonc`, add one entry per initialized deployment to `vars.TARGETS`.
+Each entry has a unique `repository` (owner/repo) and `slug` matching the
+deployment configuration. The Worker sends `expected_league` to the main
+branch of each repository's pages.yml workflow. A failure is reported by
+slug after all targets have been attempted. For a single-site rollback remove
+only its target and restore its GitHub fallback. Disabling the Worker affects
+every site.
+
 ## GitHub changes
 
 The existing scheduler uses five-minute UTC slots. NFL game-window logic is
@@ -13,7 +25,8 @@ main/public rollback safety, then publish/read back Supabase. They skip Node,
 Vite, Pages artifacts/deployment and public exact-generation verification.
 The Git generation and full base remain recoverable across fresh runners;
 Supabase retains its atomic revision/week/source-time guards. Unchanged runs
-skip Git writes and Supabase writes, but still check latest main and readback.
+skip Git writes and repeat the scoped RPC for authorization and public readback.
+An unchanged revision leaves the stored row intact.
 Supabase failure now fails the live job and leaves the persisted candidate for
 the next tick to retry; scheduler completion requires successful publication.
 Full reconciliations and code pushes retain the existing Pages pipeline. A period
@@ -33,7 +46,7 @@ publisher is introduced.
 - Cloudflare Wrangler login to your account, or `CLOUDFLARE_API_TOKEN` with Workers
   Scripts Edit for the intended account and `CLOUDFLARE_ACCOUNT_ID`.
 - A **new/restricted fine-grained GitHub token**, selecting only
-  `fliou0704/pocky-football`, repository **Actions: read/write** (metadata read is
+  the configured deployment repositories, repository **Actions: read/write** (metadata read is
   implicit). Store it only as Cloudflare secret `GITHUB_DISPATCH_TOKEN`.
 - No ESPN or Supabase credentials in Cloudflare. Do not copy a basketball token.
 

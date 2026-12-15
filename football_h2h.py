@@ -40,6 +40,8 @@ def pair_view(seasons, first, second):
                 continue
             historical.append(row(match['week'], a, b, match['winnerTeamId'],
                                   match['isPlayoff'], match['roundLabel'], True))
+            if 'scoringWeeks' in match:
+                historical[-1]['scoringWeeks'] = match['scoringWeeks']
             actual_weeks.add(match['week'])
         def scores(team_id):
             return {w['week']: w['score'] for w in data['teams'][str(team_id)]['weeks']

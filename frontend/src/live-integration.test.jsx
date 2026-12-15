@@ -19,7 +19,7 @@ const sources={
  [prefix+'league.json']:JSON.stringify({...league,league:{...league.league,complete:false}}),
 };
 const fixtureData=path=>sources[path] ?? raw(path);
-const live={schemaVersion:1,season:2026,week,baseGenerationId:'base',
+const live={schemaVersion:1,leagueId:league.league.id,season:2026,week,baseGenerationId:'base',
  matchups:teams.matchups.filter(m=>m.week===week).map(m=>({...m,status:'live',homeScore:11.25,awayScore:11.25})),
  lineups:{teams:{[teamId]:[
   {playerId:101,name:'Fixture Starter',position:'QB',slot:'QB',points:1.25},

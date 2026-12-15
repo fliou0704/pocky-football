@@ -143,8 +143,51 @@ def build_season(league, config, slug, logo_resolver, detail_writer=None, logo_r
                                    "formerPlayers": former_players(history, team_id, current_roster)}
     teams_data = {"schemaVersion": 1, "leagueId": league.league_id, "season": league.year,
                   "complete": complete, "teams": team_data, "matchups": matchups}
+    if complete:
+        add_scoring_weeks(teams_data, getattr(league.settings, "matchup_periods", {}), raw["schedule"])
     validate_season(league_data, teams_data)
     return league_data, teams_data
+
+
+def add_scoring_weeks(data, periods, schedule):
+    """Keep official bracket totals and expose weekly scores for completed multi-week playoffs."""
+    weeks = {int(k): sorted(map(int, v)) for k, v in periods.items()}
+    if not any(len(v) > 1 for v in weeks.values()):
+        return
+    raw = {(int(row['matchupPeriodId']), row['home']['teamId']): row for row in schedule}
+    weekly = []
+    for match in data['matchups']:
+        period = match['week']
+        span = weeks.get(period, [period])
+        if span == [period]:
+            weekly.append(match)
+            continue
+        match['scoringWeeks'] = span
+        row = raw[period, match['homeTeamId']]
+        legs = []
+        for week in span:
+            leg = {**match, 'week':week}
+            if match['status'] == 'final':
+                for side in ('home', 'away'):
+                    points = row[side]['pointsByScoringPeriod'].get(str(week))
+                    if points is None:
+                        raise ValueError('Missing weekly playoff points')
+                    leg[side+'Score'] = _number(points)
+                delta = leg['homeScore'] - leg['awayScore']
+                leg['winnerTeamId'] = (leg['homeTeamId'] if delta > 0 else
+                                       leg['awayTeamId'] if delta < 0 else None)
+            legs.append(leg)
+        if match['status'] == 'final':
+            for field in ('homeScore','awayScore'):
+                if abs(sum(leg[field] for leg in legs) - match[field]) > .05:
+                    raise ValueError('Weekly playoff points disagree with round total')
+        weekly.extend(legs)
+    for team in data['teams'].values():
+        for row in team['weeks']:
+            period = row['week']
+            if weeks.get(period, [period]) != [period]:
+                row['scoringWeeks'] = weeks[period]
+    data['weeklyMatchups'] = sorted(weekly, key=lambda m:(m['week'],m['homeTeamId']))
 
 
 def validate_season(league_data, teams_data):

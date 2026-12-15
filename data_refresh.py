@@ -18,7 +18,7 @@ from contextlib import contextmanager
 
 from football_exporter import ROOT, PUBLIC_DATA, read_config, write_json
 
-SLUG = 'pocky-football'
+from league_config import SLUG
 META = 'refresh.json'
 
 
@@ -34,7 +34,7 @@ def read(path):
 
 def snapshots(root):
     root = Path(root)
-    return {str(p.relative_to(root)): read(p) for p in sorted(root.rglob('*.json'))
+    return {p.relative_to(root).as_posix(): read(p) for p in sorted(root.rglob('*.json'))
             if p.name != META}
 
 
@@ -46,7 +46,7 @@ def hashes(root):
 
 def asset_hashes(root):
     folder = Path(root)/SLUG/'team-logos'
-    return {str(p.relative_to(root)): hashlib.sha256(p.read_bytes()).hexdigest()
+    return {p.relative_to(root).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
             for p in sorted(folder.glob('*')) if p.is_file() and re.fullmatch(r'[a-f0-9]{64}\.(svg|webp)', p.name)}
 
 
@@ -100,8 +100,9 @@ def validate(root, baseline=None, require_metadata=False):
     def get(name):
         require(name in data, 'Missing required JSON: ' + name)
         return data[name]
+    require(all(p.name in (SLUG, 'site.json') for p in Path(root).iterdir()), 'Unexpected league data')
     site = get('site.json')
-    require(set(site['seasons']) == years, 'Expected seasons missing')
+    require(site['seasons'] == sorted(years, reverse=True), 'Expected seasons missing')
     require(site['leaguePath'] == f'{SLUG}/{year}/league.json', 'Incorrect active season')
     for y in sorted(years):
         prefix = f'{SLUG}/{y}/'
@@ -223,17 +224,24 @@ def update_derived_metadata(root, builder='team-of-week-v2'):
 
 @contextmanager
 def refresh_lock(output):
-    import fcntl
+    if os.name == 'nt':
+        import msvcrt
+    else:
+        import fcntl
     key = hashlib.sha256(str(Path(output).resolve()).encode()).hexdigest()[:20]
-    with open(Path(tempfile.gettempdir())/('pocky-refresh-'+key+'.lock'), 'a') as lock:
+    with open(Path(tempfile.gettempdir())/('football-refresh-'+key+'.lock'), 'a') as lock:
         try:
-            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            if os.name == 'nt':
+                lock.seek(0)
+                try:
+                    msvcrt.locking(lock.fileno(), msvcrt.LK_NBLCK, 1)
+                except PermissionError as exc:
+                    raise BlockingIOError from exc
+            else:
+                fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         except BlockingIOError:
             raise ReleaseError('Another refresh owns this data directory') from None
-        try:
-            yield
-        finally:
-            fcntl.flock(lock, fcntl.LOCK_UN)
+        yield  # Closing the file releases the lock on both platforms.
 
 
 def refresh(output=PUBLIC_DATA, generator=None, mode='full'):
@@ -245,24 +253,58 @@ def refresh(output=PUBLIC_DATA, generator=None, mode='full'):
             print(f'Refresh total (collection, JSON, staging, validation): {time.perf_counter()-started:.3f}s', flush=True)
 
 
+def validate_import(root):
+    """Reject partial history before it becomes the immutable baseline."""
+    folder = root / SLUG
+    require(not (folder / 'live.json').exists(), 'Unexpected live overlay on initial import')
+    for year in read(root / 'site.json')['seasons']:
+        season = folder / str(year)
+        require(read(season / 'draft.json')['coverage']['complete'], f'Incomplete draft for {year}')
+        require(read(season / 'activity.json')['coverage']['status'] in
+                ('independently_verified_counts', 'likely_complete'), f'Incomplete activity for {year}')
+        for name in ('player-scoring', 'player-games'):
+            require(read(season / (name + '.json'))['players'], f'Empty {name} for {year}')
+        for match in read(season / 'teams.json')['matchups']:
+            if match['status'] == 'final':
+                week = match['week']
+                path = season / 'lineups' / f'{week}.json'
+                require(path.is_file(), f'Missing lineups for {year} week {week}')
+                teams = read(path)['teams']
+                require(all(teams.get(str(match[side])) for side in ('homeTeamId', 'awayTeamId')),
+                        f'Incomplete lineups for {year} week {week}')
+
+
 def _refresh(output=PUBLIC_DATA, generator=None, mode='full'):
     if mode == 'live':
         return _refresh_live(Path(output))
     from football_exporter import generate
     from football_http import instrument
     output = Path(output)
-    with tempfile.TemporaryDirectory() as tmp:
+    initializing = mode == 'initialize'
+    require(mode in ('initialize', 'full'), 'Unknown refresh mode')
+    if initializing:
+        require(not output.is_symlink() and (not output.exists() or
+                (output.is_dir() and not any(output.iterdir()))),
+                'Initialization requires an empty data directory. Use full for an existing league.')
+        output.parent.mkdir(parents=True, exist_ok=True)
+    else:
+        require((output / 'site.json').is_file(), 'Missing baseline. Run initialize first.')
+    baseline = None if initializing else output
+    # A sibling staging directory allows the entire first release to be renamed in one operation.
+    with tempfile.TemporaryDirectory(dir=output.parent if initializing else None) as tmp:
         candidate = Path(tmp) / 'data'
-        shutil.copytree(output, candidate)
-        with instrument(mode) as metrics:
-            if mode == 'full':
-                (candidate / SLUG / 'live.json').unlink(missing_ok=True)
-                (generator or generate)(SLUG, output=candidate, current_only=True)
-            else:
-                raise ValueError('Unknown refresh mode')
+        if initializing:
+            candidate.mkdir()
+        else:
+            shutil.copytree(output, candidate)
+            (candidate / SLUG / 'live.json').unlink(missing_ok=True)
+        with instrument(mode):
+            (generator or generate)(SLUG, output=candidate, current_only=not initializing)
         (candidate / SLUG / META).unlink(missing_ok=True)
-        home = validate(candidate, baseline=output)
-        changed = semantic(snapshots(candidate)) != semantic(snapshots(output))
+        home = validate(candidate, baseline=baseline)
+        if initializing:
+            validate_import(candidate)
+        changed = initializing or semantic(snapshots(candidate)) != semantic(snapshots(output))
         print(f'ESPN fetched=true; validation=passed; sportsChanged={str(changed).lower()}')
         if not changed and (output / SLUG / META).exists():
             print('No semantic changes; retaining persisted generation (no metadata-only commit). '
@@ -278,7 +320,12 @@ def _refresh(output=PUBLIC_DATA, generator=None, mode='full'):
             'assetHashes': asset_hashes(candidate),
             'mode': mode,
         })
-        validate(candidate, baseline=output, require_metadata=True)
+        validate(candidate, baseline=baseline, require_metadata=True)
+        if initializing:
+            if output.exists():
+                output.rmdir()  # Fails safely if another process populated it.
+            candidate.rename(output)
+            return True
         # No candidate file reaches the working tree before the whole release validates.
         if not (candidate/SLUG/'live.json').exists():
             (output/SLUG/'live.json').unlink(missing_ok=True)
@@ -293,8 +340,8 @@ def _refresh_live(output):
     home = validate(output, require_metadata=True)
     prior = read(output/SLUG/META)
     def base_bytes(root):
-        return {str(p.relative_to(root)):hashlib.sha256(p.read_bytes()).hexdigest()
-                for p in root.rglob('*') if p.is_file() and str(p.relative_to(root)) not in (f'{SLUG}/live.json',f'{SLUG}/{META}')}
+        return {p.relative_to(root).as_posix():hashlib.sha256(p.read_bytes()).hexdigest()
+                for p in root.rglob('*') if p.is_file() and p.relative_to(root).as_posix() not in (f'{SLUG}/live.json',f'{SLUG}/{META}')}
     before = base_bytes(output)
     with tempfile.TemporaryDirectory() as tmp:
         candidate = Path(tmp)/'data'
@@ -345,7 +392,7 @@ def persist(cwd=ROOT):
                 'Refusing to commit unrelated staged files')
         print(f'Changed generated data files={len(paths)}')
         git('-c', 'user.name=github-actions[bot]', '-c', 'user.email=41898282+github-actions[bot]@users.noreply.github.com',
-            'commit', '-m', 'chore(data): refresh Pocky Football snapshots', cwd=cwd)
+            'commit', '-m', f'chore(data): refresh {SLUG} snapshots', cwd=cwd)
         # A non-fast-forward or protected-branch rejection is fatal; never force or deploy anyway.
         git('push', 'origin', 'HEAD:main', cwd=cwd)
     revision = git('rev-parse', 'HEAD', cwd=cwd)
@@ -357,7 +404,7 @@ def public_check(root=PUBLIC_DATA, exact=False, attempts=1):
     import requests
     local_path = Path(root) / SLUG / META
     local = read(local_path) if local_path.exists() else None
-    base = 'https://fliou0704.github.io/pocky-football/data/'
+    base = read_config(SLUG)['siteUrl'].rstrip('/') + '/data/'
     for attempt in range(attempts):
         try:
             response = requests.get(base+SLUG+'/'+META, params={'run': os.environ.get('GITHUB_RUN_ID', ''),
@@ -401,17 +448,23 @@ def public_check(root=PUBLIC_DATA, exact=False, attempts=1):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('command', choices=('refresh', 'validate', 'persist', 'guard', 'verify', 'plan', 'complete'))
-    parser.add_argument('--mode', choices=('full', 'live'), default='full')
+    parser.add_argument('--mode', choices=('full', 'live', 'initialize'), default='full')
     parser.add_argument('--dry-run', action='store_true')
     parser.add_argument('--reconcile-on-period-change', action='store_true')
-    parser.add_argument('--state', type=Path, default=ROOT/'.cache/live-schedule/state.json')
+    parser.add_argument('--state', type=Path, default=ROOT/'.cache/live-schedule'/SLUG/str(read_config(SLUG)['season'])/'state.json')
     args = parser.parse_args()
     try:
         if args.command == 'refresh':
+            if args.mode != 'initialize' and os.environ.get('GITHUB_ACTIONS') == 'true':
+                path = PUBLIC_DATA / SLUG / META
+                if path.exists() and read(path).get('mode') == 'initialize':
+                    # A failed deployment must not be superseded by a live-only release.
+                    public_check(exact=True)
             if args.dry_run:
                 with tempfile.TemporaryDirectory() as tmp:
                     target = Path(tmp)/'data'
-                    shutil.copytree(PUBLIC_DATA, target)
+                    if PUBLIC_DATA.exists():
+                        shutil.copytree(PUBLIC_DATA, target)
                     changed = refresh(target, mode=args.mode)
                 print('Dry run: no working-tree data promoted or published')
             else:
@@ -426,7 +479,9 @@ def main():
                     changed = refresh(mode='full')
             if os.environ.get('GITHUB_OUTPUT'):
                 with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
-                    output.write(f'changed={str(changed).lower()}\nmode={args.mode}\n')
+                    # Initialization publishes a full Pages release and completes the full schedule slot.
+                    release_mode = 'full' if args.mode == 'initialize' else args.mode
+                    output.write(f'changed={str(changed).lower()}\nmode={release_mode}\n')
         elif args.command == 'plan':
             from football_schedule import plan
             from football_http import instrument

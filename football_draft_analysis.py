@@ -1,5 +1,6 @@
 """Offline, position-aware draft evaluation from normalized football snapshots."""
 import json
+from league_config import SLUG, manager_identities
 import math
 from collections import defaultdict
 from pathlib import Path
@@ -440,10 +441,10 @@ def build_audit(seasons, root, metadata):
             'scope': 'Previous coverage exclusions in completed seasons; incomplete seasons are separately provisional.'}
 
 
-def build_draft_analysis(output='frontend/public/data', slug='pocky-football', years=None):
+def build_draft_analysis(output='frontend/public/data', slug=SLUG, years=None):
     root = Path(output) / slug
     read = lambda path: json.loads(path.read_text()) if path.exists() else {}
-    identities = identity_lookup(read(ROOT / 'draft-manager-identities.json'))
+    identities = identity_lookup(manager_identities(slug))
     metadata = {p['espnId']: p for p in read(root/'players.json').get('players', [])}
     years = sorted(years or [int(p.name) for p in root.iterdir() if p.name.isdigit() and read(p/'draft.json').get('picks')])
     seasons = {str(y): analyze_season(y, read(root/f'{y}/league.json'), read(root/f'{y}/teams.json'), read(root/f'{y}/draft.json'),

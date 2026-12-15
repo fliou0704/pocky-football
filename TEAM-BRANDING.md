@@ -1,6 +1,6 @@
 # Manual team branding
 
-Edit `frontend/src/team-branding.json`. Keys are stable ESPN team IDs, never names. The live configuration starts empty; no colors have been invented. Example only (not active):
+Edit `leagues/<slug>/team-branding.json`. Keys are stable ESPN team IDs, never names. The live configuration starts empty; no colors have been invented. Example only (not active):
 
 ```json
 {
@@ -42,3 +42,4 @@ These are observed names, not inferred color/logo periods. No manual branding pe
 - **14**: 2022: Week 14's  Biggest Loser
 - **15**: 2022: Team Liou; 2023: Team Liou; 2024: Team Liou; 2025: Team Liou; 2026: Gibb me dak
 - **16**: 2022: Dolla Dolla Bills Y'all; 2023: Jalapeno Kittle Chips; 2024: For Kyren Out Loud; 2025: CMC; 2026: Eat the Booty Like Groceries
+`allowCrossSeasonLogos` defaults to true. Set it to false alongside `teams` to display a badge instead of an archived logo from a different season. Exact-season images and manual overrides still take priority.

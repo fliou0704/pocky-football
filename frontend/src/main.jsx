@@ -1,3 +1,4 @@
+import site from '#site';
 import React, { useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import { formatRecord } from './record.js';
@@ -53,7 +54,7 @@ export function Recap({ recap, teams, season, teamOfWeekPath, loadData = getData
 }
 
 export function Standings({ league, title = 'Standings', linkTeams = false }) {
-  const weekly = useWeekly(`pocky-football/${league.league.season}/weekly.json`, getData, league.league.season);
+  const weekly = useWeekly(`${site.slug}/${league.league.season}/weekly.json`, getData, league.league.season);
   const [sort, setSort] = useState(0);
   const value = team => { const r = weekly?.allPlay?.[team.teamId]; const n = r && r.wins+r.losses+r.ties; return n ? (r.wins+r.ties/2)/n : 0; };
   const rows = sort ? [...league.standings].sort((a,b)=>sort*(value(b)-value(a)) || a.rank-b.rank) : league.standings;
@@ -109,8 +110,8 @@ function TeamPage({ league, teamsData, selectedId, onTeamChange, draftPath, acti
     {activeTab === 'Schedule' && <div role="tabpanel" id="panel-Schedule" aria-labelledby="tab-Schedule">
     <Section title="Schedule" meta="Regular season and playoffs"><div className="content-card table-card">
       <div className="weekly-table-wrap"><table className="weekly-table"><caption className="sr-only">Schedule for {selected.name}</caption><thead><tr><th>Week</th><th>Opponent</th><th>Result</th><th className="numeric">Score</th><th className="numeric">Opp.</th><th>Record</th><th className="numeric">Score rank</th></tr></thead><tbody>
-      {data.weeks.map(week => <tr key={week.week} className={week.isPlayoff ? 'playoff-row' : ''}><td><strong>{week.week}</strong>{week.displayRoundLabel && <small>{week.displayRoundLabel}</small>}</td><th scope="row">{week.isBye ? 'Bye' : <Team team={all.find(team => team.teamId === week.opponentTeamId)} season={league.league.season}/>}</th><td>{week.result === '—' && week.status === 'live' ? 'Live' : week.result}</td><td className="numeric">{points(week.score)}</td><td className="numeric">{points(week.opponentScore)}</td><td>{week.cumulativeRecord ? formatRecord(week.cumulativeRecord) : '—'}</td><td className="numeric">{week.scoreRank ?? '—'}</td></tr>)}
-      </tbody></table></div><ol className="weekly-mobile">{data.weeks.map(week => <li key={week.week}><div><strong>Week {week.week}{week.displayRoundLabel ? ` · ${week.displayRoundLabel}` : ''}</strong><span>{week.result === '—' && week.status === 'live' ? 'Live' : week.result}</span></div><p>{week.isBye ? 'Bye' : <Team team={all.find(team => team.teamId === week.opponentTeamId)} season={league.league.season}/>}</p><div><strong>{points(week.score)}{week.isBye ? '' : ` – ${points(week.opponentScore)}`}</strong><span>{week.scoreRank ? `#${week.scoreRank} weekly score` : week.cumulativeRecord ? formatRecord(week.cumulativeRecord) : ''}</span></div></li>)}</ol>
+      {data.weeks.map(week => <tr key={week.week} className={week.isPlayoff ? 'playoff-row' : ''}><td><strong>{week.scoringWeeks?.join("–") ?? week.week}</strong>{week.displayRoundLabel && <small>{week.displayRoundLabel}</small>}</td><th scope="row">{week.isBye ? 'Bye' : <Team team={all.find(team => team.teamId === week.opponentTeamId)} season={league.league.season}/>}</th><td>{week.result === '—' && week.status === 'live' ? 'Live' : week.result}</td><td className="numeric">{points(week.score)}</td><td className="numeric">{points(week.opponentScore)}</td><td>{week.cumulativeRecord ? formatRecord(week.cumulativeRecord) : '—'}</td><td className="numeric">{week.scoreRank ?? '—'}</td></tr>)}
+      </tbody></table></div><ol className="weekly-mobile">{data.weeks.map(week => <li key={week.week}><div><strong>Week{week.scoringWeeks?.length > 1 ? "s" : ""} {week.scoringWeeks?.join("–") ?? week.week}{week.displayRoundLabel ? ` · ${week.displayRoundLabel}` : ''}</strong><span>{week.result === '—' && week.status === 'live' ? 'Live' : week.result}</span></div><p>{week.isBye ? 'Bye' : <Team team={all.find(team => team.teamId === week.opponentTeamId)} season={league.league.season}/>}</p><div><strong>{points(week.score)}{week.isBye ? '' : ` – ${points(week.opponentScore)}`}</strong><span>{week.scoreRank ? `#${week.scoreRank} weekly score` : week.cumulativeRecord ? formatRecord(week.cumulativeRecord) : ''}</span></div></li>)}</ol>
       </div></Section>
     </div>}
     {activeTab === 'Roster' && <div role="tabpanel" id="panel-Roster" aria-labelledby="tab-Roster">

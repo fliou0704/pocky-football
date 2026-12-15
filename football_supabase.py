@@ -7,10 +7,11 @@ from pathlib import Path
 
 import requests
 from dotenv import load_dotenv
-from football_exporter import ROOT, PUBLIC_DATA
+from football_exporter import ROOT, PUBLIC_DATA, read_config
 from data_refresh import validate, read, SLUG, META
 
-PROJECT = 'https://gkrqrlvimigznlbqcxie.supabase.co'
+CONFIG = read_config(SLUG)
+PROJECT = CONFIG.get('supabaseUrl', '').rstrip('/')
 FIELDS = set('schemaVersion leagueId season week matchups lineups adjustments semantics baseGenerationId sourceFileHashes snapshotId fetchedAt'.split())
 
 
@@ -27,7 +28,7 @@ def scan(value):
     elif isinstance(value, list):
         for child in value: scan(child)
     elif isinstance(value, str):
-        for name in ('ESPN_S2','SWID','SUPABASE_SECRET_KEY','SUPABASE_PUBLISHABLE_KEY'):
+        for name in ('ESPN_S2','SWID','FOOTBALL_PUBLISH_TOKEN','SUPABASE_SECRET_KEY','SUPABASE_PUBLISHABLE_KEY'):
             secret = os.environ.get(name,'')
             if len(secret) >= 12 and secret in value:
                 raise PublicationError('Credential in snapshot')
@@ -42,10 +43,10 @@ def instant(value):
     return result
 
 
-def publish(snapshot, meta, url, secret, public, request=requests.request):
+def publish(snapshot, meta, url, token, public, request=requests.request):
     """Caller validates release; shape/digest/provenance are checked again at this boundary."""
     from football_live import digest
-    if set(snapshot) != FIELDS or snapshot['leagueId'] != 668411840 or meta.get('mode') != 'live':
+    if set(snapshot) != FIELDS or snapshot['leagueId'] != CONFIG['leagueId'] or snapshot['season'] != CONFIG['season'] or meta.get('mode') != 'live':
         raise PublicationError('Invalid live envelope')
     scan(snapshot)
     content = {k:v for k,v in snapshot.items() if k not in ('fetchedAt','snapshotId')}
@@ -53,7 +54,7 @@ def publish(snapshot, meta, url, secret, public, request=requests.request):
         raise PublicationError('Invalid snapshot revision')
     if instant(snapshot['fetchedAt']) > datetime.now(timezone.utc)+timedelta(minutes=5):
         raise PublicationError('Future snapshot')
-    if url.rstrip('/') != PROJECT or not secret or not public:
+    if not PROJECT or url.rstrip('/') != PROJECT or not re.fullmatch('[a-f0-9]{64}', token) or not public.startswith('sb_publishable_'):
         raise PublicationError('Missing credentials or unexpected project')
     def call(method, path, key, **kwargs):
         response = request(method,PROJECT+'/rest/v1/'+path,headers={'apikey':key,'Content-Type':'application/json'},
@@ -62,23 +63,20 @@ def publish(snapshot, meta, url, secret, public, request=requests.request):
             if response.status_code != 200: raise PublicationError('Supabase request failed; check migration/access')
             return response.json()
         finally: response.close()
-    params={'league_id':'eq.668411840','season':'eq.'+str(snapshot['season']),
+    params={'league_id':'eq.'+str(CONFIG['leagueId']),'season':'eq.'+str(snapshot['season']),
             'select':'snapshot,revision,generation_id,source_at,is_public'}
-    rows = call('GET','football_live_snapshots',secret,params=params)
-    action = 'unchanged'
-    if rows and (rows[0]['snapshot']['week'] > snapshot['week'] or instant(rows[0]['source_at']) > instant(snapshot['fetchedAt'])):
-        raise PublicationError('Stale publication refused')
-    if not rows or rows[0]['revision'] != snapshot['snapshotId']:
-        result=call('POST','rpc/publish_football_snapshot',secret,json={'p_snapshot':snapshot,'p_generation':meta['generationId']})
-        action=result.get('action')
-        if action not in ('published','unchanged'): raise PublicationError('Stale/conflicting publication refused')
-    # Independent authenticated and public readback; no mutation probes or test rows.
-    for key in (secret, public):
-        actual=call('GET','football_live_snapshots',key,params=params)
-        if len(actual)!=1 or actual[0]['snapshot']!=snapshot or actual[0]['revision']!=snapshot['snapshotId'] or not actual[0]['is_public']:
-            raise PublicationError('Publication readback mismatch')
-        if action == 'published' and actual[0]['generation_id'] != meta['generationId']:
-            raise PublicationError('Generation readback mismatch')
+    # The RPC authorizes every attempt, including retries, under the same lock.
+    result = call('POST', 'rpc/publish_football_snapshot', public, json={
+        'p_snapshot': snapshot, 'p_generation': meta['generationId'], 'p_token': token})
+    action = result.get('action')
+    if action not in ('published', 'unchanged'):
+        raise PublicationError('Stale/conflicting publication refused')
+    actual = call('GET', 'football_live_snapshots', public, params=params)
+    if (len(actual) != 1 or actual[0]['snapshot'] != snapshot
+            or actual[0]['revision'] != snapshot['snapshotId'] or not actual[0]['is_public']):
+        raise PublicationError('Publication readback mismatch')
+    if actual[0]['generation_id'] != meta['generationId']:
+        raise PublicationError('Generation readback mismatch')
     return action
 
 
@@ -91,8 +89,8 @@ def main():
             return 0
         validate(PUBLIC_DATA,require_metadata=True)
         snapshot=read(PUBLIC_DATA/SLUG/'live.json')
-        action=publish(snapshot,meta,os.environ.get('SUPABASE_URL',''),os.environ.get('SUPABASE_SECRET_KEY',''),os.environ.get('SUPABASE_PUBLISHABLE_KEY',''))
-        print('Supabase football publication='+action+'; authenticated/public readback=verified')
+        action=publish(snapshot,meta,os.environ.get('SUPABASE_URL',''),os.environ.get('FOOTBALL_PUBLISH_TOKEN',''),os.environ.get('SUPABASE_PUBLISHABLE_KEY',''))
+        print('Supabase football publication='+action+'; scoped write and public readback=verified')
         return 0
     except Exception:
         print('Supabase football publication FAILED; Pages pipeline remains independent. Check migration, credentials and backend availability.')

@@ -1,3 +1,4 @@
+import site from '#site';
 import React, {useEffect,useId,useMemo,useState} from 'react';
 import {ageOnDate,dateLabel,formatHeight,playerHash,playerPoints as points,searchPlayers,updatedLabel,gamePoints,gameOpponent} from './player-view.js';
 import './players.css';
@@ -9,10 +10,10 @@ export function PlayerSearch({players,compact=false}) {
   const matches=useMemo(()=>searchPlayers(players,query,{type:''}).slice(0,8),[players,query]);
   return <div className={`player-search ${compact?'player-search-compact':''}`}>
     <label htmlFor={inputId}>{compact?'Search for another player':'Find a player'}</label>
-    <input id={inputId} type="search" value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search Pocky Football players…" autoComplete="off"/>
+    <input id={inputId} type="search" value={query} onChange={e=>setQuery(e.target.value)} placeholder={`Search ${site.name} players…`} autoComplete="off"/>
     {query.trim()&&<div className="player-search-results" role="region" aria-live="polite" aria-label="Player search results">
       {matches.map(player=><a key={player.espnId} className="player-search-result" href={playerHash(player.espnId)} onClick={()=>setQuery('')}><Portrait player={player}/><span><strong>{player.name}</strong><small>{player.position} · Latest NFL team {player.nflTeam||'—'}</small></span></a>)}
-      {!matches.length&&<p className="player-empty" role="status">No Pocky Football players found.</p>}
+      {!matches.length&&<p className="player-empty" role="status">No {site.name} players found.</p>}
     </div>}
   </div>;
 }
@@ -22,7 +23,7 @@ function Profile({player,updatedAt}) {
   const defense=player.entityType==='team_defense';
   const draft=player.nflDraft;
   const draftText=draft?.year?[draft.year,draft.round?`Round ${draft.round}`:null,draft.overallPick?`Pick ${draft.overallPick}`:null,draft.team].filter(Boolean).join(' · '):null;
-  return <section className="player-profile"><Portrait player={player} large/><div className="player-profile-main"><p className="page-eyebrow">Pocky Football {defense?'Team Defense':'Player'}</p><h2>{player.name}</h2><p className="player-nfl-line">{player.position}{!defense&&player.jerseyNumber!=null?` · #${player.jerseyNumber}`:''}</p><dl className="player-bio"><BioItem label="Latest NFL team" value={player.nflTeam}/>{!defense&&<><BioItem label="Age" value={ageOnDate(player.birthDate)} featured/><BioItem label="Height" value={formatHeight(player.heightInches)}/><BioItem label="Weight" value={player.weightPounds?`${player.weightPounds} lb`:null}/><BioItem label="Born" value={dateLabel(player.birthDate)}/><BioItem label="College" value={player.college}/><BioItem label="NFL Draft" value={draftText}/><BioItem label="Rookie season" value={player.rookieSeason}/></>}</dl>{updatedLabel(updatedAt)&&<p className="player-note player-updated">Last updated: <time dateTime={updatedAt}>{updatedLabel(updatedAt)}</time></p>}</div></section>;
+  return <section className="player-profile"><Portrait player={player} large/><div className="player-profile-main"><p className="page-eyebrow">{site.name} {defense?'Team Defense':'Player'}</p><h2>{player.name}</h2><p className="player-nfl-line">{player.position}{!defense&&player.jerseyNumber!=null?` · #${player.jerseyNumber}`:''}</p><dl className="player-bio"><BioItem label="Latest NFL team" value={player.nflTeam}/>{!defense&&<><BioItem label="Age" value={ageOnDate(player.birthDate)} featured/><BioItem label="Height" value={formatHeight(player.heightInches)}/><BioItem label="Weight" value={player.weightPounds?`${player.weightPounds} lb`:null}/><BioItem label="Born" value={dateLabel(player.birthDate)}/><BioItem label="College" value={player.college}/><BioItem label="NFL Draft" value={draftText}/><BioItem label="Rookie season" value={player.rookieSeason}/></>}</dl>{updatedLabel(updatedAt)&&<p className="player-note player-updated">Last updated: <time dateTime={updatedAt}>{updatedLabel(updatedAt)}</time></p>}</div></section>;
 }
 function PlayerTable({caption,headers,children}) {return <div className="content-card table-card"><div className="player-table-scroll"><table className="player-table"><caption className="sr-only">{caption}</caption><thead><tr>{headers.map(h=><th key={h}>{h}</th>)}</tr></thead><tbody>{children}</tbody></table></div></div>;}
 function TeamList({teams,Team,logoSeason}) {return teams.length?<div className="player-team-list">{teams.map(t=><Team key={t.teamId} team={t} logoSeason={logoSeason}/>)}</div>:<span>—</span>;}
@@ -50,9 +51,9 @@ export function PlayerDetail({detail,requestedSeason,Section,Team}) {
   return <><Profile player={detail.profile} updatedAt={detail.metadataGeneratedAt}/>
     <nav className="player-tabs" role="tablist" aria-label="Player sections">{[['career','Career'],['games','Game Log'],['transactions','Transactions']].map(([id,label])=><button key={id} id={`player-tab-${id}`} role="tab" aria-selected={tab===id} aria-controls={`player-panel-${id}`} onClick={()=>setTab(id)}>{label}</button>)}</nav>
     <div role="tabpanel" id={`player-panel-${tab}`} aria-labelledby={`player-tab-${tab}`}>
-    {tab==='career'&&<Section title="Pocky Football Career" meta="Fantasy GP / FPTS / FPPG: starts only · NFL stats: full season"><PlayerTable caption="Player season totals" headers={['Season','Fantasy Team','GP',...columns.map(c=>c.label),'FPTS','FPPG']}>{detail.seasons.map(s=><tr key={s.season}><th scope="row">{s.season}{!s.complete&&<small>In progress</small>}</th><td><TeamList teams={s.ownership.map(o=>o.team)} Team={Team} logoSeason={s.season}/></td><td className="numeric"><StatValue value={s.seasonStats?.gp}/></td>{columns.map(c=><td className="numeric" key={c.key}><StatValue value={s.seasonStats?.nflStats?.[c.key]}/></td>)}<td className="player-fpts numeric">{points(s.seasonStats?.points)}</td><td className="numeric">{points(s.seasonStats?.fppg)}</td></tr>)}</PlayerTable></Section>}
+    {tab==='career'&&<Section title={`${site.name} Career`} meta="Fantasy GP / FPTS / FPPG: starts only · NFL stats: full season"><PlayerTable caption="Player season totals" headers={['Season','Fantasy Team','GP',...columns.map(c=>c.label),'FPTS','FPPG']}>{detail.seasons.map(s=><tr key={s.season}><th scope="row">{s.season}{!s.complete&&<small>In progress</small>}</th><td><TeamList teams={s.ownership.map(o=>o.team)} Team={Team} logoSeason={s.season}/></td><td className="numeric"><StatValue value={s.seasonStats?.gp}/></td>{columns.map(c=><td className="numeric" key={c.key}><StatValue value={s.seasonStats?.nflStats?.[c.key]}/></td>)}<td className="player-fpts numeric">{points(s.seasonStats?.points)}</td><td className="numeric">{points(s.seasonStats?.fppg)}</td></tr>)}</PlayerTable></Section>}
     {tab==='games'&&<GameLog detail={detail} columns={columns} requestedSeason={requestedSeason} Section={Section}/>}
-    {tab==='transactions'&&<Section title="Pocky Football Transactions" meta="Most recent first"><ol className="player-transactions">{transactions.map((t,i)=><li key={`${t.season}-${i}`}><div>{t.timestamp?<time dateTime={t.timestamp}>{dateLabel(t.timestamp)}</time>:<time>{t.season}</time>}<small>{t.season} season</small></div><div className="player-transaction-description"><TransactionDescription transaction={t} Team={Team}/></div></li>)}</ol>{!transactions.length&&<p className="player-empty">No transactions recorded.</p>}</Section>}
+    {tab==='transactions'&&<Section title={`${site.name} Transactions`} meta="Most recent first"><ol className="player-transactions">{transactions.map((t,i)=><li key={`${t.season}-${i}`}><div>{t.timestamp?<time dateTime={t.timestamp}>{dateLabel(t.timestamp)}</time>:<time>{t.season}</time>}<small>{t.season} season</small></div><div className="player-transaction-description"><TransactionDescription transaction={t} Team={Team}/></div></li>)}</ol>{!transactions.length&&<p className="player-empty">No transactions recorded.</p>}</Section>}
     </div></>;
 }
 export default function PlayersPage({path,loadData,playerId,requestedSeason='All-Time',onSeasonChange,Section,Team}) {
@@ -60,7 +61,7 @@ export default function PlayersPage({path,loadData,playerId,requestedSeason='All
   useEffect(()=>{let live=true;setIndex(null);setError(null);loadData(path).then(d=>{if(live)setIndex(d);}).catch(()=>{if(live)setError('Player search is unavailable.');});return()=>{live=false;};},[path,loadData]);
   useEffect(()=>{let live=true;setDetail(null);setError(null);if(!index||playerId==null)return;
     const entry=index.players.find(p=>p.espnId===playerId);
-    if(!entry){setError('Player not found in Pocky Football history.');return;}
+    if(!entry){setError(`Player not found in ${site.name} history.`);return;}
     loadData(entry.path).then(d=>{if(live)setDetail(d);}).catch(()=>{if(live)setError('Player history is unavailable.');});return()=>{live=false;};},[index,playerId,loadData]);
   return <div className="players-page">{index&&<PlayerSearch players={index.players} compact={playerId!=null}/>} {error?<p role="alert">{error}</p>:!index||playerId!=null&&!detail?<p role="status">Loading players…</p>:detail&&playerId!=null?<PlayerDetail key={playerId} detail={detail} requestedSeason={requestedSeason} onSeasonChange={onSeasonChange} Section={Section} Team={Team}/>:null}</div>;
 }

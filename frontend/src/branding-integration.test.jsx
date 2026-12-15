@@ -4,7 +4,8 @@ import { afterEach, expect, it, vi } from 'vitest';
 import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { App } from './main.jsx';
 import { BrandingSeason, Team, TeamLogoCatalog } from './Match.jsx';
-import configuration from './team-branding.json' with { type: 'json' };
+import site from '#site';
+const configuration = site.branding;
 
 afterEach(() => { cleanup(); vi.unstubAllGlobals(); window.location.hash = ''; delete configuration.teams['11']; });
 it('shares the branding context and override / automatic / initial fallback across components', () => {

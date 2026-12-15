@@ -1,14 +1,18 @@
-name: Build and deploy Pocky Football
+name: Build and deploy fantasy football
 
 on:
   push:
     branches: [main]
   workflow_dispatch:
     inputs:
+      expected_league:
+        description: 'Optional deployment slug checked before scheduled work'
+        required: false
+        type: string
       mode:
-        description: 'full, live (controlled manual), auto (flag gated), or plan (read-only)'
+        description: 'initialize an empty site, full, live, auto, plan, or redeploy saved data'
         type: choice
-        options: [full, live, auto, plan]
+        options: [full, initialize, live, auto, plan, redeploy]
         default: full
   schedule:
     # Monday/Tuesday recap and Friday after Thursday games, 14:00 UTC.
@@ -24,7 +28,9 @@ permissions:
 jobs:
   deploy:
     if: github.event_name != 'schedule' || github.event.schedule != '7,22,37,52 * * * *' || (vars.LIVE_REFRESH_ENABLED == 'true' && vars.CLOUDFLARE_LIVE_VERIFIED != 'true')
-    timeout-minutes: 15
+    env:
+      FOOTBALL_LEAGUE: ${{ vars.FOOTBALL_LEAGUE }}
+    timeout-minutes: ${{ inputs.mode == 'initialize' && 90 || 15 }}
     concurrency:
       group: github-pages
       cancel-in-progress: false
@@ -43,6 +49,18 @@ jobs:
           ref: main
           fetch-depth: 0
 
+      - name: Resolve league
+        env:
+          EXPECTED_LEAGUE: ${{ inputs.expected_league }}
+        run: |
+          python - <<'PY' >> "$GITHUB_ENV"
+          import os
+          from league_config import SLUG
+          if os.environ.get('EXPECTED_LEAGUE') not in ('', SLUG):
+              raise SystemExit('Dispatch target does not match deployment')
+          print('SITE_SLUG=' + SLUG)
+          PY
+
       - name: Report trigger
         run: echo "Trigger=${{ github.event_name }}; ESPN fetch requested=${{ github.event_name != 'push' }}"
 
@@ -56,12 +74,12 @@ jobs:
       - uses: actions/cache@v4
         with:
           path: |
-            .cache/live-schedule
+            .cache/live-schedule/${{ env.SITE_SLUG }}
             .cache/player-metadata
             .cache/player-games/participation
             .cache/player-games/game-status
-          key: player-metadata-${{ github.run_id }}
-          restore-keys: player-metadata-
+          key: football-${{ env.SITE_SLUG }}_${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: football-${{ env.SITE_SLUG }}_
 
       - name: Decide refresh mode and game-window eligibility
         id: decision
@@ -70,33 +88,25 @@ jobs:
           SCHEDULE: ${{ github.event.schedule }}
           REQUESTED_MODE: ${{ inputs.mode || 'full' }}
           LIVE_REFRESH_ENABLED: ${{ vars.LIVE_REFRESH_ENABLED || 'false' }}
-        run: |
-          if [[ "$REQUESTED_MODE" == 'plan' ]]; then
-            GITHUB_OUTPUT='' python data_refresh.py plan --dry-run
-            echo 'due=false' >> "$GITHUB_OUTPUT"
-            echo 'mode=skip' >> "$GITHUB_OUTPUT"
-          elif [[ "$SCHEDULE" == '7,22,37,52 * * * *' || "$REQUESTED_MODE" == 'auto' ]]; then
-            python data_refresh.py plan
-          else
-            echo 'due=true' >> "$GITHUB_OUTPUT"
-            echo "mode=$REQUESTED_MODE" >> "$GITHUB_OUTPUT"
-          fi
+        run: python release_decision.py
 
       - name: Test exporter
         if: steps.decision.outputs.due == 'true'
         env:
           MODE: ${{ steps.decision.outputs.mode }}
         run: |
-          if [[ "$MODE" == 'live' ]]; then
+          if [[ "${{ steps.decision.outputs.reference }}" != 'true' ]]; then
+            python -m unittest discover -s tests -p 'portable_suite.py' -v
+          elif [[ "$MODE" == 'live' ]]; then
             python -m unittest discover -s tests -p 'test_football_live.py' -v
             python -m unittest discover -s tests -p 'test_football_schedule.py' -v
           else
             python -m unittest discover -s tests -v
           fi
 
-      - name: Stage and validate current-season ESPN refresh
+      - name: Stage and validate ESPN refresh
         id: refresh
-        if: github.event_name != 'push' && steps.decision.outputs.due == 'true'
+        if: steps.decision.outputs.due == 'true' && steps.decision.outputs.mode != 'build'
         env:
           ESPN_S2: ${{ secrets.ESPN_S2 }}
           SWID: ${{ secrets.SWID }}
@@ -110,34 +120,37 @@ jobs:
 
       - name: Validate release JSON
         id: validation
-        if: github.event_name == 'push' || (steps.refresh.outputs.changed == 'true' && steps.refresh.outputs.mode == 'full')
+        if: steps.decision.outputs.mode == 'build' || (steps.refresh.outputs.changed == 'true' && steps.refresh.outputs.mode == 'full')
         run: python data_refresh.py validate
 
       - uses: pnpm/action-setup@v6
-        if: github.event_name == 'push' || (steps.refresh.outputs.changed == 'true' && steps.refresh.outputs.mode == 'full')
+        if: steps.decision.outputs.mode == 'build' || (steps.refresh.outputs.changed == 'true' && steps.refresh.outputs.mode == 'full')
         with:
           version: 11.19.0
 
       - uses: actions/setup-node@v4
-        if: github.event_name == 'push' || (steps.refresh.outputs.changed == 'true' && steps.refresh.outputs.mode == 'full')
+        if: steps.decision.outputs.mode == 'build' || (steps.refresh.outputs.changed == 'true' && steps.refresh.outputs.mode == 'full')
         with:
           node-version: '22'
           cache: pnpm
           cache-dependency-path: frontend/pnpm-lock.yaml
 
       - name: Install frontend dependencies
-        if: github.event_name == 'push' || (steps.refresh.outputs.changed == 'true' && steps.refresh.outputs.mode == 'full')
+        if: steps.decision.outputs.mode == 'build' || (steps.refresh.outputs.changed == 'true' && steps.refresh.outputs.mode == 'full')
         working-directory: frontend
         run: pnpm install --frozen-lockfile
 
       - name: Test and build frontend
-        if: github.event_name == 'push' || (steps.refresh.outputs.changed == 'true' && steps.refresh.outputs.mode == 'full')
+        if: steps.decision.outputs.mode == 'build' || (steps.refresh.outputs.changed == 'true' && steps.refresh.outputs.mode == 'full')
         working-directory: frontend
         env:
           SUPABASE_PUBLISHABLE_KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
         run: |
-          if [[ "${{ github.event_name }}" == 'push' || "${{ steps.refresh.outputs.mode }}" != 'live' ]]; then
+          if [[ "${{ steps.decision.outputs.reference }}" == 'true' ]]; then
             pnpm test
+          else
+            node --test src/site-config.test.js src/live-data.test.js src/team-view.test.js src/asset-url.test.js
+            pnpm exec vitest run --config vitest.config.js src/release.test.jsx
           fi
           pnpm build
 
@@ -148,22 +161,22 @@ jobs:
 
       - name: Reject outdated checkouts or public data rollback
         id: guard
-        if: github.event_name == 'push' || steps.refresh.outputs.changed == 'true' || (steps.refresh.outcome == 'success' && steps.refresh.outputs.mode == 'live')
+        if: steps.decision.outputs.mode == 'build' || steps.refresh.outputs.changed == 'true' || (steps.refresh.outcome == 'success' && steps.refresh.outputs.mode == 'live')
         run: python data_refresh.py guard
 
       - uses: actions/configure-pages@v5
-        if: github.event_name == 'push' || (steps.refresh.outputs.changed == 'true' && steps.refresh.outputs.mode == 'full')
+        if: steps.decision.outputs.mode == 'build' || (steps.refresh.outputs.changed == 'true' && steps.refresh.outputs.mode == 'full')
       - uses: actions/upload-pages-artifact@v4
-        if: github.event_name == 'push' || (steps.refresh.outputs.changed == 'true' && steps.refresh.outputs.mode == 'full')
+        if: steps.decision.outputs.mode == 'build' || (steps.refresh.outputs.changed == 'true' && steps.refresh.outputs.mode == 'full')
         with:
           path: frontend/dist
       - id: deployment
-        if: github.event_name == 'push' || (steps.refresh.outputs.changed == 'true' && steps.refresh.outputs.mode == 'full')
+        if: steps.decision.outputs.mode == 'build' || (steps.refresh.outputs.changed == 'true' && steps.refresh.outputs.mode == 'full')
         uses: actions/deploy-pages@v4
 
       - name: Verify public generation and source JSON
         id: verification
-        if: (github.event_name == 'push' || (steps.refresh.outputs.changed == 'true' && steps.refresh.outputs.mode == 'full')) && hashFiles('frontend/public/data/pocky-football/refresh.json') != ''
+        if: (steps.decision.outputs.mode == 'build' || (steps.refresh.outputs.changed == 'true' && steps.refresh.outputs.mode == 'full')) && hashFiles(format('frontend/public/data/{0}/refresh.json', env.SITE_SLUG)) != ''
         run: python data_refresh.py verify
 
       - name: Publish validated live snapshot to Supabase
@@ -172,7 +185,7 @@ jobs:
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_PUBLISHABLE_KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
-          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          FOOTBALL_PUBLISH_TOKEN: ${{ secrets.FOOTBALL_PUBLISH_TOKEN }}
         run: |
           python football_supabase.py || { echo '::warning::Supabase publication failed; persisted snapshot retained for retry.'; exit 1; }
 
@@ -197,10 +210,10 @@ jobs:
           python - <<'PY'
           import json, os, pathlib, subprocess
           revision = subprocess.check_output(['git', 'rev-parse', 'HEAD'], text=True).strip()
-          path = pathlib.Path('frontend/public/data/pocky-football/refresh.json')
+          path = pathlib.Path('frontend/public/data') / os.environ.get('SITE_SLUG', '') / 'refresh.json'
           meta = json.loads(path.read_text()) if path.exists() else {}
           lines = ['## Data release', f"Commit used: {revision}",
-                   f"Generation: {meta.get('generationId', 'legacy snapshot; first refresh pending')}",
+                   f"Generation: {meta.get('generationId', 'first refresh pending')}",
                    f"Last persisted ESPN fetch: {meta.get('lastSuccessfulEspnFetchAt', 'unknown')}"]
           lines += [f'{key}: {os.environ[key]}' for key in
                     ('TRIGGER', 'REFRESH', 'VALIDATION', 'PERSISTENCE', 'GUARD', 'DEPLOYMENT', 'VERIFICATION', 'SUPABASE')]

@@ -4,15 +4,25 @@ This personal site generates a weekly Home page and standings from an ESPN fanta
 
 ## Configure a league
 
-The current league is selected by its slug in `leagues.json`. To adapt a copy of this project for another league, change the entry's ESPN `leagueId`, `season`, and slug, then generate with that slug. Credential entries contain environment variable names only. League and team display names, records, standings, logos, weekly scores, and player performances come from ESPN.
+Each checkout builds one website. With one entry in `leagues.json`, Python and Vite select it automatically. With multiple entries, set `FOOTBALL_LEAGUE` to the target slug in the shell before running commands and in the GitHub Actions repository variables. Restart Vite after configuration or catalog changes.
 
-For private leagues, set those variables in your environment or a local `.env` in this folder. Never commit credentials. `.env` is gitignored. Public leagues can omit `credentials`.
+- Set `leagueId`, `firstSeason` and `season` for the ESPN league. Display names come from the active ESPN snapshot.
+- Set `siteUrl` to the canonical website root including any repository path. Pages builds use its pathname and deployment verification checks its data directory. Local development defaults to `/`.
+- Set `supabaseUrl` to the expected project origin for live scoring. Keep keys in deployment secrets. Follow the [shared live database cutover](supabase/README.md) before enabling live publication. Each league needs its own publisher token.
+- Optional files `leagues/<slug>/draft-manager-identities.json` and `leagues/<slug>/team-branding.json` scope memberships and styling. Missing files mean no manual overrides.
+- Keep a single league under `frontend/public/data` alongside `site.json`. Use a clean, isolated checkout for another league. Do not change the target against existing snapshots. The build rejects mismatched data.
 
-Install Python dependencies with `python -m pip install -r requirements.txt`. Then generate data from this folder:
+## Initialize an empty website
 
-```sh
-python generate.py --league pocky-football
-```
+1. Start with a clean deployment repository on `main` containing the application, workflows and tests. Omit all existing `frontend/public/data` content, other leagues' overrides, private files and custom logo assets. Do not empty the deployed Pocky checkout. Configure this site's slug, ESPN ID, accessible season range and HTTPS Pages URL above.
+2. Enable GitHub Pages from GitHub Actions. The workflow needs permission to commit generated data to `main`. Set the repository secrets `ESPN_S2` and `SWID` and map them in `credentials` using the existing environment variable names. The workflow requires both secrets. Check that participants are comfortable with public roster and owner history.
+3. In **Actions → Build and deploy fantasy football → Run workflow**, choose `main` and **initialize**. The optional expected league field checks the target. It cannot switch sites. Pushes and timers skip an empty site.
+4. The first run has a 90-minute limit. It fetches every configured season in temporary storage, checks identity, drafts, activity coverage, scoring, game data and final lineups, builds analytics and release hashes, tests the UI, persists the release, deploys Pages and verifies public files. Initialization refuses to overwrite existing data.
+5. Normal scheduled refreshes run automatically on Monday, Tuesday and Friday at 14:00 UTC. They reuse historical snapshots. Live scoring requires the separate [shared database cutover](supabase/README.md) and live refresh settings.
+
+If a fetch or build fails before persistence, correct the reported issue and repeat **initialize**. If the data commit succeeded but Pages deployment or verification failed, choose **redeploy** to retry the saved release without an ESPN fetch. The first subsequent automated refresh checks the published initial generation before collecting more data. **full** refreshes the active season only.
+
+For local development, install dependencies with `python -m pip install -r requirements.txt`. Use environment variables or a gitignored root `.env`. In an empty checkout run `python data_refresh.py refresh --mode initialize` to create the baseline, or append `--dry-run` to fetch and validate without promoting the release. The local command does not push or deploy. The lower-level `generate.py` exporter alone does not create release metadata.
 
 The exporter writes `frontend/public/data/<slug>/<season>/league.json` for standings, `teams.json` for season-specific team views, `home.json` for weekly Home content in the active season, and a small `frontend/public/data/site.json` pointing the frontend at the selected league. The normalized JSON contains no credentials. Regenerate it to refresh ESPN scores; the page does not make live ESPN requests. Current scores use ESPN's `totalPointsLive` field because the package's basic `scoreboard()` returned zero while the week was active. ESPN's matchup `winner` marks final results; otherwise a matchup with live scoring is shown as in progress and one without scoring is upcoming.
 
@@ -54,11 +64,11 @@ npm install
 npm run dev
 ```
 
-Open the local URL printed by Vite. Home, Standings, Teams, H2H, and Record Book work; Players remains unavailable. The Home page shows the current fantasy week, current matchups, the last completed weekly recap, and standings. A completed season shows its final week recap and regular-season standings. Regenerating with another configured slug updates the independent copy of the site.
+Open the local URL printed by Vite. The Home page shows the current fantasy week, current matchups, the last completed weekly recap, and standings. A completed season shows its final week recap and regular-season standings. Regenerating with another configured slug updates the independent copy of the site.
 
 ## Tests
 
-From this folder, run `python -m unittest discover -s tests -v`. In `frontend`, run `npm test` and `npm run build`.
+Run `python -m unittest discover -s tests -p portable_suite.py -v` without snapshots. After import, run `pnpm exec vitest run --config vitest.config.js src/release.test.jsx` and `pnpm build` in `frontend`. The full Python and frontend regression suites rely on the saved reference data identified in `tests/reference-site.json`. Keep that fixture descriptor unchanged when configuring a new league.
 
 The Stage 0 diagnostic `inspect_espn_football.py` remains separate from generation.
 
@@ -70,12 +80,7 @@ Standings and Teams include ESPN seasons 2021 through the configured current sea
 
 `teams.json` includes normalized matchups so later H2H and Record Book exporters can use source data directly. It marks single-team playoff entries as byes with no opponent. Manual logo overrides currently apply only to the configured active season because ESPN can reuse a team ID for a different historical team. Schedule playoff labels are generated in Python from each season's regular-season length, winners-bracket rounds, playoff team count, and semifinal losers. ESPN's two consolation ladder types remain distinct.
 
-1. Create a separate GitHub repository for Pocky Football and push this folder to its `main` branch. Never add `.env`.
-2. In repository **Settings → Secrets and variables → Actions**, create repository secrets named `ESPN_S2` and `SWID`.
-3. In **Settings → Pages**, select **GitHub Actions** as the build and deployment source.
-4. Run the workflow from **Actions → Build and deploy Pocky Football → Run workflow**, or push to `main`.
-
-The Vite base path is derived from GitHub's repository name, so assets, JSON, logo overrides, and hash navigation work under `https://<owner>.github.io/<repository>/`. A local build uses `/`; set `VITE_BASE_PATH=/repository/` to test the project path locally. The Pages artifact contains only the static frontend and generated JSON, never the repository's `.env` or the Actions secrets.
+For first deployment follow [Initialize an empty website](#initialize-an-empty-website). Vite uses the configured site URL's path for GitHub builds. A local build uses `/`; set `VITE_BASE_PATH=/repository/` to test the project path locally. The Pages artifact contains only the static frontend and generated JSON, never the repository's `.env` or the Actions secrets.
 
 ## Head-to-head (Stage 2D)
 
@@ -126,7 +131,7 @@ Draft now includes Summary and six season recaps, full boards, round rankings, p
 `data_refresh.py refresh` stages a current-season fetch in a temporary directory,
 checks required contracts, coverage, previous data retention and historical stability,
 then promotes the validated candidate. `data_refresh.py validate` checks stored JSON
-and, after the first refresh, the per-file hashes in `data/pocky-football/refresh.json`.
+and, after the first refresh, the per-file hashes in `data/<slug>/refresh.json`.
 The metadata records the successful fetch time, season, matchup period, generation,
 run ID and whether sports data changed. It contains no credentials. Ordinary code
 builds never advance this timestamp. A valid no-change fetch keeps the existing
@@ -135,7 +140,7 @@ metadata-only commit. The initial metadata bootstrap may create one commit even
 when the source payloads are unchanged.
 
 The workflow tests/builds the candidate before committing only generated JSON with
-`chore(data): refresh Pocky Football snapshots`. It uses the job's `GITHUB_TOKEN`
+`chore(data): refresh <slug> snapshots`. It uses the job's `GITHUB_TOKEN`
 with `contents: write` and a normal fast-forward push to `main`; no PAT, force push
 or recursive workflow trigger is needed. That token's push does not trigger another
 push workflow, so this run explicitly deploys its own tested artifact. Code-only
@@ -156,7 +161,7 @@ refreshes can resume; direct-write support depends on repository policy. Existin
 Pages settings and `ESPN_S2`/`SWID` names remain unchanged. No game-day frequency
 change is included.
 
-After merging, manually run **Build and deploy Pocky Football** on `main`, inspect
+After merging, manually run **Build and deploy fantasy football** on `main`, inspect
 fetch/validation/persistence/public-verification outcomes and the snapshot commit,
 then run a code-only deployment and compare the generation and public JSON hashes.
 A green build alone does not prove ingestion or successful public verification.
@@ -167,3 +172,16 @@ It saved snapshot commit `0f3fbba`, advanced Home to Week 8 with Week 7 complete
 and passed public metadata and source JSON hash verification. Season files for
 2021–2025 were unchanged. This documentation-only update also exercises the
 subsequent push deployment path using that persisted generation.
+
+## Publish a shared feature
+
+Test and commit shared changes in Pocky first. From a clean Pocky checkout, update a separate clean Williams checkout and review the release.
+
+```powershell
+git -C ../williams-multiverse pull --ff-only
+python sync_dashboard.py ../williams-multiverse
+git -C ../williams-multiverse status --short
+git -C ../williams-multiverse diff
+```
+
+Review the release manifest and shared files, then test, commit and push the Williams checkout to deploy it. Repeat per site. The script reads tracked working files and leaves league configuration, overrides, snapshots and deployment secrets in place. Deploy database or scheduler changes separately.

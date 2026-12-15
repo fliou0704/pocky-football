@@ -1,5 +1,6 @@
 """Reproducible weekly stories from normalized snapshots; never requests ESPN."""
 import json
+from league_config import SLUG, manager_identities
 from collections import defaultdict
 from pathlib import Path
 from football_team_of_week import numeric
@@ -31,13 +32,14 @@ def derive(seasons, identities, details=None):
         known_start = dict.fromkeys(ids, True)
         weeks, previews, excluded = {}, {}, []
         regular = league['league']['regularSeasonWeeks']
+        schedule = data.get('weeklyMatchups', data['matchups'])
         previous_week = 0
-        for week in sorted({m['week'] for m in data['matchups']}):
+        for week in sorted({m['week'] for m in schedule}):
             if week <= regular and week != previous_week + 1:
                 streak = dict.fromkeys(ids, 0)
                 known_start = dict.fromkeys(ids, False)
             previous_week = week
-            matches = [m for m in data['matchups'] if m['week'] == week]
+            matches = [m for m in schedule if m['week'] == week]
             # Reject duplicate games and partial league coverage rather than fabricate ranks.
             participants = [m[s+'TeamId'] for m in matches for s in ('home', 'away') if m.get(s+'TeamId') is not None]
             unique = len(participants) == len(set(participants))
@@ -168,17 +170,16 @@ def capture_entering_ranks(league, data, previous=None):
         data['enteringWeekRanks'] = archived
 
 
-def weekly_contracts(output='frontend/public/data', slug='pocky-football', years=None):
-    from football_exporter import ROOT
+def weekly_contracts(output='frontend/public/data', slug=SLUG, years=None):
     root = Path(output)/slug
     years = years or json.loads((Path(output)/'site.json').read_text())['seasons']
     read = lambda path: json.loads(path.read_text())
     seasons = {y: (read(root/str(y)/'league.json'), read(root/str(y)/'teams.json')) for y in years}
     details = {(y, int(p.stem)): read(p) for y in years for p in (root/str(y)/'lineups').glob('*.json')}
-    return derive(seasons, identity_lookup(read(ROOT/'draft-manager-identities.json')), details)
+    return derive(seasons, identity_lookup(manager_identities(slug)), details)
 
 
-def build_weekly(output='frontend/public/data', slug='pocky-football', years=None):
+def build_weekly(output='frontend/public/data', slug=SLUG, years=None):
     from football_exporter import write_json
     root = Path(output)/slug
     results = weekly_contracts(output, slug, years)

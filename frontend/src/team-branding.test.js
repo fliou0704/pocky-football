@@ -42,3 +42,15 @@ test('rejects overlapping ranges, malformed IDs, colors and unsafe image paths',
   assert.throws(() => validateBranding({ teams: { 11: [{ startSeason: 2021 }, { startSeason: 2024 }] } }));
   assert.throws(() => validateBranding({ teams: { 'Cheese Touch': [] } }));
 });
+
+test('strict season branding suppresses borrowed snapshot logos but accepts exact and manual assets', () => {
+  const strict = {allowCrossSeasonLogos:false, teams:{}};
+  const catalog = {seasons:{2025:{11:{asset:team.logo, provenance:'same-franchise-fallback'}}}};
+  const badge = resolve(team, 2025, strict, catalog);
+  assert.deepEqual(badge.logoCandidates, []);
+  assert.equal(badge.provenance, 'generated-badge');
+  assert.equal(resolve(team, 2025, {teams:{}}, catalog).logo, team.logo);
+  assert.deepEqual(resolve(team, 2025, {...strict, teams:config.teams}, catalog).logoCandidates, ['team-logos/team-11-2024.png']);
+  catalog.seasons[2025][11] = {asset:'restored.svg', provenance:'exact-espn-season'};
+  assert.equal(resolve(team, 2025, strict, catalog).logo, 'restored.svg');
+});

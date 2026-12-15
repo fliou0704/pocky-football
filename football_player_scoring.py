@@ -71,7 +71,8 @@ def normalize_player_scoring(raw, season, weeks):
 
 
 def generate_player_scoring(client,folder,season):
-    folder=Path(folder);matches=json.loads((folder/'teams.json').read_text())['matchups']
+    folder=Path(folder);teams=json.loads((folder/'teams.json').read_text())
+    matches=teams.get('weeklyMatchups',teams['matchups'])
     weeks={m['week'] for m in matches}
     filters={'players':{'filterStatsForTopScoringPeriodIds':{'value':18,'additionalValue':[f'00{season}',f'10{season}']}}}
     raw=client.league_get(params={'view':'kona_playercard'},headers={'x-fantasy-filter':json.dumps(filters)})

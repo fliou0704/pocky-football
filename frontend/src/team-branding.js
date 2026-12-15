@@ -1,4 +1,5 @@
-import configuration from './team-branding.json' with { type: 'json' };
+import site from '#site';
+const configuration = site.branding;
 
 export const DEFAULT_TEAM_COLOR = '#1a9f54';
 
@@ -6,6 +7,8 @@ export const DEFAULT_TEAM_COLOR = '#1a9f54';
 // inherit across periods: omitting a logo always retains the automatic logo.
 export function validateBranding(config) {
   if (!config?.teams || typeof config.teams !== 'object' || Array.isArray(config.teams)) throw new Error('Branding must contain a teams map');
+  if (config.allowCrossSeasonLogos !== undefined && typeof config.allowCrossSeasonLogos !== 'boolean')
+    throw new Error('allowCrossSeasonLogos must be a boolean');
   for (const [id, periods] of Object.entries(config.teams)) {
     if (!/^[1-9]\d*$/.test(id) || !Array.isArray(periods)) throw new Error('Branding needs positive ESPN team IDs and arrays of periods');
     let previousEnd = 0;
@@ -28,7 +31,7 @@ export function resolveTeamBranding(team, season = 'All-Time', config = configur
   const allTime = season === 'All-Time' || season == null;
   const period = [...periods].sort((a, b) => b.startSeason - a.startSeason)
     .find(p => allTime || (Number(season) >= p.startSeason && Number(season) <= (p.endSeason ?? Infinity)));
-  const automaticLogo = team.logo || null;
+  let automaticLogo = team.logo || null;
   const seasons = catalog.seasons || {};
   let archived;
   if (Number.isInteger(Number(logoSeason))) archived = seasons[String(logoSeason)]?.[String(team.teamId)];
@@ -37,6 +40,11 @@ export function resolveTeamBranding(team, season = 'All-Time', config = configur
     // Unknown season is not evidence of current franchise identity. Preserve a
     // known source match, otherwise keep the supplied source/badge.
     archived = records.find(record => automaticLogo && [record.asset, record.sourceUrl].includes(automaticLogo));
+  }
+  // Snapshots can embed the same borrowed image as the archive. Suppress both.
+  if (config.allowCrossSeasonLogos === false && archived?.provenance === 'same-franchise-fallback') {
+    automaticLogo = null;
+    archived = {...archived, asset:null, provenance:'generated-badge'};
   }
   const logoOverride = period?.logoOverride || null;
   return {

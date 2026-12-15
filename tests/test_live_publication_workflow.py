@@ -14,12 +14,12 @@ class WorkflowTests(unittest.TestCase):
             match=re.match(r'        (uses|id|if): (.*)',line)
             if steps and match: steps[-1][match[1]]=match[2]
         for mode,changed in [('live','true'),('live','false'),('full','true')]:
-            context={'github.event_name':'workflow_dispatch','steps.refresh.outputs.mode':mode,
+            context={'steps.decision.outputs.mode':mode,'github.event_name':'workflow_dispatch','steps.refresh.outputs.mode':mode,
                      'steps.refresh.outputs.changed':changed,'steps.refresh.outcome':'success',
                      'steps.guard.outcome':'success','steps.persistence.outcome':'success',
                      'steps.supabase.outcome':'success','steps.verification.outcome':'success'}
             def enabled(step):
-                expr=step['if'].replace("hashFiles('frontend/public/data/pocky-football/refresh.json')", "'present'")
+                expr=step['if'].replace("hashFiles(format('frontend/public/data/{0}/refresh.json', env.SITE_SLUG))", "'present'")
                 expr=re.sub(r'\b(?:github|steps)\.[A-Za-z0-9_.]+',lambda m:repr(context[m[0]]),expr)
                 return eval(expr.replace('&&',' and ').replace('||',' or '),{'__builtins__':{}},{})
             for step in steps:

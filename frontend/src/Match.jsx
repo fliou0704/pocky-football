@@ -1,10 +1,10 @@
 import React, { createContext, useContext, useState } from 'react';
 import { assetUrl } from './asset-url.js';
 import { resolveTeamBranding } from './team-branding.js';
-import logoCatalog from '../public/data/pocky-football/team-logos.json' with { type: 'json' };
+import site from '#site';
 
 export const BrandingSeason = createContext('All-Time');
-export const TeamLogoCatalog = createContext(logoCatalog);
+export const TeamLogoCatalog = createContext(site.logoCatalog);
 export function Team({ team, link = false, season, logoSeason }) {
   const contextSeason = useContext(BrandingSeason);
   const catalog = useContext(TeamLogoCatalog);

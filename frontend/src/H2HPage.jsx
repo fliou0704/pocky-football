@@ -44,7 +44,7 @@ export default function H2HPage({ mode, path, loadData, Team, Section, selectedF
         {rows.map(row => { const id = `${key}/${row.season}-${row.week}`, open = expanded === id; return <div className="h2h-entry" key={id}>
           <button type="button" className="h2h-result" aria-expanded={open} aria-controls={`detail-${row.season}-${row.week}`} onClick={() => setExpanded(nextExpanded(expanded,id))}>
             <div className={row.result === 'W' ? 'h2h-winner' : ''}><Team team={row.teamA} logoSeason={row.season} season={validSeason === 'Summary' ? 'All-Time' : row.season}/></div>
-            <div className="h2h-score"><strong>{row.teamAScore.toFixed(2)} – {row.teamBScore.toFixed(2)}</strong><small>{row.season} · Week {row.week} · {row.isPlayoff ? row.roundLabel || 'Playoffs' : 'Regular season'}</small>{theoretical && row.actualMeeting && <span>Actual meeting</span>}</div>
+            <div className="h2h-score"><strong>{row.teamAScore.toFixed(2)} – {row.teamBScore.toFixed(2)}</strong><small>{row.season} · Week{row.scoringWeeks?.length > 1 ? "s" : ""} {row.scoringWeeks?.join("–") ?? row.week} · {row.isPlayoff ? row.roundLabel || 'Playoffs' : 'Regular season'}</small>{theoretical && row.actualMeeting && <span>Actual meeting</span>}</div>
             <div className={row.result === 'L' ? 'h2h-winner' : ''}><Team team={row.teamB} logoSeason={row.season} season={validSeason === 'Summary' ? 'All-Time' : row.season}/></div>
           </button>
           {open && <div id={`detail-${row.season}-${row.week}`} className="h2h-details"><MatchupDetails brandingSeason={validSeason === 'Summary' ? 'All-Time' : row.season} row={row} manifest={manifest} loadData={loadData} cache={cache} Team={Team}/></div>}

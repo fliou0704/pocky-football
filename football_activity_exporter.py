@@ -1,5 +1,6 @@
 """Refresh only backend activity/draft contracts, leaving all site features untouched."""
 import argparse
+from league_config import SLUG
 import json
 import os
 from pathlib import Path
@@ -10,7 +11,7 @@ from football_activity import generate_activity
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--league',default='pocky-football')
+    parser.add_argument('--league',default=SLUG)
     args=parser.parse_args();config=read_config(args.league)
     load_dotenv(ROOT/'.env',override=False)
     credentials=config.get('credentials',{})

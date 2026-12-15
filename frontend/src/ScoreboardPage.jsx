@@ -17,10 +17,11 @@ export function defaultWeek(league, matches, currentWeek) {
 export default function ScoreboardPage({ league, data, currentWeek, teamOfWeekPath, loadData }) {
   const weekly = useWeekly(weeklyPath(teamOfWeekPath), loadData, league.league.season);
   const [expandedWeek, setExpandedWeek] = useState(null);
-  const weeks = availableWeeks(league.league, data.matchups);
-  const [week, setWeek] = useState(() => defaultWeek(league.league, data.matchups, currentWeek));
+  const schedule = data.weeklyMatchups ?? data.matchups;
+  const weeks = availableWeeks(league.league, schedule);
+  const [week, setWeek] = useState(() => defaultWeek(league.league, schedule, currentWeek));
   const teams = new Map(league.standings.map(team => [team.teamId, team]));
-  const matches = data.matchups.filter(match => match.week === week);
+  const matches = schedule.filter(match => match.week === week);
   const recap = matches.some(m => m.status === 'final') && matches.every(m => ['final', 'bye'].includes(m.status)) ? weekly?.weeks?.[week] : null;
   return <section className="home-section" aria-label="Weekly scoreboard">
     <div className="section-title scoreboard-controls">
@@ -28,6 +29,7 @@ export default function ScoreboardPage({ league, data, currentWeek, teamOfWeekPa
       <label className="select-control">Week<select aria-label="Week" value={week} onChange={event => { setExpandedWeek(null); setWeek(Number(event.target.value)); }}>{weeks.map(value => <option key={value} value={value}>Week {value}{value > league.league.regularSeasonWeeks ? ' · Playoffs' : ''}</option>)}</select></label>
       <button type="button" aria-label="Next week" disabled={week === weeks.at(-1)} onClick={() => { setExpandedWeek(null); setWeek(week + 1); }}>→</button>
     </div>
+    {matches[0]?.scoringWeeks?.length > 1 && <p className="match-label">Week {week} scores only. The round winner is decided by the combined score for weeks {matches[0].scoringWeeks.join(" and ")}.</p>}
     <div className="content-card">{matches.length ? <div className="scoreboard">{matches.map((match, index) => <div key={`${week}-${index}`}>
       <p className="match-label">{match.phase === 'playoffs' ? `${bracketLabel(match.bracket)}${match.roundLabel ? ` · ${match.roundLabel}` : ''} · ` : ''}{({final: 'Final', live: 'In Progress', upcoming: 'Upcoming', bye: 'Bye'})[match.status] || 'Upcoming'}</p>
       <Match match={match} teams={teams}/>

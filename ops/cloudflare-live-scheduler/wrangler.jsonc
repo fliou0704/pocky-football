@@ -4,7 +4,10 @@
   "compatibility_date": "2026-07-30",
   "workers_dev": false,
   "preview_urls": false,
-  "vars": {"SCHEDULER_ENABLED": "false"},
+  "vars": {
+    "SCHEDULER_ENABLED": "false",
+    "TARGETS": [{"repository":"fliou0704/pocky-football","slug":"pocky-football"}]
+  },
   "triggers": {"crons": ["*/5 * * * *"]},
   "observability": {"enabled": true}
 }

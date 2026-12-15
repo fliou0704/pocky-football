@@ -9,7 +9,8 @@ from datetime import datetime, timezone, date
 from pathlib import Path
 from urllib.parse import urlsplit
 import requests
-from football_exporter import write_json
+from football_exporter import write_json, read_config
+from league_config import SLUG
 
 NFLVERSE = 'https://github.com/nflverse/nflverse-data/releases/download/players/players.csv'
 SLEEPER = 'https://api.sleeper.app/v1/players/nfl'
@@ -41,8 +42,16 @@ def walk(value):
         for child in value: yield from walk(child)
 
 
-def universe(folder, first=2021, last=None):
-    if last is None: last = json.loads((ROOT/'leagues.json').read_text())['pocky-football']['season']
+def season_range(first, last):
+    if first is None or last is None:
+        config = read_config(SLUG)
+        if last is None: last = config['season']
+        if first is None: first = config.get('firstSeason', last)
+    return first, last
+
+
+def universe(folder, first=None, last=None):
+    first,last=season_range(first,last)
     result = {}; files = []; malformed = []
     for year in range(first, last + 1):
         season = folder / str(year)
@@ -50,13 +59,13 @@ def universe(folder, first=2021, last=None):
         if any(not p.exists() for p in required): raise ValueError(f'Missing normalized season {year}')
         paths = required + sorted((season / 'lineups').glob('*.json'), key=lambda p: int(p.stem))
         for path in paths:
-            files.append(str(path.relative_to(folder)))
+            files.append(path.relative_to(folder).as_posix())
             for row in walk(json.loads(path.read_text())):
                 pid = row['playerId']
                 if type(pid) is not int or pid == 0:
-                    malformed.append({'file': str(path.relative_to(folder)), 'value': str(pid)}); continue
+                    malformed.append({'file': path.relative_to(folder).as_posix(), 'value': str(pid)}); continue
                 p = result.setdefault(pid, {'espnId': pid, 'seasons': set(), 'observedIn': set()})
-                p['seasons'].add(year); p['observedIn'].add(str(path.relative_to(folder)))
+                p['seasons'].add(year); p['observedIn'].add(path.relative_to(folder).as_posix())
                 for field in ('name', 'position', 'nflTeam'):
                     value = clean(row.get(field) or (row.get('playerName') if field == 'name' else None))
                     if value: p[field] = value
@@ -188,7 +197,8 @@ def cached_source(cache, name, source, refresh):
     return path
 
 
-def generate(folder, cache, refresh=False, use_sleeper=False, check_images=False, first=2021,last=2026,recheck_images=False):
+def generate(folder, cache, refresh=False, use_sleeper=False, check_images=False, first=None,last=None,recheck_images=False):
+    first,last=season_range(first,last)
     known,files,malformed=universe(folder,first,last)
     nf=cached_source(cache,'nflverse.csv',NFLVERSE,refresh)
     rows=list(csv.DictReader(nf.open())); sleeper=[]; source_paths={'nflverse':nf}
@@ -229,10 +239,10 @@ def generate(folder, cache, refresh=False, use_sleeper=False, check_images=False
 
 
 if __name__=='__main__':
-    config=json.loads((ROOT/'leagues.json').read_text())['pocky-football']
+    config=read_config(SLUG)
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--refresh',action='store_true');parser.add_argument('--recheck-images',action='store_true');parser.add_argument('--sleeper',action='store_true');parser.add_argument('--check-headshots',action='store_true')
-    parser.add_argument('--first-season',type=int,default=config.get('firstSeason',2021));parser.add_argument('--last-season',type=int,default=config['season'])
+    parser.add_argument('--first-season',type=int,default=config.get('firstSeason',config['season']));parser.add_argument('--last-season',type=int,default=config['season'])
     args=parser.parse_args()
-    audit=generate(ROOT/'frontend/public/data/pocky-football',ROOT/'.cache/player-metadata',args.refresh,args.sleeper,args.check_headshots,args.first_season,args.last_season,args.recheck_images)
+    audit=generate(ROOT/'frontend/public/data'/SLUG,ROOT/'.cache/player-metadata',args.refresh,args.sleeper,args.check_headshots,args.first_season,args.last_season,args.recheck_images)
     print(json.dumps({k:v for k,v in audit.items() if k in ('totalEntities','humanPlayers','teamDefenses','nflverseMatches','sleeperFallbackMatches','espnOnlyPlayers','coverage')},indent=2))

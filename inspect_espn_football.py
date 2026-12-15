@@ -11,8 +11,11 @@ from espn_api.football import League
 
 ROOT = Path(__file__).resolve().parent
 load_dotenv(ROOT / ".env", override=False)
-LEAGUE_ID = 668411840
-SEASON = int(os.environ.get("FOOTBALL_SEASON", "2025"))
+from league_config import SLUG
+from football_exporter import read_config
+CONFIG = read_config(SLUG)
+LEAGUE_ID = CONFIG["leagueId"]
+SEASON = int(os.environ.get("FOOTBALL_SEASON", CONFIG["season"]))
 
 
 def public_fields(obj):

@@ -11,15 +11,13 @@ from dotenv import load_dotenv
 import requests
 
 
-ROOT = Path(__file__).resolve().parent
-CONFIG_PATH = ROOT / "leagues.json"
+from league_config import ROOT, CONFIG_PATH, check_slug
 PUBLIC_DATA = ROOT / "frontend" / "public" / "data"
 PUBLIC_ROOT = ROOT / "frontend" / "public"
 
 
 def read_config(slug, path=CONFIG_PATH, public_root=PUBLIC_ROOT):
-    if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug):
-        raise ValueError("League slug must use lowercase letters, numbers, and hyphens")
+    check_slug(slug)
     configs = json.loads(Path(path).read_text())
     if slug not in configs:
         raise ValueError(f"Unknown league: {slug}. Available: {', '.join(sorted(configs))}")
@@ -180,13 +178,19 @@ def generate(slug, config_path=CONFIG_PATH, output=PUBLIC_DATA, current_only=Fal
             for team in payload['standings']:
                 team_seasons.setdefault(str(team['teamId']), []).append(year)
             continue
+        print(f"Collecting {slug} season {year}", flush=True)
         league = League(league_id=config["leagueId"], year=year,
                         espn_s2=os.environ.get(s2_name) if s2_name else None,
                         swid=os.environ.get(swid_name) if swid_name else None)
+        if league.league_id != config['leagueId'] or league.year != year:
+            raise ValueError("ESPN returned an unexpected league or season")
         from football_team_logos import refresh_catalog
         catalog = refresh_catalog(league.espn_request, output, slug, year,
                                   {'espn_s2': os.environ.get(s2_name) if s2_name else None,
                                    'SWID': os.environ.get(swid_name) if swid_name else None})
+        catalog_path = Path(output) / slug / 'team-logos.json'
+        if not catalog_path.exists():
+            write_json(catalog_path, catalog)
         folder = Path(output) / slug / str(year)
         payload, teams = build_season(league, config, slug, cached_logo,
                                       lambda week, detail: write_json(folder / 'lineups' / f'{week}.json', detail),

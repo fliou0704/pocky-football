@@ -1,0 +1,4 @@
+# Live overlays and their source JSON are verified using the deployed byte stream.
+frontend/public/data/**/*.json text eol=lf
+frontend/public/data/**/*.svg -text
+frontend/public/data/**/*.webp -text

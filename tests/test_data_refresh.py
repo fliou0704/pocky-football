@@ -18,7 +18,7 @@ class ReleaseTests(unittest.TestCase):
         self.addCleanup(self.tmp.cleanup)
         self.root = Path(self.tmp.name) / 'data'
         config = pipeline.read_config(pipeline.SLUG).copy()
-        config['firstSeason'] = 2026
+        config['season'] = config['firstSeason'] = 2026
         self.patch = patch('data_refresh.read_config', return_value=config)
         self.patch.start()
         self.addCleanup(self.patch.stop)
@@ -243,6 +243,8 @@ class ReleaseTests(unittest.TestCase):
         with ExitStack() as stack:
             stack.enter_context(patch.dict('os.environ', {'ESPN_S2': 'test', 'SWID': 'test'}))
             league = stack.enter_context(patch('espn_api.football.League'))
+            league.return_value.league_id = payload['league']['id']
+            league.return_value.year = 2026
             stack.enter_context(patch('football_seasons.build_season', return_value=(payload, teams)))
             stack.enter_context(patch('football_home.build_home', return_value=home))
             for target in ('football_activity.generate_activity', 'football_player_scoring.generate_player_scoring',
@@ -307,7 +309,7 @@ class PersistenceTests(unittest.TestCase):
         self.assertEqual(sha, pipeline.git('rev-parse', 'origin/main', cwd=self.clone))
         self.assertEqual(sha, pipeline.persist(self.clone))
         self.assertEqual(pipeline.git('log', '-1', '--format=%s', cwd=self.clone),
-                         'chore(data): refresh Pocky Football snapshots')
+                         f'chore(data): refresh {pipeline.SLUG} snapshots')
 
     def test_rejected_push_is_fatal(self):
         write_json(self.clone/'frontend/public/data/site.json', {'version': 2})

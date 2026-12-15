@@ -1,5 +1,6 @@
 """Offline optimal weekly lineups from committed season snapshots; no network calls."""
 import hashlib
+from league_config import SLUG
 import json
 import math
 from pathlib import Path
@@ -103,7 +104,8 @@ def season_team_of_week(folder, metadata=None):
     read = lambda path: json.loads(path.read_text())
     league = read(folder/'league.json')
     year = league['league']['season']
-    matches = read(folder/'teams.json')['matchups']
+    data = read(folder/'teams.json')
+    matches = data.get('weeklyMatchups', data['matchups'])
     scoring = read(folder/'player-scoring.json')
     metadata = metadata if metadata is not None else (read(folder.parent/'players.json').get('players', [])
                 if (folder.parent/'players.json').exists() else [])
@@ -134,7 +136,7 @@ def season_team_of_week(folder, metadata=None):
     return {'schemaVersion': 1, 'algorithmVersion': 2, 'season': year, 'sourceHash': fingerprint, 'weeks': weeks}
 
 
-def build_team_of_week(output='frontend/public/data', slug='pocky-football', years=None):
+def build_team_of_week(output='frontend/public/data', slug=SLUG, years=None):
     root = Path(output)
     if years is None:
         years = json.loads((root/'site.json').read_text())['seasons']

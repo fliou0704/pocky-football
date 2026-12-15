@@ -1,7 +1,7 @@
 // A single verified overlay supplies Home, Scoreboard and current rosters.
 // No timers: browser auto-refresh is intentionally a later stage.
-const liveEndpoint = 'https://gkrqrlvimigznlbqcxie.supabase.co/rest/v1/football_live_snapshots';
-const leagueId = 668411840;
+import site from '#site';
+const { slug, leagueId, supabaseUrl } = site;
 const revisionPattern = /^[a-f0-9]{64}$/;
 
 export async function contentHash(value) {
@@ -11,9 +11,9 @@ export async function contentHash(value) {
 
 async function loadPublishedLive(meta, season) {
   const key = import.meta.env?.VITE_FOOTBALL_LIVE_PUBLIC_KEY;
-  if (!key?.startsWith('sb_publishable_') || !Number.isInteger(season)) return null;
+  if (!supabaseUrl || !key?.startsWith('sb_publishable_') || !Number.isInteger(season)) return null;
   try {
-    const url = new URL(liveEndpoint);
+    const url = new URL('/rest/v1/football_live_snapshots', supabaseUrl);
     url.search = new URLSearchParams({league_id:`eq.${leagueId}`, season:`eq.${season}`,
       select:'week,revision,generation_id,source_at,snapshot'});
     const response = await fetch(url, {headers:{apikey:key}, cache:'no-store', redirect:'error',
@@ -35,21 +35,21 @@ async function loadPublishedLive(meta, season) {
         !live.lineups?.teams || !Object.values(live.lineups.teams).every(Array.isArray) ||
         live.lineups.week !== week || live.lineups.season !== season ||
         !['league', 'home', 'teams'].every(name =>
-          revisionPattern.test(live.sourceFileHashes?.[`pocky-football/${season}/${name}.json`]))) return null;
+          revisionPattern.test(live.sourceFileHashes?.[`${slug}/${season}/${name}.json`]))) return null;
     return {meta:{...meta, generationId}, live};
   } catch { return null; }
 }
 
 export async function loadLive(load, season) {
   try {
-    const meta = await load('pocky-football/refresh.json', {cache:'no-store'});
+    const meta = await load(`${slug}/refresh.json`, {cache:'no-store'});
     const published = await loadPublishedLive(meta, season);
     if (published) return published;
     if (meta.mode !== 'live') return null;
-    const path = 'pocky-football/live.json';
+    const path = `${slug}/live.json`;
     const text = await load(`${path}?generation=${meta.generationId}`, {raw:true, cache:'no-store'});
     const live = JSON.parse(text);
-    if (live.baseGenerationId !== meta.baseGenerationId || await contentHash(text) !== meta.liveContentHash) return null;
+    if (live.leagueId !== leagueId || live.season !== season || live.baseGenerationId !== meta.baseGenerationId || await contentHash(text) !== meta.liveContentHash) return null;
     return {meta, live};
   } catch { return null; } // A failed optional overlay never breaks the validated full site.
 }
@@ -66,7 +66,7 @@ export async function loadCurrent(paths, load, bundle) {
 }
 
 export function applyLive(path, value, live) {
-  const prefix = `pocky-football/${live.season}/`;
+  const prefix = `${slug}/${live.season}/`;
   if (!path.startsWith(prefix)) return value;
   if (path === `${prefix}home.json` && value.state.currentWeek === live.week) {
     return {...value, currentMatchups:live.matchups};

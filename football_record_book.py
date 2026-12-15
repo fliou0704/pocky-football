@@ -58,13 +58,14 @@ def streak_rows(year, team, weeks):
 def season_candidates(year, league, data, lineups, scoring=None, activity=None):
     teams = {t['teamId']: t for t in league['standings']}
     matches = [m for m in data['matchups'] if eligible(m)]
+    weekly_matches = [m for m in data.get('weeklyMatchups', matches) if eligible(m)]
     regular = [m for m in matches if m['phase'] == 'regular']
     scheduled = [m for m in data['matchups'] if m['phase'] == 'regular' and not m.get('isBye')
                  and m.get('awayTeamId') is not None and m['homeTeamId'] != m['awayTeamId']]
     regular_complete = (bool(scheduled) and all(eligible(m) for m in scheduled)
                         and {m['week'] for m in scheduled} == set(range(1, league['league']['regularSeasonWeeks'] + 1)))
     weekly, margins, season_totals, seasons, streaks, players, starter_totals = [], [], [], [], [], [], defaultdict(list)
-    for m in matches:
+    for m in weekly_matches:
         for side, other in (('home', 'away'), ('away', 'home')):
             team_id, opponent_id = m[f'{side}TeamId'], m[f'{other}TeamId']
             weekly.append({'season': year, 'week': m['week'], 'team': identity(teams[team_id]),
@@ -94,7 +95,7 @@ def season_candidates(year, league, data, lineups, scoring=None, activity=None):
             season_totals.append({**base, 'value': round(sum(w['score'] for w in played), 2)})
             seasons.append({**base, 'value': Fraction(2 * base['wins'] + base['ties'], 2 * len(played))})
     seen = set(); missing_weeks = set(); missing_points = 0
-    for m in matches:
+    for m in weekly_matches:
         detail = lineups.get(m['week'])
         if detail is None:
             missing_weeks.add(m['week']); continue

@@ -1,7 +1,16 @@
 import React, { useEffect, useState } from 'react';
 import { orderedRoster } from './team-view.js';
 
-export default function MatchupDetails({ row, manifest, loadData, cache, Team, brandingSeason }) {
+export default function MatchupDetails(props) {
+  const { row } = props;
+  if (!row.scoringWeeks) return <WeekDetails {...props}/>;
+  return row.scoringWeeks.map(week => <section key={week}>
+    <h4>Week {week}</h4>
+    <WeekDetails {...props} row={{...row, week}}/>
+  </section>);
+}
+
+function WeekDetails({ row, manifest, loadData, cache, Team, brandingSeason }) {
   const [detail, setDetail] = useState(null), [error, setError] = useState(false);
   useEffect(() => {
     let active = true;

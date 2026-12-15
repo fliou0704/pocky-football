@@ -34,7 +34,7 @@ ownership means Free Agent; absent/unresolvable ownership means Unknown.
   retains championship-bracket scope in playoffs; tied margins use matchup ID.
 - Preview indicators render only in Home, only for upcoming/live matches.
   The generator calculates them before processing that week's results.
-  Rivalries use owner-checked memberships in `draft-manager-identities.json`,
+  Rivalries use owner-checked memberships in `leagues/<slug>/draft-manager-identities.json`,
   include prior regular/playoff meetings once, and require at least one meeting.
   W–L–T includes tied meetings; a prior tied-only series can read 0–0–1.
 - Official entering-week ranks are archived in `teams.enteringWeekRanks` only

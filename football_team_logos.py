@@ -1,5 +1,6 @@
 """Season-specific fantasy logo archive. No owner IDs or cookies enter public JSON."""
 import argparse
+from league_config import SLUG
 from datetime import datetime, timezone, timedelta
 import hashlib
 from io import BytesIO
@@ -87,7 +88,7 @@ def download(url, cookies=None):
         # No Session: cookies returned by one host cannot leak to another.
         for attempt in range(2):
             try:
-                with requests.get(url, cookies=auth, headers={'User-Agent': 'Mozilla/5.0 (compatible; PockyFootballLogoArchive/1.0)'},
+                with requests.get(url, cookies=auth, headers={'User-Agent': 'Mozilla/5.0 (compatible; FantasyFootballLogoArchive/1.0)'},
                                   timeout=(5, 15), stream=True, allow_redirects=False) as response:
                     if response.status_code in (301, 302, 303, 307, 308):
                         url = urljoin(url, response.headers['Location']); cookies = None
@@ -281,7 +282,7 @@ def validate_catalog(root, slug):
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--league', default='pocky-football')
+    parser.add_argument('--league', default=SLUG)
     parser.add_argument('--recheck', action='store_true')
     args=parser.parse_args()
     from dotenv import load_dotenv
