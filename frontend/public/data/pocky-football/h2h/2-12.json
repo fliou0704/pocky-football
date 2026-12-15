@@ -587,12 +587,34 @@
       "teamAId": 2,
       "teamBId": 12,
       "summary": {
-        "wins": 53,
+        "wins": 54,
         "losses": 30,
         "ties": 0,
-        "total": 83
+        "total": 84
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 14,
+          "teamAId": 2,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 2,
+            "name": "Juwan's Team",
+            "logo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "semanto gay and kissed allen ",
+            "logo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp"
+          },
+          "teamAScore": 129.68,
+          "teamBScore": 91.52,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
         {
           "season": 2026,
           "week": 13,
@@ -2430,10 +2452,10 @@
       ],
       "seasonSummaries": {
         "2026": {
-          "wins": 10,
+          "wins": 11,
           "losses": 3,
           "ties": 0,
-          "total": 13
+          "total": 14
         },
         "2025": {
           "wins": 6,
@@ -2472,11 +2494,33 @@
       "teamBId": 2,
       "summary": {
         "wins": 30,
-        "losses": 53,
+        "losses": 54,
         "ties": 0,
-        "total": 83
+        "total": 84
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 14,
+          "teamAId": 12,
+          "teamBId": 2,
+          "teamA": {
+            "teamId": 12,
+            "name": "semanto gay and kissed allen ",
+            "logo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp"
+          },
+          "teamB": {
+            "teamId": 2,
+            "name": "Juwan's Team",
+            "logo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg"
+          },
+          "teamAScore": 91.52,
+          "teamBScore": 129.68,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
         {
           "season": 2026,
           "week": 13,
@@ -4315,9 +4359,9 @@
       "seasonSummaries": {
         "2026": {
           "wins": 3,
-          "losses": 10,
+          "losses": 11,
           "ties": 0,
-          "total": 13
+          "total": 14
         },
         "2025": {
           "wins": 8,

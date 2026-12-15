@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "season": 2026,
-  "generatedAt": "2026-12-15T05:11:00.350700+00:00",
+  "generatedAt": "2026-12-15T11:10:47.776058+00:00",
   "coverage": {
     "complete": true,
     "status": "independently_verified_counts",
@@ -12,7 +12,7 @@
       "mTeam.transactionCounter"
     ],
     "cardOnlyTradeExplanation": "Period feed acceptance placeholders have no executed status/items and distinct source IDs; executed playercard transfers supply the movement.",
-    "queriedThroughPeriod": 14,
+    "queriedThroughPeriod": 15,
     "requestedPeriods": [
       0,
       1,
@@ -29,7 +29,8 @@
       12,
       13,
       14,
-      15
+      15,
+      16
     ],
     "successfulPeriods": [
       0,
@@ -47,7 +48,8 @@
       12,
       13,
       14,
-      15
+      15,
+      16
     ],
     "failedPeriods": [],
     "sourceSweepCompleted": true,
@@ -59,13 +61,13 @@
     "missingPlayerCount": 0,
     "failedCardPlayerCount": 0,
     "unknownPlayerNames": 0,
-    "sourceEventCount": 754,
+    "sourceEventCount": 756,
     "sourceUniqueCounts": {
-      "period": 753,
+      "period": 755,
       "playercard": 303
     },
-    "sourceAppearances": 1214,
-    "repeatedSourceIdAppearancesMerged": 460,
+    "sourceAppearances": 1148,
+    "repeatedSourceIdAppearancesMerged": 392,
     "overlappingSourceIds": 302,
     "playercardOnlyExecutedCounts": {
       "trade": 1
@@ -73,7 +75,7 @@
     "executedPayloadConflictCount": 0,
     "excludedSourceCounts": {
       "FUTURE_ROSTER:EXECUTED": 52,
-      "ROSTER:EXECUTED": 375,
+      "ROSTER:EXECUTED": 377,
       "TRADE_ACCEPT:unspecified": 1,
       "TRADE_DECLINE:EXECUTED": 3,
       "TRADE_PROPOSAL:CANCELED": 1,
@@ -278,7 +280,7 @@
       "activityAssignments": 160
     },
     "lineupWindows": {
-      "rosterEntriesChecked": 2333,
+      "rosterEntriesChecked": 2500,
       "weeksChecked": [
         1,
         2,
@@ -293,7 +295,8 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "anomalies": [],
       "scope": "Player ownership anywhere within scoring period; precise historical snapshot timestamps are unavailable."

@@ -22,7 +22,7 @@
       "team": "LA"
     }
   },
-  "metadataGeneratedAt": "2026-12-15T05:11:10.607335+00:00",
+  "metadataGeneratedAt": "2026-12-15T11:10:58.519069+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -63,9 +63,9 @@
         "starterPoints": 54.78
       },
       "seasonStats": {
-        "gp": 1,
-        "points": 28.94,
-        "fppg": 28.94,
+        "gp": 2,
+        "points": 54.78,
+        "fppg": 27.39,
         "nflStats": {
           "passYards": 3573.0,
           "passTD": 24.0,
@@ -593,7 +593,7 @@
           },
           "season": 2026,
           "week": 14,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 25.84,
           "nflTeam": "DET",
@@ -622,7 +622,19 @@
           "points": null,
           "nflTeam": "DET",
           "nflOpponent": "MIN",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 15,
+                "name": "Gibb me dak",
+                "logo": "data/pocky-football/team-logos/6b6c4939f9e8ccf128fdc02b01b352c60b9ef0e94c3736c7dc5faf96ffa2b6d5.webp"
+              },
+              "slot": "QB",
+              "points": null,
+              "nflTeam": "DET",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -705,7 +717,8 @@
             11,
             12,
             13,
-            14
+            14,
+            15
           ],
           "evidence": [
             "current_roster",

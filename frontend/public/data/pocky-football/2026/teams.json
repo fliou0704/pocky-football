@@ -286,19 +286,40 @@
           "opponentLogo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp",
           "score": 144.94,
           "opponentScore": 120.66,
-          "result": "—",
-          "status": "live",
+          "result": "W",
+          "status": "final",
           "phase": "regular",
           "bracket": "regular",
           "roundLabel": null,
           "isPlayoff": false,
           "isBye": false,
+          "cumulativeRecord": {
+            "wins": 10,
+            "losses": 4,
+            "ties": 0
+          },
+          "scoreRank": 1,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 15,
+          "opponentTeamId": null,
+          "opponentLogo": null,
+          "score": null,
+          "opponentScore": null,
+          "result": "BYE",
+          "status": "bye",
+          "phase": "playoffs",
+          "bracket": "championship",
+          "roundLabel": "Playoff Bye — First Round",
+          "isPlayoff": true,
+          "isBye": true,
           "cumulativeRecord": null,
           "scoreRank": null,
-          "displayRoundLabel": null
+          "displayRoundLabel": "Playoff Bye — First Round"
         }
       ],
-      "averageScore": 138.15,
+      "averageScore": 138.63,
       "highScore": 205.62,
       "lowScore": 74.52,
       "roster": [
@@ -816,19 +837,40 @@
           "opponentLogo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp",
           "score": 129.68,
           "opponentScore": 92.58,
-          "result": "—",
-          "status": "live",
+          "result": "W",
+          "status": "final",
           "phase": "regular",
           "bracket": "regular",
           "roundLabel": null,
           "isPlayoff": false,
           "isBye": false,
+          "cumulativeRecord": {
+            "wins": 9,
+            "losses": 5,
+            "ties": 0
+          },
+          "scoreRank": 3,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 15,
+          "opponentTeamId": null,
+          "opponentLogo": null,
+          "score": null,
+          "opponentScore": null,
+          "result": "BYE",
+          "status": "bye",
+          "phase": "playoffs",
+          "bracket": "championship",
+          "roundLabel": "Playoff Bye — First Round",
+          "isPlayoff": true,
+          "isBye": true,
           "cumulativeRecord": null,
           "scoreRank": null,
-          "displayRoundLabel": null
+          "displayRoundLabel": "Playoff Bye — First Round"
         }
       ],
-      "averageScore": 131.2,
+      "averageScore": 131.09,
       "highScore": 174.18,
       "lowScore": 89.36,
       "roster": [
@@ -1166,6 +1208,644 @@
         }
       ]
     },
+    "6": {
+      "teamId": 6,
+      "weeks": [
+        {
+          "week": 1,
+          "opponentTeamId": 1,
+          "opponentLogo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp",
+          "score": 137.1,
+          "opponentScore": 132.56,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0
+          },
+          "scoreRank": 2,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 2,
+          "opponentTeamId": 15,
+          "opponentLogo": "data/pocky-football/team-logos/6b6c4939f9e8ccf128fdc02b01b352c60b9ef0e94c3736c7dc5faf96ffa2b6d5.webp",
+          "score": 102.3,
+          "opponentScore": 159.36,
+          "result": "L",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 1,
+            "losses": 1,
+            "ties": 0
+          },
+          "scoreRank": 7,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 3,
+          "opponentTeamId": 16,
+          "opponentLogo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp",
+          "score": 144.34,
+          "opponentScore": 118.82,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 2,
+            "losses": 1,
+            "ties": 0
+          },
+          "scoreRank": 3,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 4,
+          "opponentTeamId": 5,
+          "opponentLogo": "data/pocky-football/team-logos/52961a8fa3c825dafddd4bbc1a77f78ae42496d74055855682046fe1d88e816e.svg",
+          "score": 173.76,
+          "opponentScore": 109.98,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 3,
+            "losses": 1,
+            "ties": 0
+          },
+          "scoreRank": 1,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 5,
+          "opponentTeamId": 3,
+          "opponentLogo": "data/pocky-football/team-logos/5fab3b832731a39a3558b5f2ef16465538bb9a79c9cb2bdc64fc7df9b13c2e68.webp",
+          "score": 104.2,
+          "opponentScore": 120.5,
+          "result": "L",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 3,
+            "losses": 2,
+            "ties": 0
+          },
+          "scoreRank": 9,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 6,
+          "opponentTeamId": 12,
+          "opponentLogo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp",
+          "score": 111.54,
+          "opponentScore": 97.48,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 4,
+            "losses": 2,
+            "ties": 0
+          },
+          "scoreRank": 4,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 7,
+          "opponentTeamId": 13,
+          "opponentLogo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg",
+          "score": 139.22,
+          "opponentScore": 130.94,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 5,
+            "losses": 2,
+            "ties": 0
+          },
+          "scoreRank": 1,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 8,
+          "opponentTeamId": 11,
+          "opponentLogo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg",
+          "score": 73.26,
+          "opponentScore": 118.88,
+          "result": "L",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 5,
+            "losses": 3,
+            "ties": 0
+          },
+          "scoreRank": 10,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 9,
+          "opponentTeamId": 2,
+          "opponentLogo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg",
+          "score": 110.08,
+          "opponentScore": 149.84,
+          "result": "L",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 5,
+            "losses": 4,
+            "ties": 0
+          },
+          "scoreRank": 7,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 10,
+          "opponentTeamId": 1,
+          "opponentLogo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp",
+          "score": 111.28,
+          "opponentScore": 123.04,
+          "result": "L",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 5,
+            "losses": 5,
+            "ties": 0
+          },
+          "scoreRank": 8,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 11,
+          "opponentTeamId": 15,
+          "opponentLogo": "data/pocky-football/team-logos/6b6c4939f9e8ccf128fdc02b01b352c60b9ef0e94c3736c7dc5faf96ffa2b6d5.webp",
+          "score": 97.2,
+          "opponentScore": 161.5,
+          "result": "L",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 5,
+            "losses": 6,
+            "ties": 0
+          },
+          "scoreRank": 6,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 12,
+          "opponentTeamId": 16,
+          "opponentLogo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp",
+          "score": 87.36,
+          "opponentScore": 82.3,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 6,
+            "losses": 6,
+            "ties": 0
+          },
+          "scoreRank": 8,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 13,
+          "opponentTeamId": 5,
+          "opponentLogo": "data/pocky-football/team-logos/52961a8fa3c825dafddd4bbc1a77f78ae42496d74055855682046fe1d88e816e.svg",
+          "score": 126.68,
+          "opponentScore": 102.3,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 7,
+            "losses": 6,
+            "ties": 0
+          },
+          "scoreRank": 2,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 14,
+          "opponentTeamId": 3,
+          "opponentLogo": "data/pocky-football/team-logos/5fab3b832731a39a3558b5f2ef16465538bb9a79c9cb2bdc64fc7df9b13c2e68.webp",
+          "score": 140.74,
+          "opponentScore": 104.74,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 8,
+            "losses": 6,
+            "ties": 0
+          },
+          "scoreRank": 2,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 15,
+          "opponentTeamId": 3,
+          "opponentLogo": "data/pocky-football/team-logos/5fab3b832731a39a3558b5f2ef16465538bb9a79c9cb2bdc64fc7df9b13c2e68.webp",
+          "score": null,
+          "opponentScore": null,
+          "result": "—",
+          "status": "upcoming",
+          "phase": "playoffs",
+          "bracket": "championship",
+          "roundLabel": "Championship",
+          "isPlayoff": true,
+          "isBye": false,
+          "cumulativeRecord": null,
+          "scoreRank": null,
+          "displayRoundLabel": "Championship"
+        }
+      ],
+      "averageScore": 118.5,
+      "highScore": 173.76,
+      "lowScore": 73.26,
+      "roster": [
+        {
+          "playerId": 4430807,
+          "name": "Bijan Robinson",
+          "nflTeam": "ATL",
+          "position": "RB",
+          "slot": "RB",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 253.6
+        },
+        {
+          "playerId": 4870808,
+          "name": "Jeremiyah Love",
+          "nflTeam": "ARI",
+          "position": "RB",
+          "slot": "IR",
+          "group": "ir",
+          "injuryStatus": "INJURY_RESERVE",
+          "seasonPoints": 53.4
+        },
+        {
+          "playerId": 4361307,
+          "name": "Trey McBride",
+          "nflTeam": "ARI",
+          "position": "TE",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 218.4
+        },
+        {
+          "playerId": 4429615,
+          "name": "Zay Flowers",
+          "nflTeam": "BAL",
+          "position": "WR",
+          "slot": "WR",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 196.1
+        },
+        {
+          "playerId": 4871023,
+          "name": "Carnell Tate",
+          "nflTeam": "TEN",
+          "position": "WR",
+          "slot": "WR",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 167.1
+        },
+        {
+          "playerId": 3040151,
+          "name": "George Kittle",
+          "nflTeam": "SF",
+          "position": "TE",
+          "slot": "TE",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 185.4
+        },
+        {
+          "playerId": 4426385,
+          "name": "Zach Charbonnet",
+          "nflTeam": "SEA",
+          "position": "RB",
+          "slot": "RB",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 78.3
+        },
+        {
+          "playerId": 4568490,
+          "name": "RJ Harvey",
+          "nflTeam": "DEN",
+          "position": "RB",
+          "slot": "RB/WR/TE",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 100.1
+        },
+        {
+          "playerId": 3953687,
+          "name": "Brandon Aubrey",
+          "nflTeam": "DAL",
+          "position": "K",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 115.0
+        },
+        {
+          "playerId": -16007,
+          "name": "Broncos D/ST",
+          "nflTeam": "DEN",
+          "position": "D/ST",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "NORMAL",
+          "seasonPoints": 89.0
+        },
+        {
+          "playerId": 4832800,
+          "name": "Denzel Boston",
+          "nflTeam": "CLE",
+          "position": "WR",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "QUESTIONABLE",
+          "seasonPoints": 111.4
+        },
+        {
+          "playerId": -16016,
+          "name": "Vikings D/ST",
+          "nflTeam": "MIN",
+          "position": "D/ST",
+          "slot": "D/ST",
+          "group": "starter",
+          "injuryStatus": "NORMAL",
+          "seasonPoints": 142.0
+        },
+        {
+          "playerId": 4880281,
+          "name": "Jordyn Tyson",
+          "nflTeam": "NO",
+          "position": "WR",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 50.2
+        },
+        {
+          "playerId": 14880,
+          "name": "Kirk Cousins",
+          "nflTeam": "MIN",
+          "position": "QB",
+          "slot": "QB",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 230.54
+        },
+        {
+          "playerId": 4569987,
+          "name": "Jaylen Warren",
+          "nflTeam": "PIT",
+          "position": "RB",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 181.5
+        },
+        {
+          "playerId": 3124679,
+          "name": "Jason Sanders",
+          "nflTeam": "NYJ",
+          "position": "K",
+          "slot": "K",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 140.0
+        },
+        {
+          "playerId": 4837248,
+          "name": "Fernando Mendoza",
+          "nflTeam": "LV",
+          "position": "QB",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 61.32
+        }
+      ],
+      "rosterLabel": "Current Roster",
+      "formerPlayers": [
+        {
+          "playerId": 8439,
+          "name": "Aaron Rodgers",
+          "weeks": [
+            5
+          ]
+        },
+        {
+          "playerId": 3054850,
+          "name": "Alvin Kamara",
+          "weeks": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "playerId": 4426338,
+          "name": "Bo Nix",
+          "weeks": [
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "playerId": 4685720,
+          "name": "Bryce Young",
+          "weeks": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "playerId": 4685261,
+          "name": "Germie Bernard",
+          "weeks": [
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "playerId": 4040715,
+          "name": "Jalen Hurts",
+          "weeks": [
+            6
+          ]
+        },
+        {
+          "playerId": 3046779,
+          "name": "Jared Goff",
+          "weeks": [
+            1
+          ]
+        },
+        {
+          "playerId": 4689114,
+          "name": "Jaxson Dart",
+          "weeks": [
+            1,
+            2
+          ]
+        },
+        {
+          "playerId": 2973405,
+          "name": "Kalif Raymond",
+          "weeks": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "playerId": 4870795,
+          "name": "Makai Lemon",
+          "weeks": [
+            1,
+            2
+          ]
+        },
+        {
+          "playerId": 4682648,
+          "name": "Malachi Fields",
+          "weeks": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "playerId": 4697815,
+          "name": "Rachaad White",
+          "weeks": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "playerId": 3912547,
+          "name": "Sam Darnold",
+          "weeks": [
+            13
+          ]
+        },
+        {
+          "playerId": 4685472,
+          "name": "Tetairoa McMillan",
+          "weeks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "playerId": 4360516,
+          "name": "Tyrone Tracy Jr.",
+          "weeks": [
+            7
+          ]
+        }
+      ]
+    },
     "1": {
       "teamId": 1,
       "weeks": [
@@ -1448,19 +2128,40 @@
           "opponentLogo": "data/pocky-football/team-logos/6b6c4939f9e8ccf128fdc02b01b352c60b9ef0e94c3736c7dc5faf96ffa2b6d5.webp",
           "score": 120.66,
           "opponentScore": 144.94,
-          "result": "—",
-          "status": "live",
+          "result": "L",
+          "status": "final",
           "phase": "regular",
           "bracket": "regular",
           "roundLabel": null,
           "isPlayoff": false,
           "isBye": false,
+          "cumulativeRecord": {
+            "wins": 8,
+            "losses": 6,
+            "ties": 0
+          },
+          "scoreRank": 4,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 15,
+          "opponentTeamId": 11,
+          "opponentLogo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg",
+          "score": null,
+          "opponentScore": null,
+          "result": "—",
+          "status": "upcoming",
+          "phase": "playoffs",
+          "bracket": "championship",
+          "roundLabel": "Championship",
+          "isPlayoff": true,
+          "isBye": false,
           "cumulativeRecord": null,
           "scoreRank": null,
-          "displayRoundLabel": null
+          "displayRoundLabel": "Championship"
         }
       ],
-      "averageScore": 114.78,
+      "averageScore": 115.2,
       "highScore": 138.16,
       "lowScore": 75.64,
       "roster": [
@@ -1792,6 +2493,554 @@
         }
       ]
     },
+    "11": {
+      "teamId": 11,
+      "weeks": [
+        {
+          "week": 1,
+          "opponentTeamId": 2,
+          "opponentLogo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg",
+          "score": 143.96,
+          "opponentScore": 135.16,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0
+          },
+          "scoreRank": 1,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 2,
+          "opponentTeamId": 1,
+          "opponentLogo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp",
+          "score": 152.64,
+          "opponentScore": 90.9,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 2,
+            "losses": 0,
+            "ties": 0
+          },
+          "scoreRank": 2,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 3,
+          "opponentTeamId": 15,
+          "opponentLogo": "data/pocky-football/team-logos/6b6c4939f9e8ccf128fdc02b01b352c60b9ef0e94c3736c7dc5faf96ffa2b6d5.webp",
+          "score": 91.8,
+          "opponentScore": 153.94,
+          "result": "L",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 2,
+            "losses": 1,
+            "ties": 0
+          },
+          "scoreRank": 9,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 4,
+          "opponentTeamId": 16,
+          "opponentLogo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp",
+          "score": 127.34,
+          "opponentScore": 118.62,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 3,
+            "losses": 1,
+            "ties": 0
+          },
+          "scoreRank": 4,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 5,
+          "opponentTeamId": 5,
+          "opponentLogo": "data/pocky-football/team-logos/52961a8fa3c825dafddd4bbc1a77f78ae42496d74055855682046fe1d88e816e.svg",
+          "score": 146.16,
+          "opponentScore": 170.52,
+          "result": "L",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 3,
+            "losses": 2,
+            "ties": 0
+          },
+          "scoreRank": 3,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 6,
+          "opponentTeamId": 3,
+          "opponentLogo": "data/pocky-football/team-logos/5fab3b832731a39a3558b5f2ef16465538bb9a79c9cb2bdc64fc7df9b13c2e68.webp",
+          "score": 117.2,
+          "opponentScore": 125.7,
+          "result": "L",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 3,
+            "losses": 3,
+            "ties": 0
+          },
+          "scoreRank": 2,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 7,
+          "opponentTeamId": 12,
+          "opponentLogo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp",
+          "score": 89.9,
+          "opponentScore": 75.3,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 4,
+            "losses": 3,
+            "ties": 0
+          },
+          "scoreRank": 8,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 8,
+          "opponentTeamId": 6,
+          "opponentLogo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp",
+          "score": 118.88,
+          "opponentScore": 73.26,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 5,
+            "losses": 3,
+            "ties": 0
+          },
+          "scoreRank": 4,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 9,
+          "opponentTeamId": 13,
+          "opponentLogo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg",
+          "score": 103.36,
+          "opponentScore": 144.08,
+          "result": "L",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 5,
+            "losses": 4,
+            "ties": 0
+          },
+          "scoreRank": 8,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 10,
+          "opponentTeamId": 2,
+          "opponentLogo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg",
+          "score": 95.06,
+          "opponentScore": 123.36,
+          "result": "L",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 5,
+            "losses": 5,
+            "ties": 0
+          },
+          "scoreRank": 10,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 11,
+          "opponentTeamId": 1,
+          "opponentLogo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp",
+          "score": 118.56,
+          "opponentScore": 90.06,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 6,
+            "losses": 5,
+            "ties": 0
+          },
+          "scoreRank": 5,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 12,
+          "opponentTeamId": 15,
+          "opponentLogo": "data/pocky-football/team-logos/6b6c4939f9e8ccf128fdc02b01b352c60b9ef0e94c3736c7dc5faf96ffa2b6d5.webp",
+          "score": 133.9,
+          "opponentScore": 176.24,
+          "result": "L",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 6,
+            "losses": 6,
+            "ties": 0
+          },
+          "scoreRank": 2,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 13,
+          "opponentTeamId": 16,
+          "opponentLogo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp",
+          "score": 67.0,
+          "opponentScore": 31.76,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 7,
+            "losses": 6,
+            "ties": 0
+          },
+          "scoreRank": 8,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 14,
+          "opponentTeamId": 5,
+          "opponentLogo": "data/pocky-football/team-logos/52961a8fa3c825dafddd4bbc1a77f78ae42496d74055855682046fe1d88e816e.svg",
+          "score": 100.96,
+          "opponentScore": 90.66,
+          "result": "W",
+          "status": "final",
+          "phase": "regular",
+          "bracket": "regular",
+          "roundLabel": null,
+          "isPlayoff": false,
+          "isBye": false,
+          "cumulativeRecord": {
+            "wins": 8,
+            "losses": 6,
+            "ties": 0
+          },
+          "scoreRank": 7,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 15,
+          "opponentTeamId": 1,
+          "opponentLogo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp",
+          "score": null,
+          "opponentScore": null,
+          "result": "—",
+          "status": "upcoming",
+          "phase": "playoffs",
+          "bracket": "championship",
+          "roundLabel": "Championship",
+          "isPlayoff": true,
+          "isBye": false,
+          "cumulativeRecord": null,
+          "scoreRank": null,
+          "displayRoundLabel": "Championship"
+        }
+      ],
+      "averageScore": 114.77,
+      "highScore": 152.64,
+      "lowScore": 67.0,
+      "roster": [
+        {
+          "playerId": 4374302,
+          "name": "Amon-Ra St. Brown",
+          "nflTeam": "DET",
+          "position": "WR",
+          "slot": "WR",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 257.0
+        },
+        {
+          "playerId": 4361370,
+          "name": "Chris Olave",
+          "nflTeam": "NO",
+          "position": "WR",
+          "slot": "WR",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 216.0
+        },
+        {
+          "playerId": 4241478,
+          "name": "DeVonta Smith",
+          "nflTeam": "PHI",
+          "position": "WR",
+          "slot": "RB/WR/TE",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 137.1
+        },
+        {
+          "playerId": 4259545,
+          "name": "D'Andre Swift",
+          "nflTeam": "CHI",
+          "position": "RB",
+          "slot": "RB",
+          "group": "starter",
+          "injuryStatus": "OUT",
+          "seasonPoints": 198.4
+        },
+        {
+          "playerId": 4426348,
+          "name": "Jayden Daniels",
+          "nflTeam": "WSH",
+          "position": "QB",
+          "slot": "QB",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 175.18
+        },
+        {
+          "playerId": 5083076,
+          "name": "Harold Fannin Jr.",
+          "nflTeam": "CLE",
+          "position": "TE",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 156.9
+        },
+        {
+          "playerId": 4430027,
+          "name": "Sam LaPorta",
+          "nflTeam": "DET",
+          "position": "TE",
+          "slot": "TE",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 130.4
+        },
+        {
+          "playerId": 3042519,
+          "name": "Aaron Jones Sr.",
+          "nflTeam": "MIN",
+          "position": "RB",
+          "slot": "RB",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 147.2
+        },
+        {
+          "playerId": 3121023,
+          "name": "Dallas Goedert",
+          "nflTeam": "PHI",
+          "position": "TE",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "OUT",
+          "seasonPoints": 80.7
+        },
+        {
+          "playerId": 4360689,
+          "name": "Tyler Shough",
+          "nflTeam": "NO",
+          "position": "QB",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "OUT",
+          "seasonPoints": 183.12
+        },
+        {
+          "playerId": -16021,
+          "name": "Eagles D/ST",
+          "nflTeam": "PHI",
+          "position": "D/ST",
+          "slot": "D/ST",
+          "group": "starter",
+          "injuryStatus": "NORMAL",
+          "seasonPoints": 46.0
+        },
+        {
+          "playerId": 2971573,
+          "name": "Ka'imi Fairbairn",
+          "nflTeam": "HOU",
+          "position": "K",
+          "slot": "K",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 140.0
+        },
+        {
+          "playerId": 4685247,
+          "name": "Braelon Allen",
+          "nflTeam": "NYJ",
+          "position": "RB",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 136.7
+        },
+        {
+          "playerId": 3150744,
+          "name": "Chase McLaughlin",
+          "nflTeam": "TB",
+          "position": "K",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 115.0
+        },
+        {
+          "playerId": 5081432,
+          "name": "Antonio Williams",
+          "nflTeam": "WSH",
+          "position": "WR",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "OUT",
+          "seasonPoints": 101.0
+        },
+        {
+          "playerId": 4040761,
+          "name": "Devin Singletary",
+          "nflTeam": "NYG",
+          "position": "RB",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 57.1
+        }
+      ],
+      "rosterLabel": "Current Roster",
+      "formerPlayers": [
+        {
+          "playerId": 4429160,
+          "name": "De'Von Achane",
+          "weeks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "playerId": 3917315,
+          "name": "Kyler Murray",
+          "weeks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "playerId": 4432708,
+          "name": "Marvin Harrison Jr.",
+          "weeks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "playerId": -16033,
+          "name": "Ravens D/ST",
+          "weeks": [
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "playerId": 4038815,
+          "name": "Rico Dowdle",
+          "weeks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
     "3": {
       "teamId": 3,
       "weeks": [
@@ -2074,19 +3323,40 @@
           "opponentLogo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp",
           "score": 104.74,
           "opponentScore": 140.74,
-          "result": "—",
-          "status": "live",
+          "result": "L",
+          "status": "final",
           "phase": "regular",
           "bracket": "regular",
           "roundLabel": null,
           "isPlayoff": false,
           "isBye": false,
+          "cumulativeRecord": {
+            "wins": 8,
+            "losses": 6,
+            "ties": 0
+          },
+          "scoreRank": 6,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 15,
+          "opponentTeamId": 6,
+          "opponentLogo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp",
+          "score": null,
+          "opponentScore": null,
+          "result": "—",
+          "status": "upcoming",
+          "phase": "playoffs",
+          "bracket": "championship",
+          "roundLabel": "Championship",
+          "isPlayoff": true,
+          "isBye": false,
           "cumulativeRecord": null,
           "scoreRank": null,
-          "displayRoundLabel": null
+          "displayRoundLabel": "Championship"
         }
       ],
-      "averageScore": 109.09,
+      "averageScore": 108.78,
       "highScore": 132.92,
       "lowScore": 85.56,
       "roster": [
@@ -2672,19 +3942,40 @@
           "opponentLogo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg",
           "score": 90.66,
           "opponentScore": 100.96,
-          "result": "—",
-          "status": "live",
+          "result": "L",
+          "status": "final",
           "phase": "regular",
           "bracket": "regular",
           "roundLabel": null,
           "isPlayoff": false,
           "isBye": false,
+          "cumulativeRecord": {
+            "wins": 7,
+            "losses": 7,
+            "ties": 0
+          },
+          "scoreRank": 10,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 15,
+          "opponentTeamId": 13,
+          "opponentLogo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg",
+          "score": null,
+          "opponentScore": null,
+          "result": "—",
+          "status": "upcoming",
+          "phase": "playoffs",
+          "bracket": "consolation",
+          "roundLabel": "Losers Consolation",
+          "isPlayoff": true,
+          "isBye": false,
           "cumulativeRecord": null,
           "scoreRank": null,
-          "displayRoundLabel": null
+          "displayRoundLabel": "Eliminated"
         }
       ],
-      "averageScore": 118.67,
+      "averageScore": 116.67,
       "highScore": 170.52,
       "lowScore": 82.28,
       "roster": [
@@ -2733,8 +4024,8 @@
           "name": "Parker Washington",
           "nflTeam": "JAX",
           "position": "WR",
-          "slot": "BE",
-          "group": "bench",
+          "slot": "WR",
+          "group": "starter",
           "injuryStatus": "OUT",
           "seasonPoints": 156.1
         },
@@ -2763,8 +4054,8 @@
           "name": "KC Concepcion",
           "nflTeam": "CLE",
           "position": "WR",
-          "slot": "WR",
-          "group": "starter",
+          "slot": "BE",
+          "group": "bench",
           "injuryStatus": "ACTIVE",
           "seasonPoints": 145.7
         },
@@ -2783,8 +4074,8 @@
           "name": "Bryce Young",
           "nflTeam": "CAR",
           "position": "QB",
-          "slot": "BE",
-          "group": "bench",
+          "slot": "QB",
+          "group": "starter",
           "injuryStatus": "ACTIVE",
           "seasonPoints": 239.18
         },
@@ -2823,8 +4114,8 @@
           "name": "Joe Milton III",
           "nflTeam": "PHI",
           "position": "QB",
-          "slot": "QB",
-          "group": "starter",
+          "slot": "BE",
+          "group": "bench",
           "injuryStatus": "ACTIVE",
           "seasonPoints": 62.0
         },
@@ -3066,1150 +4357,6 @@
           "name": "Will Shipley",
           "weeks": [
             5
-          ]
-        }
-      ]
-    },
-    "6": {
-      "teamId": 6,
-      "weeks": [
-        {
-          "week": 1,
-          "opponentTeamId": 1,
-          "opponentLogo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp",
-          "score": 137.1,
-          "opponentScore": 132.56,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 1,
-            "losses": 0,
-            "ties": 0
-          },
-          "scoreRank": 2,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 2,
-          "opponentTeamId": 15,
-          "opponentLogo": "data/pocky-football/team-logos/6b6c4939f9e8ccf128fdc02b01b352c60b9ef0e94c3736c7dc5faf96ffa2b6d5.webp",
-          "score": 102.3,
-          "opponentScore": 159.36,
-          "result": "L",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 1,
-            "losses": 1,
-            "ties": 0
-          },
-          "scoreRank": 7,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 3,
-          "opponentTeamId": 16,
-          "opponentLogo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp",
-          "score": 144.34,
-          "opponentScore": 118.82,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 2,
-            "losses": 1,
-            "ties": 0
-          },
-          "scoreRank": 3,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 4,
-          "opponentTeamId": 5,
-          "opponentLogo": "data/pocky-football/team-logos/52961a8fa3c825dafddd4bbc1a77f78ae42496d74055855682046fe1d88e816e.svg",
-          "score": 173.76,
-          "opponentScore": 109.98,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 3,
-            "losses": 1,
-            "ties": 0
-          },
-          "scoreRank": 1,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 5,
-          "opponentTeamId": 3,
-          "opponentLogo": "data/pocky-football/team-logos/5fab3b832731a39a3558b5f2ef16465538bb9a79c9cb2bdc64fc7df9b13c2e68.webp",
-          "score": 104.2,
-          "opponentScore": 120.5,
-          "result": "L",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 3,
-            "losses": 2,
-            "ties": 0
-          },
-          "scoreRank": 9,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 6,
-          "opponentTeamId": 12,
-          "opponentLogo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp",
-          "score": 111.54,
-          "opponentScore": 97.48,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 4,
-            "losses": 2,
-            "ties": 0
-          },
-          "scoreRank": 4,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 7,
-          "opponentTeamId": 13,
-          "opponentLogo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg",
-          "score": 139.22,
-          "opponentScore": 130.94,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 5,
-            "losses": 2,
-            "ties": 0
-          },
-          "scoreRank": 1,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 8,
-          "opponentTeamId": 11,
-          "opponentLogo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg",
-          "score": 73.26,
-          "opponentScore": 118.88,
-          "result": "L",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 5,
-            "losses": 3,
-            "ties": 0
-          },
-          "scoreRank": 10,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 9,
-          "opponentTeamId": 2,
-          "opponentLogo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg",
-          "score": 110.08,
-          "opponentScore": 149.84,
-          "result": "L",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 5,
-            "losses": 4,
-            "ties": 0
-          },
-          "scoreRank": 7,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 10,
-          "opponentTeamId": 1,
-          "opponentLogo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp",
-          "score": 111.28,
-          "opponentScore": 123.04,
-          "result": "L",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 5,
-            "losses": 5,
-            "ties": 0
-          },
-          "scoreRank": 8,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 11,
-          "opponentTeamId": 15,
-          "opponentLogo": "data/pocky-football/team-logos/6b6c4939f9e8ccf128fdc02b01b352c60b9ef0e94c3736c7dc5faf96ffa2b6d5.webp",
-          "score": 97.2,
-          "opponentScore": 161.5,
-          "result": "L",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 5,
-            "losses": 6,
-            "ties": 0
-          },
-          "scoreRank": 6,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 12,
-          "opponentTeamId": 16,
-          "opponentLogo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp",
-          "score": 87.36,
-          "opponentScore": 82.3,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 6,
-            "losses": 6,
-            "ties": 0
-          },
-          "scoreRank": 8,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 13,
-          "opponentTeamId": 5,
-          "opponentLogo": "data/pocky-football/team-logos/52961a8fa3c825dafddd4bbc1a77f78ae42496d74055855682046fe1d88e816e.svg",
-          "score": 126.68,
-          "opponentScore": 102.3,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 7,
-            "losses": 6,
-            "ties": 0
-          },
-          "scoreRank": 2,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 14,
-          "opponentTeamId": 3,
-          "opponentLogo": "data/pocky-football/team-logos/5fab3b832731a39a3558b5f2ef16465538bb9a79c9cb2bdc64fc7df9b13c2e68.webp",
-          "score": 140.74,
-          "opponentScore": 104.74,
-          "result": "—",
-          "status": "live",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": null,
-          "scoreRank": null,
-          "displayRoundLabel": null
-        }
-      ],
-      "averageScore": 116.79,
-      "highScore": 173.76,
-      "lowScore": 73.26,
-      "roster": [
-        {
-          "playerId": 4430807,
-          "name": "Bijan Robinson",
-          "nflTeam": "ATL",
-          "position": "RB",
-          "slot": "RB",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 253.6
-        },
-        {
-          "playerId": 4870808,
-          "name": "Jeremiyah Love",
-          "nflTeam": "ARI",
-          "position": "RB",
-          "slot": "IR",
-          "group": "ir",
-          "injuryStatus": "INJURY_RESERVE",
-          "seasonPoints": 53.4
-        },
-        {
-          "playerId": 4361307,
-          "name": "Trey McBride",
-          "nflTeam": "ARI",
-          "position": "TE",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 218.4
-        },
-        {
-          "playerId": 4429615,
-          "name": "Zay Flowers",
-          "nflTeam": "BAL",
-          "position": "WR",
-          "slot": "WR",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 196.1
-        },
-        {
-          "playerId": 4871023,
-          "name": "Carnell Tate",
-          "nflTeam": "TEN",
-          "position": "WR",
-          "slot": "WR",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 167.1
-        },
-        {
-          "playerId": 3040151,
-          "name": "George Kittle",
-          "nflTeam": "SF",
-          "position": "TE",
-          "slot": "TE",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 185.4
-        },
-        {
-          "playerId": 4426385,
-          "name": "Zach Charbonnet",
-          "nflTeam": "SEA",
-          "position": "RB",
-          "slot": "RB",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 78.3
-        },
-        {
-          "playerId": 4568490,
-          "name": "RJ Harvey",
-          "nflTeam": "DEN",
-          "position": "RB",
-          "slot": "RB/WR/TE",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 100.1
-        },
-        {
-          "playerId": 3953687,
-          "name": "Brandon Aubrey",
-          "nflTeam": "DAL",
-          "position": "K",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 115.0
-        },
-        {
-          "playerId": -16007,
-          "name": "Broncos D/ST",
-          "nflTeam": "DEN",
-          "position": "D/ST",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "NORMAL",
-          "seasonPoints": 89.0
-        },
-        {
-          "playerId": 4832800,
-          "name": "Denzel Boston",
-          "nflTeam": "CLE",
-          "position": "WR",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "QUESTIONABLE",
-          "seasonPoints": 111.4
-        },
-        {
-          "playerId": -16016,
-          "name": "Vikings D/ST",
-          "nflTeam": "MIN",
-          "position": "D/ST",
-          "slot": "D/ST",
-          "group": "starter",
-          "injuryStatus": "NORMAL",
-          "seasonPoints": 142.0
-        },
-        {
-          "playerId": 4880281,
-          "name": "Jordyn Tyson",
-          "nflTeam": "NO",
-          "position": "WR",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 50.2
-        },
-        {
-          "playerId": 14880,
-          "name": "Kirk Cousins",
-          "nflTeam": "MIN",
-          "position": "QB",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 230.54
-        },
-        {
-          "playerId": 4569987,
-          "name": "Jaylen Warren",
-          "nflTeam": "PIT",
-          "position": "RB",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 181.5
-        },
-        {
-          "playerId": 3124679,
-          "name": "Jason Sanders",
-          "nflTeam": "NYJ",
-          "position": "K",
-          "slot": "K",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 140.0
-        },
-        {
-          "playerId": 4837248,
-          "name": "Fernando Mendoza",
-          "nflTeam": "LV",
-          "position": "QB",
-          "slot": "QB",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 61.32
-        }
-      ],
-      "rosterLabel": "Current Roster",
-      "formerPlayers": [
-        {
-          "playerId": 8439,
-          "name": "Aaron Rodgers",
-          "weeks": [
-            5
-          ]
-        },
-        {
-          "playerId": 3054850,
-          "name": "Alvin Kamara",
-          "weeks": [
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11,
-            12,
-            13
-          ]
-        },
-        {
-          "playerId": 4426338,
-          "name": "Bo Nix",
-          "weeks": [
-            9,
-            10,
-            11,
-            12
-          ]
-        },
-        {
-          "playerId": 4685720,
-          "name": "Bryce Young",
-          "weeks": [
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8
-          ]
-        },
-        {
-          "playerId": 4685261,
-          "name": "Germie Bernard",
-          "weeks": [
-            6,
-            7,
-            8
-          ]
-        },
-        {
-          "playerId": 4040715,
-          "name": "Jalen Hurts",
-          "weeks": [
-            6
-          ]
-        },
-        {
-          "playerId": 3046779,
-          "name": "Jared Goff",
-          "weeks": [
-            1
-          ]
-        },
-        {
-          "playerId": 4689114,
-          "name": "Jaxson Dart",
-          "weeks": [
-            1,
-            2
-          ]
-        },
-        {
-          "playerId": 2973405,
-          "name": "Kalif Raymond",
-          "weeks": [
-            2,
-            3,
-            4
-          ]
-        },
-        {
-          "playerId": 4870795,
-          "name": "Makai Lemon",
-          "weeks": [
-            1,
-            2
-          ]
-        },
-        {
-          "playerId": 4682648,
-          "name": "Malachi Fields",
-          "weeks": [
-            1,
-            2,
-            3
-          ]
-        },
-        {
-          "playerId": 4697815,
-          "name": "Rachaad White",
-          "weeks": [
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "playerId": 3912547,
-          "name": "Sam Darnold",
-          "weeks": [
-            13
-          ]
-        },
-        {
-          "playerId": 4685472,
-          "name": "Tetairoa McMillan",
-          "weeks": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9
-          ]
-        },
-        {
-          "playerId": 4360516,
-          "name": "Tyrone Tracy Jr.",
-          "weeks": [
-            7
-          ]
-        }
-      ]
-    },
-    "11": {
-      "teamId": 11,
-      "weeks": [
-        {
-          "week": 1,
-          "opponentTeamId": 2,
-          "opponentLogo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg",
-          "score": 143.96,
-          "opponentScore": 135.16,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 1,
-            "losses": 0,
-            "ties": 0
-          },
-          "scoreRank": 1,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 2,
-          "opponentTeamId": 1,
-          "opponentLogo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp",
-          "score": 152.64,
-          "opponentScore": 90.9,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 2,
-            "losses": 0,
-            "ties": 0
-          },
-          "scoreRank": 2,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 3,
-          "opponentTeamId": 15,
-          "opponentLogo": "data/pocky-football/team-logos/6b6c4939f9e8ccf128fdc02b01b352c60b9ef0e94c3736c7dc5faf96ffa2b6d5.webp",
-          "score": 91.8,
-          "opponentScore": 153.94,
-          "result": "L",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 2,
-            "losses": 1,
-            "ties": 0
-          },
-          "scoreRank": 9,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 4,
-          "opponentTeamId": 16,
-          "opponentLogo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp",
-          "score": 127.34,
-          "opponentScore": 118.62,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 3,
-            "losses": 1,
-            "ties": 0
-          },
-          "scoreRank": 4,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 5,
-          "opponentTeamId": 5,
-          "opponentLogo": "data/pocky-football/team-logos/52961a8fa3c825dafddd4bbc1a77f78ae42496d74055855682046fe1d88e816e.svg",
-          "score": 146.16,
-          "opponentScore": 170.52,
-          "result": "L",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 3,
-            "losses": 2,
-            "ties": 0
-          },
-          "scoreRank": 3,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 6,
-          "opponentTeamId": 3,
-          "opponentLogo": "data/pocky-football/team-logos/5fab3b832731a39a3558b5f2ef16465538bb9a79c9cb2bdc64fc7df9b13c2e68.webp",
-          "score": 117.2,
-          "opponentScore": 125.7,
-          "result": "L",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 3,
-            "losses": 3,
-            "ties": 0
-          },
-          "scoreRank": 2,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 7,
-          "opponentTeamId": 12,
-          "opponentLogo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp",
-          "score": 89.9,
-          "opponentScore": 75.3,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 4,
-            "losses": 3,
-            "ties": 0
-          },
-          "scoreRank": 8,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 8,
-          "opponentTeamId": 6,
-          "opponentLogo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp",
-          "score": 118.88,
-          "opponentScore": 73.26,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 5,
-            "losses": 3,
-            "ties": 0
-          },
-          "scoreRank": 4,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 9,
-          "opponentTeamId": 13,
-          "opponentLogo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg",
-          "score": 103.36,
-          "opponentScore": 144.08,
-          "result": "L",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 5,
-            "losses": 4,
-            "ties": 0
-          },
-          "scoreRank": 8,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 10,
-          "opponentTeamId": 2,
-          "opponentLogo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg",
-          "score": 95.06,
-          "opponentScore": 123.36,
-          "result": "L",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 5,
-            "losses": 5,
-            "ties": 0
-          },
-          "scoreRank": 10,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 11,
-          "opponentTeamId": 1,
-          "opponentLogo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp",
-          "score": 118.56,
-          "opponentScore": 90.06,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 6,
-            "losses": 5,
-            "ties": 0
-          },
-          "scoreRank": 5,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 12,
-          "opponentTeamId": 15,
-          "opponentLogo": "data/pocky-football/team-logos/6b6c4939f9e8ccf128fdc02b01b352c60b9ef0e94c3736c7dc5faf96ffa2b6d5.webp",
-          "score": 133.9,
-          "opponentScore": 176.24,
-          "result": "L",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 6,
-            "losses": 6,
-            "ties": 0
-          },
-          "scoreRank": 2,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 13,
-          "opponentTeamId": 16,
-          "opponentLogo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp",
-          "score": 67.0,
-          "opponentScore": 31.76,
-          "result": "W",
-          "status": "final",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": {
-            "wins": 7,
-            "losses": 6,
-            "ties": 0
-          },
-          "scoreRank": 8,
-          "displayRoundLabel": null
-        },
-        {
-          "week": 14,
-          "opponentTeamId": 5,
-          "opponentLogo": "data/pocky-football/team-logos/52961a8fa3c825dafddd4bbc1a77f78ae42496d74055855682046fe1d88e816e.svg",
-          "score": 100.96,
-          "opponentScore": 90.66,
-          "result": "—",
-          "status": "live",
-          "phase": "regular",
-          "bracket": "regular",
-          "roundLabel": null,
-          "isPlayoff": false,
-          "isBye": false,
-          "cumulativeRecord": null,
-          "scoreRank": null,
-          "displayRoundLabel": null
-        }
-      ],
-      "averageScore": 115.83,
-      "highScore": 152.64,
-      "lowScore": 67.0,
-      "roster": [
-        {
-          "playerId": 4374302,
-          "name": "Amon-Ra St. Brown",
-          "nflTeam": "DET",
-          "position": "WR",
-          "slot": "WR",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 257.0
-        },
-        {
-          "playerId": 4361370,
-          "name": "Chris Olave",
-          "nflTeam": "NO",
-          "position": "WR",
-          "slot": "WR",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 216.0
-        },
-        {
-          "playerId": 4241478,
-          "name": "DeVonta Smith",
-          "nflTeam": "PHI",
-          "position": "WR",
-          "slot": "RB/WR/TE",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 137.1
-        },
-        {
-          "playerId": 4259545,
-          "name": "D'Andre Swift",
-          "nflTeam": "CHI",
-          "position": "RB",
-          "slot": "RB",
-          "group": "starter",
-          "injuryStatus": "OUT",
-          "seasonPoints": 198.4
-        },
-        {
-          "playerId": 4426348,
-          "name": "Jayden Daniels",
-          "nflTeam": "WSH",
-          "position": "QB",
-          "slot": "QB",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 175.18
-        },
-        {
-          "playerId": 5083076,
-          "name": "Harold Fannin Jr.",
-          "nflTeam": "CLE",
-          "position": "TE",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 156.9
-        },
-        {
-          "playerId": 4430027,
-          "name": "Sam LaPorta",
-          "nflTeam": "DET",
-          "position": "TE",
-          "slot": "TE",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 130.4
-        },
-        {
-          "playerId": 3042519,
-          "name": "Aaron Jones Sr.",
-          "nflTeam": "MIN",
-          "position": "RB",
-          "slot": "RB",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 147.2
-        },
-        {
-          "playerId": 3121023,
-          "name": "Dallas Goedert",
-          "nflTeam": "PHI",
-          "position": "TE",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "OUT",
-          "seasonPoints": 80.7
-        },
-        {
-          "playerId": 4360689,
-          "name": "Tyler Shough",
-          "nflTeam": "NO",
-          "position": "QB",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "OUT",
-          "seasonPoints": 183.12
-        },
-        {
-          "playerId": -16021,
-          "name": "Eagles D/ST",
-          "nflTeam": "PHI",
-          "position": "D/ST",
-          "slot": "D/ST",
-          "group": "starter",
-          "injuryStatus": "NORMAL",
-          "seasonPoints": 46.0
-        },
-        {
-          "playerId": 2971573,
-          "name": "Ka'imi Fairbairn",
-          "nflTeam": "HOU",
-          "position": "K",
-          "slot": "K",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 140.0
-        },
-        {
-          "playerId": 4685247,
-          "name": "Braelon Allen",
-          "nflTeam": "NYJ",
-          "position": "RB",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 136.7
-        },
-        {
-          "playerId": 3150744,
-          "name": "Chase McLaughlin",
-          "nflTeam": "TB",
-          "position": "K",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 115.0
-        },
-        {
-          "playerId": 5081432,
-          "name": "Antonio Williams",
-          "nflTeam": "WSH",
-          "position": "WR",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "OUT",
-          "seasonPoints": 101.0
-        },
-        {
-          "playerId": 4040761,
-          "name": "Devin Singletary",
-          "nflTeam": "NYG",
-          "position": "RB",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 57.1
-        }
-      ],
-      "rosterLabel": "Current Roster",
-      "formerPlayers": [
-        {
-          "playerId": 4429160,
-          "name": "De'Von Achane",
-          "weeks": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7
-          ]
-        },
-        {
-          "playerId": 3917315,
-          "name": "Kyler Murray",
-          "weeks": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9
-          ]
-        },
-        {
-          "playerId": 4432708,
-          "name": "Marvin Harrison Jr.",
-          "weeks": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7
-          ]
-        },
-        {
-          "playerId": -16033,
-          "name": "Ravens D/ST",
-          "weeks": [
-            10,
-            11,
-            12
-          ]
-        },
-        {
-          "playerId": 4038815,
-          "name": "Rico Dowdle",
-          "weeks": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8
           ]
         }
       ]
@@ -4496,19 +4643,40 @@
           "opponentLogo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp",
           "score": 105.1,
           "opponentScore": 91.52,
-          "result": "—",
-          "status": "live",
+          "result": "W",
+          "status": "final",
           "phase": "regular",
           "bracket": "regular",
           "roundLabel": null,
           "isPlayoff": false,
           "isBye": false,
+          "cumulativeRecord": {
+            "wins": 6,
+            "losses": 8,
+            "ties": 0
+          },
+          "scoreRank": 5,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 15,
+          "opponentTeamId": 5,
+          "opponentLogo": "data/pocky-football/team-logos/52961a8fa3c825dafddd4bbc1a77f78ae42496d74055855682046fe1d88e816e.svg",
+          "score": null,
+          "opponentScore": null,
+          "result": "—",
+          "status": "upcoming",
+          "phase": "playoffs",
+          "bracket": "consolation",
+          "roundLabel": "Losers Consolation",
+          "isPlayoff": true,
+          "isBye": false,
           "cumulativeRecord": null,
           "scoreRank": null,
-          "displayRoundLabel": null
+          "displayRoundLabel": "Eliminated"
         }
       ],
-      "averageScore": 111.28,
+      "averageScore": 110.84,
       "highScore": 144.08,
       "lowScore": 52.32,
       "roster": [
@@ -4997,19 +5165,40 @@
           "opponentLogo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg",
           "score": 91.52,
           "opponentScore": 105.1,
-          "result": "—",
-          "status": "live",
+          "result": "L",
+          "status": "final",
           "phase": "regular",
           "bracket": "regular",
           "roundLabel": null,
           "isPlayoff": false,
           "isBye": false,
+          "cumulativeRecord": {
+            "wins": 5,
+            "losses": 9,
+            "ties": 0
+          },
+          "scoreRank": 9,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 15,
+          "opponentTeamId": 16,
+          "opponentLogo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp",
+          "score": null,
+          "opponentScore": null,
+          "result": "—",
+          "status": "upcoming",
+          "phase": "playoffs",
+          "bracket": "consolation",
+          "roundLabel": "Losers Consolation",
+          "isPlayoff": true,
+          "isBye": false,
           "cumulativeRecord": null,
           "scoreRank": null,
-          "displayRoundLabel": null
+          "displayRoundLabel": "Eliminated"
         }
       ],
-      "averageScore": 108.5,
+      "averageScore": 107.29,
       "highScore": 164.96,
       "lowScore": 66.2,
       "roster": [
@@ -5575,19 +5764,40 @@
           "opponentLogo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg",
           "score": 92.58,
           "opponentScore": 129.68,
-          "result": "—",
-          "status": "live",
+          "result": "L",
+          "status": "final",
           "phase": "regular",
           "bracket": "regular",
           "roundLabel": null,
           "isPlayoff": false,
           "isBye": false,
+          "cumulativeRecord": {
+            "wins": 1,
+            "losses": 13,
+            "ties": 0
+          },
+          "scoreRank": 8,
+          "displayRoundLabel": null
+        },
+        {
+          "week": 15,
+          "opponentTeamId": 12,
+          "opponentLogo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp",
+          "score": null,
+          "opponentScore": null,
+          "result": "—",
+          "status": "upcoming",
+          "phase": "playoffs",
+          "bracket": "consolation",
+          "roundLabel": "Losers Consolation",
+          "isPlayoff": true,
+          "isBye": false,
           "cumulativeRecord": null,
           "scoreRank": null,
-          "displayRoundLabel": null
+          "displayRoundLabel": "Eliminated"
         }
       ],
-      "averageScore": 100.31,
+      "averageScore": 99.76,
       "highScore": 144.76,
       "lowScore": 31.76,
       "roster": [
@@ -6717,8 +6927,8 @@
       "awayTeamId": 3,
       "homeScore": 140.74,
       "awayScore": 104.74,
-      "status": "live",
-      "winnerTeamId": null,
+      "status": "final",
+      "winnerTeamId": 6,
       "bracket": "regular",
       "phase": "regular",
       "roundLabel": null,
@@ -6731,8 +6941,8 @@
       "awayTeamId": 5,
       "homeScore": 100.96,
       "awayScore": 90.66,
-      "status": "live",
-      "winnerTeamId": null,
+      "status": "final",
+      "winnerTeamId": 11,
       "bracket": "regular",
       "phase": "regular",
       "roundLabel": null,
@@ -6745,8 +6955,8 @@
       "awayTeamId": 13,
       "homeScore": 91.52,
       "awayScore": 105.1,
-      "status": "live",
-      "winnerTeamId": null,
+      "status": "final",
+      "winnerTeamId": 13,
       "bracket": "regular",
       "phase": "regular",
       "roundLabel": null,
@@ -6759,8 +6969,8 @@
       "awayTeamId": 1,
       "homeScore": 144.94,
       "awayScore": 120.66,
-      "status": "live",
-      "winnerTeamId": null,
+      "status": "final",
+      "winnerTeamId": 15,
       "bracket": "regular",
       "phase": "regular",
       "roundLabel": null,
@@ -6773,13 +6983,97 @@
       "awayTeamId": 2,
       "homeScore": 92.58,
       "awayScore": 129.68,
-      "status": "live",
-      "winnerTeamId": null,
+      "status": "final",
+      "winnerTeamId": 2,
       "bracket": "regular",
       "phase": "regular",
       "roundLabel": null,
       "isPlayoff": false,
       "isBye": false
+    },
+    {
+      "week": 15,
+      "homeTeamId": 1,
+      "awayTeamId": 11,
+      "homeScore": null,
+      "awayScore": null,
+      "status": "upcoming",
+      "winnerTeamId": null,
+      "bracket": "championship",
+      "phase": "playoffs",
+      "roundLabel": "Championship",
+      "isPlayoff": true,
+      "isBye": false
+    },
+    {
+      "week": 15,
+      "homeTeamId": 2,
+      "awayTeamId": null,
+      "homeScore": null,
+      "awayScore": null,
+      "status": "bye",
+      "winnerTeamId": null,
+      "bracket": "championship",
+      "phase": "playoffs",
+      "roundLabel": "Playoff Bye — First Round",
+      "isPlayoff": true,
+      "isBye": true
+    },
+    {
+      "week": 15,
+      "homeTeamId": 5,
+      "awayTeamId": 13,
+      "homeScore": null,
+      "awayScore": null,
+      "status": "upcoming",
+      "winnerTeamId": null,
+      "bracket": "consolation",
+      "phase": "playoffs",
+      "roundLabel": "Losers Consolation",
+      "isPlayoff": true,
+      "isBye": false
+    },
+    {
+      "week": 15,
+      "homeTeamId": 6,
+      "awayTeamId": 3,
+      "homeScore": null,
+      "awayScore": null,
+      "status": "upcoming",
+      "winnerTeamId": null,
+      "bracket": "championship",
+      "phase": "playoffs",
+      "roundLabel": "Championship",
+      "isPlayoff": true,
+      "isBye": false
+    },
+    {
+      "week": 15,
+      "homeTeamId": 12,
+      "awayTeamId": 16,
+      "homeScore": null,
+      "awayScore": null,
+      "status": "upcoming",
+      "winnerTeamId": null,
+      "bracket": "consolation",
+      "phase": "playoffs",
+      "roundLabel": "Losers Consolation",
+      "isPlayoff": true,
+      "isBye": false
+    },
+    {
+      "week": 15,
+      "homeTeamId": 15,
+      "awayTeamId": null,
+      "homeScore": null,
+      "awayScore": null,
+      "status": "bye",
+      "winnerTeamId": null,
+      "bracket": "championship",
+      "phase": "playoffs",
+      "roundLabel": "Playoff Bye — First Round",
+      "isPlayoff": true,
+      "isBye": true
     }
   ],
   "enteringWeekRanks": {

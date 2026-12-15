@@ -22,7 +22,7 @@
       "team": "CHI"
     }
   },
-  "metadataGeneratedAt": "2026-12-15T05:11:10.607335+00:00",
+  "metadataGeneratedAt": "2026-12-15T11:10:58.519069+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -59,9 +59,9 @@
         "starterPoints": 96.4
       },
       "seasonStats": {
-        "gp": 7,
-        "points": 82.3,
-        "fppg": 11.76,
+        "gp": 8,
+        "points": 96.4,
+        "fppg": 12.05,
         "nflStats": {
           "receptions": 61.0,
           "recYards": 794.0,
@@ -636,7 +636,7 @@
           },
           "season": 2026,
           "week": 14,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 14.1,
           "nflTeam": "CHI",
@@ -665,7 +665,19 @@
           "points": null,
           "nflTeam": "CHI",
           "nflOpponent": "BUF",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 13,
+                "name": "The Trenches PerryG",
+                "logo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+              },
+              "slot": "WR",
+              "points": null,
+              "nflTeam": "CHI",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -725,7 +737,8 @@
             11,
             12,
             13,
-            14
+            14,
+            15
           ],
           "evidence": [
             "current_roster",

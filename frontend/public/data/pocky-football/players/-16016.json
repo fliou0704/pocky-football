@@ -8,7 +8,7 @@
     "nflTeam": "MIN",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png"
   },
-  "metadataGeneratedAt": "2026-12-15T05:11:10.607335+00:00",
+  "metadataGeneratedAt": "2026-12-15T11:10:58.519069+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -49,9 +49,9 @@
         "starterPoints": 55.0
       },
       "seasonStats": {
-        "gp": 3,
-        "points": 42.0,
-        "fppg": 14.0,
+        "gp": 4,
+        "points": 55.0,
+        "fppg": 13.75,
         "nflStats": {
           "sacks": 47.0,
           "defInterceptions": 15.0,
@@ -591,7 +591,7 @@
           },
           "season": 2026,
           "week": 14,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 13.0,
           "nflTeam": "MIN",
@@ -620,7 +620,19 @@
           "points": null,
           "nflTeam": "MIN",
           "nflOpponent": "DET",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 6,
+                "name": "LOVE MEEEE",
+                "logo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp"
+              },
+              "slot": "D/ST",
+              "points": null,
+              "nflTeam": "MIN",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -677,7 +689,8 @@
             11,
             12,
             13,
-            14
+            14,
+            15
           ],
           "evidence": [
             "current_roster",

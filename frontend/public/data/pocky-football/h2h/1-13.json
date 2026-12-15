@@ -573,12 +573,34 @@
       "teamAId": 1,
       "teamBId": 13,
       "summary": {
-        "wins": 35,
+        "wins": 36,
         "losses": 34,
         "ties": 0,
-        "total": 69
+        "total": 70
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 14,
+          "teamAId": 1,
+          "teamBId": 13,
+          "teamA": {
+            "teamId": 1,
+            "name": "Brian's Original Fried Haddock",
+            "logo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp"
+          },
+          "teamB": {
+            "teamId": 13,
+            "name": "The Trenches PerryG",
+            "logo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamAScore": 120.66,
+          "teamBScore": 105.1,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
         {
           "season": 2026,
           "week": 13,
@@ -2107,10 +2129,10 @@
       ],
       "seasonSummaries": {
         "2026": {
-          "wins": 7,
+          "wins": 8,
           "losses": 6,
           "ties": 0,
-          "total": 13
+          "total": 14
         },
         "2025": {
           "wins": 9,
@@ -2143,11 +2165,33 @@
       "teamBId": 1,
       "summary": {
         "wins": 34,
-        "losses": 35,
+        "losses": 36,
         "ties": 0,
-        "total": 69
+        "total": 70
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 14,
+          "teamAId": 13,
+          "teamBId": 1,
+          "teamA": {
+            "teamId": 13,
+            "name": "The Trenches PerryG",
+            "logo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+          },
+          "teamB": {
+            "teamId": 1,
+            "name": "Brian's Original Fried Haddock",
+            "logo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp"
+          },
+          "teamAScore": 105.1,
+          "teamBScore": 120.66,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
         {
           "season": 2026,
           "week": 13,
@@ -3677,9 +3721,9 @@
       "seasonSummaries": {
         "2026": {
           "wins": 6,
-          "losses": 7,
+          "losses": 8,
           "ties": 0,
-          "total": 13
+          "total": 14
         },
         "2025": {
           "wins": 5,

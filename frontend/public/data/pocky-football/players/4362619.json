@@ -22,7 +22,7 @@
       "team": "WAS"
     }
   },
-  "metadataGeneratedAt": "2026-12-15T05:11:10.607335+00:00",
+  "metadataGeneratedAt": "2026-12-15T11:10:58.519069+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -67,9 +67,9 @@
         "starterPoints": 3.2
       },
       "seasonStats": {
-        "gp": 1,
+        "gp": 2,
         "points": 3.2,
-        "fppg": 3.2,
+        "fppg": 1.6,
         "nflStats": {
           "rushAttempts": 82.0,
           "rushYards": 316.0,
@@ -550,7 +550,7 @@
           },
           "season": 2026,
           "week": 14,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 0.0,
           "nflTeam": "JAX",
@@ -579,7 +579,19 @@
           "points": null,
           "nflTeam": "JAX",
           "nflOpponent": "HOU",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 13,
+                "name": "The Trenches PerryG",
+                "logo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+              },
+              "slot": "RB",
+              "points": null,
+              "nflTeam": "JAX",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -645,7 +657,8 @@
           },
           "weeks": [
             13,
-            14
+            14,
+            15
           ],
           "evidence": [
             "current_roster",

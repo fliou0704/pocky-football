@@ -632,11 +632,33 @@
       "teamBId": 6,
       "summary": {
         "wins": 43,
-        "losses": 40,
+        "losses": 41,
         "ties": 0,
-        "total": 83
+        "total": 84
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 14,
+          "teamAId": 5,
+          "teamBId": 6,
+          "teamA": {
+            "teamId": 5,
+            "name": "The Concep",
+            "logo": "data/pocky-football/team-logos/52961a8fa3c825dafddd4bbc1a77f78ae42496d74055855682046fe1d88e816e.svg"
+          },
+          "teamB": {
+            "teamId": 6,
+            "name": "LOVE MEEEE",
+            "logo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp"
+          },
+          "teamAScore": 90.66,
+          "teamBScore": 140.74,
+          "result": "L",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
         {
           "season": 2026,
           "week": 13,
@@ -2475,9 +2497,9 @@
       "seasonSummaries": {
         "2026": {
           "wins": 6,
-          "losses": 7,
+          "losses": 8,
           "ties": 0,
-          "total": 13
+          "total": 14
         },
         "2025": {
           "wins": 7,
@@ -2515,12 +2537,34 @@
       "teamAId": 6,
       "teamBId": 5,
       "summary": {
-        "wins": 40,
+        "wins": 41,
         "losses": 43,
         "ties": 0,
-        "total": 83
+        "total": 84
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 14,
+          "teamAId": 6,
+          "teamBId": 5,
+          "teamA": {
+            "teamId": 6,
+            "name": "LOVE MEEEE",
+            "logo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp"
+          },
+          "teamB": {
+            "teamId": 5,
+            "name": "The Concep",
+            "logo": "data/pocky-football/team-logos/52961a8fa3c825dafddd4bbc1a77f78ae42496d74055855682046fe1d88e816e.svg"
+          },
+          "teamAScore": 140.74,
+          "teamBScore": 90.66,
+          "result": "W",
+          "isPlayoff": false,
+          "roundLabel": null,
+          "actualMeeting": false
+        },
         {
           "season": 2026,
           "week": 13,
@@ -4358,10 +4402,10 @@
       ],
       "seasonSummaries": {
         "2026": {
-          "wins": 7,
+          "wins": 8,
           "losses": 6,
           "ties": 0,
-          "total": 13
+          "total": 14
         },
         "2025": {
           "wins": 7,

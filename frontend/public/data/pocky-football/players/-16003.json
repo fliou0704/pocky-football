@@ -8,7 +8,7 @@
     "nflTeam": "CHI",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png"
   },
-  "metadataGeneratedAt": "2026-12-15T05:11:10.607335+00:00",
+  "metadataGeneratedAt": "2026-12-15T11:10:58.519069+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -49,9 +49,9 @@
         "starterPoints": 23.0
       },
       "seasonStats": {
-        "gp": 3,
-        "points": 24.0,
-        "fppg": 8.0,
+        "gp": 4,
+        "points": 23.0,
+        "fppg": 5.75,
         "nflStats": {
           "sacks": 37.0,
           "defInterceptions": 12.0,
@@ -507,7 +507,7 @@
           },
           "season": 2026,
           "week": 14,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": -1.0,
           "nflTeam": "CHI",
@@ -536,7 +536,19 @@
           "points": null,
           "nflTeam": "CHI",
           "nflOpponent": "BUF",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Juwan's Team",
+                "logo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg"
+              },
+              "slot": "D/ST",
+              "points": null,
+              "nflTeam": "CHI",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -583,7 +595,8 @@
             "logo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg"
           },
           "weeks": [
-            14
+            14,
+            15
           ],
           "evidence": [
             "current_roster",

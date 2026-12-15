@@ -8,7 +8,7 @@
     "nflTeam": "BUF",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png"
   },
-  "metadataGeneratedAt": "2026-12-15T05:11:10.607335+00:00",
+  "metadataGeneratedAt": "2026-12-15T11:10:58.519069+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -49,9 +49,9 @@
         "starterPoints": 25.0
       },
       "seasonStats": {
-        "gp": 4,
-        "points": 31.0,
-        "fppg": 7.75,
+        "gp": 5,
+        "points": 25.0,
+        "fppg": 5.0,
         "nflStats": {
           "sacks": 30.0,
           "defInterceptions": 8.0,
@@ -519,7 +519,7 @@
           },
           "season": 2026,
           "week": 14,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": -6.0,
           "nflTeam": "BUF",
@@ -548,7 +548,19 @@
           "points": null,
           "nflTeam": "BUF",
           "nflOpponent": "CHI",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 3,
+                "name": "Good Christians Hate Sinners",
+                "logo": "data/pocky-football/team-logos/5fab3b832731a39a3558b5f2ef16465538bb9a79c9cb2bdc64fc7df9b13c2e68.webp"
+              },
+              "slot": "D/ST",
+              "points": null,
+              "nflTeam": "BUF",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -599,7 +611,8 @@
             11,
             12,
             13,
-            14
+            14,
+            15
           ],
           "evidence": [
             "current_roster",
