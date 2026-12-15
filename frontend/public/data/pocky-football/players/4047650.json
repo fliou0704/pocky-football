@@ -22,7 +22,7 @@
       "team": "SEA"
     }
   },
-  "metadataGeneratedAt": "2026-12-14T19:06:41.640553+00:00",
+  "metadataGeneratedAt": "2026-12-15T05:11:10.607335+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,9 +47,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 12,
-        "points": 117.0,
-        "average": 9.75,
+        "weeks": 13,
+        "points": 129.1,
+        "average": 9.93,
         "high": {
           "season": 2026,
           "week": 6,
@@ -63,8 +63,8 @@
         "points": 9.2,
         "fppg": 4.6,
         "nflStats": {
-          "receptions": 43.0,
-          "recYards": 529.0,
+          "receptions": 46.0,
+          "recYards": 620.0,
           "recTD": 3.0,
           "rushYards": 11.0
         },
@@ -613,13 +613,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 3.0,
+            "recYards": 91.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 14,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 12.1,
           "nflTeam": "PIT",
           "nflOpponent": "JAX",
           "rosters": [
@@ -630,9 +649,9 @@
                 "logo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
               },
               "slot": "BE",
-              "points": null,
+              "points": 12.1,
               "nflTeam": "PIT",
-              "nflOpponent": null
+              "nflOpponent": "JAX"
             }
           ]
         },
@@ -4915,8 +4934,8 @@
     }
   ],
   "career": {
-    "weeks": 97,
-    "points": 1191.9,
+    "weeks": 98,
+    "points": 1204.0,
     "average": 12.29,
     "high": {
       "season": 2023,

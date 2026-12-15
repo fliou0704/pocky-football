@@ -22,7 +22,7 @@
       "team": "JAX"
     }
   },
-  "metadataGeneratedAt": "2026-12-14T19:06:41.640553+00:00",
+  "metadataGeneratedAt": "2026-12-15T05:11:10.607335+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,9 +47,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 12,
-        "points": 50.1,
-        "average": 4.18,
+        "weeks": 13,
+        "points": 52.1,
+        "average": 4.01,
         "high": {
           "season": 2026,
           "week": 4,
@@ -63,8 +63,8 @@
         "points": 0,
         "fppg": null,
         "nflStats": {
-          "receptions": 15.0,
-          "recYards": 171.0,
+          "receptions": 16.0,
+          "recYards": 181.0,
           "recTD": 3.0,
           "rushYards": 0
         },
@@ -517,13 +517,32 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 1.0,
+            "recYards": 10.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 14,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 2.0,
           "nflTeam": "JAX",
           "nflOpponent": "PIT",
           "rosters": []
@@ -2340,9 +2359,9 @@
     }
   ],
   "career": {
-    "weeks": 46,
-    "points": 472.9,
-    "average": 10.28,
+    "weeks": 47,
+    "points": 474.9,
+    "average": 10.1,
     "high": {
       "season": 2024,
       "week": 15,

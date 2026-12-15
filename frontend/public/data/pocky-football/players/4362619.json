@@ -22,7 +22,7 @@
       "team": "WAS"
     }
   },
-  "metadataGeneratedAt": "2026-12-14T19:06:41.640553+00:00",
+  "metadataGeneratedAt": "2026-12-15T05:11:10.607335+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,15 +55,15 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 12,
+        "weeks": 13,
         "points": 85.0,
-        "average": 7.08,
+        "average": 6.54,
         "high": {
           "season": 2026,
           "week": 12,
           "points": 21.8
         },
-        "starts": 1,
+        "starts": 2,
         "starterPoints": 3.2
       },
       "seasonStats": {
@@ -527,13 +527,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "did_not_play",
+          "nflStats": {
+            "passAttempts": null,
+            "passYards": null,
+            "passTD": null,
+            "interceptions": null,
+            "rushAttempts": null,
+            "rushYards": null,
+            "rushTD": null,
+            "receptions": null,
+            "recYards": null,
+            "recTD": null,
+            "fgMade": null,
+            "fgAttempts": null,
+            "extraPoints": null,
+            "sacks": null,
+            "defInterceptions": null,
+            "fumbleRecoveries": null,
+            "defTD": null,
+            "pointsAllowed": null
+          },
           "season": 2026,
           "week": 14,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 0.0,
           "nflTeam": "JAX",
           "nflOpponent": "PIT",
           "rosters": [
@@ -544,9 +563,9 @@
                 "logo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
               },
               "slot": "RB",
-              "points": null,
+              "points": 0.0,
               "nflTeam": "JAX",
-              "nflOpponent": null
+              "nflOpponent": "PIT"
             }
           ]
         },
@@ -694,15 +713,15 @@
     }
   ],
   "career": {
-    "weeks": 12,
+    "weeks": 13,
     "points": 85.0,
-    "average": 7.08,
+    "average": 6.54,
     "high": {
       "season": 2026,
       "week": 12,
       "points": 21.8
     },
-    "starts": 1,
+    "starts": 2,
     "starterPoints": 3.2
   }
 }

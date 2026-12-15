@@ -22,7 +22,7 @@
       "team": "BAL"
     }
   },
-  "metadataGeneratedAt": "2026-12-14T19:06:41.640553+00:00",
+  "metadataGeneratedAt": "2026-12-15T05:11:10.607335+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 11,
-        "points": 62.5,
-        "average": 5.68,
+        "weeks": 12,
+        "points": 73.2,
+        "average": 6.1,
         "high": {
           "season": 2026,
           "week": 5,
@@ -71,9 +71,9 @@
         "points": 8.3,
         "fppg": 8.3,
         "nflStats": {
-          "rushAttempts": 99.0,
-          "rushYards": 324.0,
-          "rushTD": 3.0,
+          "rushAttempts": 108.0,
+          "rushYards": 371.0,
+          "rushTD": 4.0,
           "receptions": 9.0,
           "recYards": 31.0,
           "recTD": 0
@@ -470,15 +470,15 @@
           ]
         },
         {
-          "gameState": "bye",
+          "gameState": "did_not_play",
           "nflStats": {},
           "season": 2026,
           "week": 10,
           "fantasyStatus": "final",
           "status": "final",
           "points": null,
-          "nflTeam": "DEN",
-          "nflOpponent": null,
+          "nflTeam": "JAX",
+          "nflOpponent": "TEN",
           "rosters": [
             {
               "team": {
@@ -592,15 +592,34 @@
           "rosters": []
         },
         {
-          "gameState": "did_not_play",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 9.0,
+            "rushYards": 47.0,
+            "rushTD": 1.0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 14,
           "fantasyStatus": "live",
           "status": "final",
-          "points": null,
-          "nflTeam": "DEN",
-          "nflOpponent": "NYJ",
+          "points": 10.7,
+          "nflTeam": "JAX",
+          "nflOpponent": "PIT",
           "rosters": []
         },
         {
@@ -611,8 +630,8 @@
           "fantasyStatus": "upcoming",
           "status": "upcoming",
           "points": null,
-          "nflTeam": "DEN",
-          "nflOpponent": "LV",
+          "nflTeam": "JAX",
+          "nflOpponent": "HOU",
           "rosters": []
         },
         {
@@ -623,8 +642,8 @@
           "fantasyStatus": "upcoming",
           "status": "upcoming",
           "points": null,
-          "nflTeam": "DEN",
-          "nflOpponent": "BUF",
+          "nflTeam": "JAX",
+          "nflOpponent": "DAL",
           "rosters": []
         },
         {
@@ -635,8 +654,8 @@
           "fantasyStatus": "upcoming",
           "status": "upcoming",
           "points": null,
-          "nflTeam": "DEN",
-          "nflOpponent": "NE",
+          "nflTeam": "JAX",
+          "nflOpponent": "WSH",
           "rosters": []
         },
         {
@@ -647,8 +666,8 @@
           "fantasyStatus": "upcoming",
           "status": "upcoming",
           "points": null,
-          "nflTeam": "DEN",
-          "nflOpponent": "LAC",
+          "nflTeam": "JAX",
+          "nflOpponent": "IND",
           "rosters": []
         }
       ],
@@ -3981,9 +4000,9 @@
     }
   ],
   "career": {
-    "weeks": 79,
-    "points": 463.1,
-    "average": 5.86,
+    "weeks": 80,
+    "points": 473.8,
+    "average": 5.92,
     "high": {
       "season": 2024,
       "week": 9,
