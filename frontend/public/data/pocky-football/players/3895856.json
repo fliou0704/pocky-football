@@ -22,7 +22,7 @@
       "team": "ARI"
     }
   },
-  "metadataGeneratedAt": "2026-12-16T06:54:04.988981+00:00",
+  "metadataGeneratedAt": "2026-12-18T05:31:25.194459+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,7 +47,7 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
+        "weeks": 14,
         "points": 0.0,
         "average": 0.0,
         "high": {
@@ -512,13 +512,32 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "did_not_play",
+          "nflStats": {
+            "passAttempts": null,
+            "passYards": null,
+            "passTD": null,
+            "interceptions": null,
+            "rushAttempts": null,
+            "rushYards": null,
+            "rushTD": null,
+            "receptions": null,
+            "recYards": null,
+            "recTD": null,
+            "fgMade": null,
+            "fgAttempts": null,
+            "extraPoints": null,
+            "sacks": null,
+            "defInterceptions": null,
+            "fumbleRecoveries": null,
+            "defTD": null,
+            "pointsAllowed": null
+          },
           "season": 2026,
           "week": 15,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "live",
+          "status": "final",
+          "points": 0.0,
           "nflTeam": "SF",
           "nflOpponent": "LAC",
           "rosters": []
@@ -4521,9 +4540,9 @@
     }
   ],
   "career": {
-    "weeks": 98,
+    "weeks": 99,
     "points": 728.58,
-    "average": 7.43,
+    "average": 7.36,
     "high": {
       "season": 2022,
       "week": 10,

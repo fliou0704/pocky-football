@@ -22,7 +22,7 @@
       "team": "LAC"
     }
   },
-  "metadataGeneratedAt": "2026-12-16T06:54:04.988981+00:00",
+  "metadataGeneratedAt": "2026-12-18T05:31:25.194459+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,9 +47,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 81.1,
-        "average": 6.24,
+        "weeks": 14,
+        "points": 93.3,
+        "average": 6.66,
         "high": {
           "season": 2026,
           "week": 14,
@@ -63,8 +63,8 @@
         "points": 0,
         "fppg": null,
         "nflStats": {
-          "receptions": 23.0,
-          "recYards": 452.0,
+          "receptions": 29.0,
+          "recYards": 514.0,
           "recTD": 2.0,
           "rushYards": 9.0
         },
@@ -536,13 +536,32 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 6.0,
+            "recYards": 62.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "live",
+          "status": "final",
+          "points": 12.2,
           "nflTeam": "LAC",
           "nflOpponent": "SF",
           "rosters": []
@@ -2896,9 +2915,9 @@
     }
   ],
   "career": {
-    "weeks": 64,
-    "points": 521.0,
-    "average": 8.14,
+    "weeks": 65,
+    "points": 533.2,
+    "average": 8.2,
     "high": {
       "season": 2024,
       "week": 18,

@@ -22,7 +22,7 @@
       "team": "DEN"
     }
   },
-  "metadataGeneratedAt": "2026-12-16T06:54:04.988981+00:00",
+  "metadataGeneratedAt": "2026-12-18T05:31:25.194459+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -648,24 +648,12 @@
           "nflStats": {},
           "season": 2026,
           "week": 15,
-          "fantasyStatus": "upcoming",
+          "fantasyStatus": "live",
           "status": "upcoming",
           "points": null,
           "nflTeam": "NO",
           "nflOpponent": "TB",
-          "rosters": [
-            {
-              "team": {
-                "teamId": 3,
-                "name": "Good Christians Hate Sinners",
-                "logo": "data/pocky-football/team-logos/5fab3b832731a39a3558b5f2ef16465538bb9a79c9cb2bdc64fc7df9b13c2e68.webp"
-              },
-              "slot": "BE",
-              "points": null,
-              "nflTeam": "NO",
-              "nflOpponent": null
-            }
-          ]
+          "rosters": []
         },
         {
           "gameState": "upcoming",
@@ -724,26 +712,32 @@
             11,
             12,
             13,
-            14,
-            15
+            14
           ],
           "evidence": [
-            "current_roster",
             "transaction",
             "weekly_roster"
           ]
         }
       ],
-      "rosterSnapshot": [
-        {
-          "teamId": 3,
-          "name": "Good Christians Hate Sinners",
-          "logo": "data/pocky-football/team-logos/5fab3b832731a39a3558b5f2ef16465538bb9a79c9cb2bdc64fc7df9b13c2e68.webp"
-        }
-      ],
+      "rosterSnapshot": [],
       "rosterSnapshotLabel": "Current roster",
       "draft": [],
       "transactions": [
+        {
+          "type": "drop",
+          "timestamp": "2026-12-16T14:10:08.613000+00:00",
+          "timestampKind": "proposed",
+          "week": 15,
+          "fromTeams": [
+            {
+              "teamId": 3,
+              "name": "Good Christians Hate Sinners",
+              "logo": "data/pocky-football/team-logos/5fab3b832731a39a3558b5f2ef16465538bb9a79c9cb2bdc64fc7df9b13c2e68.webp"
+            }
+          ],
+          "toTeams": []
+        },
         {
           "type": "waiver_add",
           "timestamp": "2026-09-16T07:19:41.650000+00:00",

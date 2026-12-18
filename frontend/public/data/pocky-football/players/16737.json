@@ -22,7 +22,7 @@
       "team": "TB"
     }
   },
-  "metadataGeneratedAt": "2026-12-16T06:54:04.988981+00:00",
+  "metadataGeneratedAt": "2026-12-18T05:31:25.194459+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,24 +47,24 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 130.0,
-        "average": 10.0,
+        "weeks": 14,
+        "points": 145.6,
+        "average": 10.4,
         "high": {
           "season": 2026,
           "week": 5,
           "points": 26.3
         },
-        "starts": 7,
-        "starterPoints": 88.1
+        "starts": 8,
+        "starterPoints": 103.7
       },
       "seasonStats": {
         "gp": 7,
         "points": 88.1,
         "fppg": 12.59,
         "nflStats": {
-          "receptions": 40.0,
-          "recYards": 640.0,
+          "receptions": 45.0,
+          "recYards": 746.0,
           "recTD": 4.0,
           "rushYards": 0
         },
@@ -656,13 +656,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 5.0,
+            "recYards": 106.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "live",
+          "status": "final",
+          "points": 15.6,
           "nflTeam": "SF",
           "nflOpponent": "LAC",
           "rosters": [
@@ -673,9 +692,9 @@
                 "logo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp"
               },
               "slot": "FLEX",
-              "points": null,
+              "points": 15.6,
               "nflTeam": "SF",
-              "nflOpponent": null
+              "nflOpponent": "LAC"
             }
           ]
         },
@@ -4947,15 +4966,15 @@
     }
   ],
   "career": {
-    "weeks": 98,
-    "points": 1225.6,
-    "average": 12.51,
+    "weeks": 99,
+    "points": 1241.2,
+    "average": 12.54,
     "high": {
       "season": 2022,
       "week": 17,
       "points": 48.7
     },
-    "starts": 59,
-    "starterPoints": 889.2
+    "starts": 60,
+    "starterPoints": 904.8
   }
 }

@@ -380,7 +380,7 @@
           "position": "RB",
           "slot": "BE",
           "group": "bench",
-          "injuryStatus": "ACTIVE",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 180.3
         },
         {
@@ -430,7 +430,7 @@
           "position": "WR",
           "slot": "BE",
           "group": "bench",
-          "injuryStatus": "ACTIVE",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 59.7
         },
         {
@@ -909,9 +909,9 @@
           "name": "Bucky Irving",
           "nflTeam": "TB",
           "position": "RB",
-          "slot": "RB",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 238.4
         },
         {
@@ -941,7 +941,7 @@
           "position": "QB",
           "slot": "BE",
           "group": "bench",
-          "injuryStatus": "ACTIVE",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 296.26
         },
         {
@@ -949,9 +949,9 @@
           "name": "Josh Jacobs",
           "nflTeam": "GB",
           "position": "RB",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "ACTIVE",
+          "slot": "RB",
+          "group": "starter",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 72.6
         },
         {
@@ -972,7 +972,7 @@
           "slot": "BE",
           "group": "bench",
           "injuryStatus": "ACTIVE",
-          "seasonPoints": 72.5
+          "seasonPoints": 81.6
         },
         {
           "playerId": 4361741,
@@ -982,7 +982,7 @@
           "slot": "QB",
           "group": "starter",
           "injuryStatus": "ACTIVE",
-          "seasonPoints": 273.96
+          "seasonPoints": 296.54
         },
         {
           "playerId": 4036133,
@@ -991,18 +991,8 @@
           "position": "TE",
           "slot": "TE",
           "group": "starter",
-          "injuryStatus": "ACTIVE",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 136.2
-        },
-        {
-          "playerId": 4427095,
-          "name": "DeMario Douglas",
-          "nflTeam": "NE",
-          "position": "WR",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 122.5
         },
         {
           "playerId": 4685472,
@@ -1025,14 +1015,24 @@
           "seasonPoints": 126.0
         },
         {
-          "playerId": -16003,
-          "name": "Bears D/ST",
-          "nflTeam": "CHI",
+          "playerId": -16033,
+          "name": "Ravens D/ST",
+          "nflTeam": "BAL",
           "position": "D/ST",
           "slot": "D/ST",
           "group": "starter",
           "injuryStatus": "NORMAL",
-          "seasonPoints": 94.0
+          "seasonPoints": 65.0
+        },
+        {
+          "playerId": 4688380,
+          "name": "Cam Ward",
+          "nflTeam": "TEN",
+          "position": "QB",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 213.94
         }
       ],
       "rosterLabel": "Current Roster",
@@ -1042,6 +1042,13 @@
           "name": "49ers D/ST",
           "weeks": [
             13
+          ]
+        },
+        {
+          "playerId": -16003,
+          "name": "Bears D/ST",
+          "weeks": [
+            14
           ]
         },
         {
@@ -1083,6 +1090,17 @@
           "name": "De'Zhaun Stribling",
           "weeks": [
             1
+          ]
+        },
+        {
+          "playerId": 4427095,
+          "name": "DeMario Douglas",
+          "weeks": [
+            10,
+            11,
+            12,
+            13,
+            14
           ]
         },
         {
@@ -1509,10 +1527,10 @@
           "week": 15,
           "opponentTeamId": 3,
           "opponentLogo": "data/pocky-football/team-logos/5fab3b832731a39a3558b5f2ef16465538bb9a79c9cb2bdc64fc7df9b13c2e68.webp",
-          "score": null,
-          "opponentScore": null,
+          "score": 13.8,
+          "opponentScore": 32.5,
           "result": "—",
-          "status": "upcoming",
+          "status": "live",
           "phase": "playoffs",
           "bracket": "championship",
           "roundLabel": "Championship",
@@ -1552,8 +1570,8 @@
           "name": "Trey McBride",
           "nflTeam": "ARI",
           "position": "TE",
-          "slot": "BE",
-          "group": "bench",
+          "slot": "TE",
+          "group": "starter",
           "injuryStatus": "ACTIVE",
           "seasonPoints": 218.4
         },
@@ -1564,7 +1582,7 @@
           "position": "WR",
           "slot": "WR",
           "group": "starter",
-          "injuryStatus": "ACTIVE",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 196.1
         },
         {
@@ -1582,10 +1600,10 @@
           "name": "George Kittle",
           "nflTeam": "SF",
           "position": "TE",
-          "slot": "TE",
+          "slot": "RB/WR/TE",
           "group": "starter",
           "injuryStatus": "ACTIVE",
-          "seasonPoints": 185.4
+          "seasonPoints": 199.2
         },
         {
           "playerId": 4426385,
@@ -1594,7 +1612,7 @@
           "position": "RB",
           "slot": "RB",
           "group": "starter",
-          "injuryStatus": "ACTIVE",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 78.3
         },
         {
@@ -1602,8 +1620,8 @@
           "name": "RJ Harvey",
           "nflTeam": "DEN",
           "position": "RB",
-          "slot": "RB/WR/TE",
-          "group": "starter",
+          "slot": "BE",
+          "group": "bench",
           "injuryStatus": "ACTIVE",
           "seasonPoints": 100.1
         },
@@ -1622,28 +1640,18 @@
           "name": "Broncos D/ST",
           "nflTeam": "DEN",
           "position": "D/ST",
-          "slot": "BE",
-          "group": "bench",
+          "slot": "D/ST",
+          "group": "starter",
           "injuryStatus": "NORMAL",
           "seasonPoints": 89.0
-        },
-        {
-          "playerId": 4832800,
-          "name": "Denzel Boston",
-          "nflTeam": "CLE",
-          "position": "WR",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "QUESTIONABLE",
-          "seasonPoints": 111.4
         },
         {
           "playerId": -16016,
           "name": "Vikings D/ST",
           "nflTeam": "MIN",
           "position": "D/ST",
-          "slot": "D/ST",
-          "group": "starter",
+          "slot": "BE",
+          "group": "bench",
           "injuryStatus": "NORMAL",
           "seasonPoints": 142.0
         },
@@ -1662,8 +1670,8 @@
           "name": "Kirk Cousins",
           "nflTeam": "MIN",
           "position": "QB",
-          "slot": "QB",
-          "group": "starter",
+          "slot": "BE",
+          "group": "bench",
           "injuryStatus": "ACTIVE",
           "seasonPoints": 230.54
         },
@@ -1688,14 +1696,24 @@
           "seasonPoints": 140.0
         },
         {
-          "playerId": 4837248,
-          "name": "Fernando Mendoza",
-          "nflTeam": "LV",
+          "playerId": 4429084,
+          "name": "Anthony Richardson Sr.",
+          "nflTeam": "IND",
+          "position": "QB",
+          "slot": "QB",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 44.84
+        },
+        {
+          "playerId": 3052587,
+          "name": "Baker Mayfield",
+          "nflTeam": "TB",
           "position": "QB",
           "slot": "BE",
           "group": "bench",
           "injuryStatus": "ACTIVE",
-          "seasonPoints": 61.32
+          "seasonPoints": 132.48
         }
       ],
       "rosterLabel": "Current Roster",
@@ -1745,6 +1763,31 @@
             6,
             7,
             8
+          ]
+        },
+        {
+          "playerId": 4832800,
+          "name": "Denzel Boston",
+          "weeks": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "playerId": 4837248,
+          "name": "Fernando Mendoza",
+          "weeks": [
+            14
           ]
         },
         {
@@ -2147,10 +2190,10 @@
           "week": 15,
           "opponentTeamId": 11,
           "opponentLogo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg",
-          "score": null,
-          "opponentScore": null,
+          "score": 8.0,
+          "opponentScore": 0.0,
           "result": "—",
-          "status": "upcoming",
+          "status": "live",
           "phase": "playoffs",
           "bracket": "championship",
           "roundLabel": "Championship",
@@ -2306,16 +2349,6 @@
           "seasonPoints": 71.4
         },
         {
-          "playerId": 4430539,
-          "name": "Brenton Strange",
-          "nflTeam": "JAX",
-          "position": "TE",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 95.9
-        },
-        {
           "playerId": -16025,
           "name": "49ers D/ST",
           "nflTeam": "SF",
@@ -2323,7 +2356,7 @@
           "slot": "D/ST",
           "group": "starter",
           "injuryStatus": "NORMAL",
-          "seasonPoints": 115.0
+          "seasonPoints": 123.0
         },
         {
           "playerId": 4361529,
@@ -2332,8 +2365,18 @@
           "position": "RB",
           "slot": "BE",
           "group": "bench",
-          "injuryStatus": "ACTIVE",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 8.7
+        },
+        {
+          "playerId": 4430871,
+          "name": "Sean Tucker",
+          "nflTeam": "TB",
+          "position": "RB",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 24.3
         }
       ],
       "rosterLabel": "Current Roster",
@@ -2354,6 +2397,16 @@
             11,
             12,
             13
+          ]
+        },
+        {
+          "playerId": 4430539,
+          "name": "Brenton Strange",
+          "weeks": [
+            11,
+            12,
+            13,
+            14
           ]
         },
         {
@@ -2794,10 +2847,10 @@
           "week": 15,
           "opponentTeamId": 1,
           "opponentLogo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp",
-          "score": null,
-          "opponentScore": null,
+          "score": 0.0,
+          "opponentScore": 8.0,
           "result": "—",
-          "status": "upcoming",
+          "status": "live",
           "phase": "playoffs",
           "bracket": "championship",
           "roundLabel": "Championship",
@@ -2817,7 +2870,7 @@
           "name": "Amon-Ra St. Brown",
           "nflTeam": "DET",
           "position": "WR",
-          "slot": "WR",
+          "slot": "RB/WR/TE",
           "group": "starter",
           "injuryStatus": "ACTIVE",
           "seasonPoints": 257.0
@@ -2837,7 +2890,7 @@
           "name": "DeVonta Smith",
           "nflTeam": "PHI",
           "position": "WR",
-          "slot": "RB/WR/TE",
+          "slot": "WR",
           "group": "starter",
           "injuryStatus": "ACTIVE",
           "seasonPoints": 137.1
@@ -2867,9 +2920,9 @@
           "name": "Harold Fannin Jr.",
           "nflTeam": "CLE",
           "position": "TE",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "ACTIVE",
+          "slot": "TE",
+          "group": "starter",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 156.9
         },
         {
@@ -2877,8 +2930,8 @@
           "name": "Sam LaPorta",
           "nflTeam": "DET",
           "position": "TE",
-          "slot": "TE",
-          "group": "starter",
+          "slot": "BE",
+          "group": "bench",
           "injuryStatus": "ACTIVE",
           "seasonPoints": 130.4
         },
@@ -2887,20 +2940,10 @@
           "name": "Aaron Jones Sr.",
           "nflTeam": "MIN",
           "position": "RB",
-          "slot": "RB",
-          "group": "starter",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 147.2
-        },
-        {
-          "playerId": 3121023,
-          "name": "Dallas Goedert",
-          "nflTeam": "PHI",
-          "position": "TE",
           "slot": "BE",
           "group": "bench",
-          "injuryStatus": "QUESTIONABLE",
-          "seasonPoints": 80.7
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 147.2
         },
         {
           "playerId": 4360689,
@@ -2937,8 +2980,8 @@
           "name": "Braelon Allen",
           "nflTeam": "NYJ",
           "position": "RB",
-          "slot": "BE",
-          "group": "bench",
+          "slot": "RB",
+          "group": "starter",
           "injuryStatus": "ACTIVE",
           "seasonPoints": 136.7
         },
@@ -2971,10 +3014,40 @@
           "group": "bench",
           "injuryStatus": "ACTIVE",
           "seasonPoints": 57.1
+        },
+        {
+          "playerId": 4243331,
+          "name": "Cade Otton",
+          "nflTeam": "TB",
+          "position": "TE",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 88.2
         }
       ],
       "rosterLabel": "Current Roster",
       "formerPlayers": [
+        {
+          "playerId": 3121023,
+          "name": "Dallas Goedert",
+          "weeks": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        },
         {
           "playerId": 4429160,
           "name": "De'Von Achane",
@@ -3342,10 +3415,10 @@
           "week": 15,
           "opponentTeamId": 6,
           "opponentLogo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp",
-          "score": null,
-          "opponentScore": null,
+          "score": 32.5,
+          "opponentScore": 13.8,
           "result": "—",
-          "status": "upcoming",
+          "status": "live",
           "phase": "playoffs",
           "bracket": "championship",
           "roundLabel": "Championship",
@@ -3378,7 +3451,7 @@
           "slot": "RB",
           "group": "starter",
           "injuryStatus": "ACTIVE",
-          "seasonPoints": 284.7
+          "seasonPoints": 312.9
         },
         {
           "playerId": 4428331,
@@ -3408,7 +3481,7 @@
           "slot": "WR",
           "group": "starter",
           "injuryStatus": "ACTIVE",
-          "seasonPoints": 113.3
+          "seasonPoints": 117.6
         },
         {
           "playerId": 4360248,
@@ -3417,7 +3490,7 @@
           "position": "TE",
           "slot": "BE",
           "group": "bench",
-          "injuryStatus": "ACTIVE",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 97.1
         },
         {
@@ -3445,8 +3518,8 @@
           "name": "Josh Downs",
           "nflTeam": "KC",
           "position": "WR",
-          "slot": "RB/WR/TE",
-          "group": "starter",
+          "slot": "BE",
+          "group": "bench",
           "injuryStatus": "ACTIVE",
           "seasonPoints": 122.9
         },
@@ -3461,23 +3534,13 @@
           "seasonPoints": 84.2
         },
         {
-          "playerId": 4569559,
-          "name": "Devaughn Vele",
-          "nflTeam": "NO",
-          "position": "WR",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "ACTIVE",
-          "seasonPoints": 137.3
-        },
-        {
           "playerId": 4711533,
           "name": "Ollie Gordon II",
           "nflTeam": "MIA",
           "position": "RB",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "DOUBTFUL",
+          "slot": "RB/WR/TE",
+          "group": "starter",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 127.7
         },
         {
@@ -3529,6 +3592,16 @@
           "group": "starter",
           "injuryStatus": "NORMAL",
           "seasonPoints": 66.0
+        },
+        {
+          "playerId": 5220680,
+          "name": "Ted Hurst III",
+          "nflTeam": "TB",
+          "position": "WR",
+          "slot": "BE",
+          "group": "bench",
+          "injuryStatus": "ACTIVE",
+          "seasonPoints": 95.2
         }
       ],
       "rosterLabel": "Current Roster",
@@ -3579,6 +3652,25 @@
           "weeks": [
             7,
             8
+          ]
+        },
+        {
+          "playerId": 4569559,
+          "name": "Devaughn Vele",
+          "weeks": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
           ]
         },
         {
@@ -3994,9 +4086,9 @@
           "name": "Javonte Williams",
           "nflTeam": "DAL",
           "position": "RB",
-          "slot": "BE",
-          "group": "bench",
-          "injuryStatus": "QUESTIONABLE",
+          "slot": "RB",
+          "group": "starter",
+          "injuryStatus": "ACTIVE",
           "seasonPoints": 232.3
         },
         {
@@ -4004,8 +4096,8 @@
           "name": "Emeka Egbuka",
           "nflTeam": "TB",
           "position": "WR",
-          "slot": "RB/WR/TE",
-          "group": "starter",
+          "slot": "BE",
+          "group": "bench",
           "injuryStatus": "ACTIVE",
           "seasonPoints": 121.8
         },
@@ -4026,7 +4118,7 @@
           "position": "WR",
           "slot": "WR",
           "group": "starter",
-          "injuryStatus": "QUESTIONABLE",
+          "injuryStatus": "ACTIVE",
           "seasonPoints": 156.1
         },
         {
@@ -4044,7 +4136,7 @@
           "name": "Jacory Croskey-Merritt",
           "nflTeam": "WSH",
           "position": "RB",
-          "slot": "RB",
+          "slot": "RB/WR/TE",
           "group": "starter",
           "injuryStatus": "ACTIVE",
           "seasonPoints": 102.6
@@ -4096,7 +4188,7 @@
           "position": "K",
           "slot": "K",
           "group": "starter",
-          "injuryStatus": "ACTIVE",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 123.0
         },
         {
@@ -4126,7 +4218,7 @@
           "position": "WR",
           "slot": "BE",
           "group": "bench",
-          "injuryStatus": "QUESTIONABLE",
+          "injuryStatus": "ACTIVE",
           "seasonPoints": 107.0
         },
         {
@@ -4707,7 +4799,7 @@
           "position": "TE",
           "slot": "BE",
           "group": "bench",
-          "injuryStatus": "ACTIVE",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 158.3
         },
         {
@@ -4725,8 +4817,8 @@
           "name": "Quinshon Judkins",
           "nflTeam": "CLE",
           "position": "RB",
-          "slot": "BE",
-          "group": "bench",
+          "slot": "RB",
+          "group": "starter",
           "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 127.2
         },
@@ -4777,7 +4869,7 @@
           "position": "TE",
           "slot": "BE",
           "group": "bench",
-          "injuryStatus": "OUT",
+          "injuryStatus": "INJURY_RESERVE",
           "seasonPoints": 109.1
         },
         {
@@ -4835,8 +4927,8 @@
           "name": "Chris Rodriguez Jr.",
           "nflTeam": "JAX",
           "position": "RB",
-          "slot": "RB",
-          "group": "starter",
+          "slot": "BE",
+          "group": "bench",
           "injuryStatus": "ACTIVE",
           "seasonPoints": 85.0
         }
@@ -5184,10 +5276,10 @@
           "week": 15,
           "opponentTeamId": 16,
           "opponentLogo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp",
-          "score": null,
-          "opponentScore": null,
+          "score": 15.6,
+          "opponentScore": 31.04,
           "result": "—",
-          "status": "upcoming",
+          "status": "live",
           "phase": "playoffs",
           "bracket": "consolation",
           "roundLabel": "Losers Consolation",
@@ -5270,7 +5362,7 @@
           "slot": "RB/WR/TE",
           "group": "starter",
           "injuryStatus": "QUESTIONABLE",
-          "seasonPoints": 130.0
+          "seasonPoints": 145.6
         },
         {
           "playerId": 3139477,
@@ -5279,7 +5371,7 @@
           "position": "QB",
           "slot": "QB",
           "group": "starter",
-          "injuryStatus": "QUESTIONABLE",
+          "injuryStatus": "ACTIVE",
           "seasonPoints": 236.64
         },
         {
@@ -5783,10 +5875,10 @@
           "week": 15,
           "opponentTeamId": 12,
           "opponentLogo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp",
-          "score": null,
-          "opponentScore": null,
+          "score": 31.04,
+          "opponentScore": 15.6,
           "result": "—",
-          "status": "upcoming",
+          "status": "live",
           "phase": "playoffs",
           "bracket": "consolation",
           "roundLabel": "Losers Consolation",
@@ -5809,7 +5901,7 @@
           "slot": "RB",
           "group": "starter",
           "injuryStatus": "ACTIVE",
-          "seasonPoints": 133.7
+          "seasonPoints": 142.3
         },
         {
           "playerId": 4241389,
@@ -5818,7 +5910,7 @@
           "position": "WR",
           "slot": "WR",
           "group": "starter",
-          "injuryStatus": "QUESTIONABLE",
+          "injuryStatus": "ACTIVE",
           "seasonPoints": 293.5
         },
         {
@@ -5848,7 +5940,7 @@
           "position": "RB",
           "slot": "RB/WR/TE",
           "group": "starter",
-          "injuryStatus": "ACTIVE",
+          "injuryStatus": "QUESTIONABLE",
           "seasonPoints": 169.7
         },
         {
@@ -5879,7 +5971,7 @@
           "slot": "QB",
           "group": "starter",
           "injuryStatus": "ACTIVE",
-          "seasonPoints": 156.88
+          "seasonPoints": 179.32
         },
         {
           "playerId": 4608686,
@@ -5949,7 +6041,7 @@
           "slot": "IR",
           "group": "ir",
           "injuryStatus": "QUESTIONABLE",
-          "seasonPoints": 125.1
+          "seasonPoints": 134.6
         },
         {
           "playerId": 4697745,
@@ -6995,9 +7087,9 @@
       "week": 15,
       "homeTeamId": 1,
       "awayTeamId": 11,
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 8.0,
+      "awayScore": 0.0,
+      "status": "live",
       "winnerTeamId": null,
       "bracket": "championship",
       "phase": "playoffs",
@@ -7037,9 +7129,9 @@
       "week": 15,
       "homeTeamId": 6,
       "awayTeamId": 3,
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 13.8,
+      "awayScore": 32.5,
+      "status": "live",
       "winnerTeamId": null,
       "bracket": "championship",
       "phase": "playoffs",
@@ -7051,9 +7143,9 @@
       "week": 15,
       "homeTeamId": 12,
       "awayTeamId": 16,
-      "homeScore": null,
-      "awayScore": null,
-      "status": "upcoming",
+      "homeScore": 15.6,
+      "awayScore": 31.04,
+      "status": "live",
       "winnerTeamId": null,
       "bracket": "consolation",
       "phase": "playoffs",

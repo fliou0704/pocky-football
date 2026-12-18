@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T06:54:04.988981+00:00",
+  "generatedAt": "2026-12-18T05:31:25.194459+00:00",
   "seasons": [
     2021,
     2022,
@@ -13,8 +13,8 @@
   "sources": {
     "nflverse": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv",
-      "sha256": "06f371132c68ea65dd5d1111a0af458fe2a383e18f1942d6783b3ee68ff6ebf4",
-      "cachedAt": "2026-12-16T06:54:04.219988+00:00"
+      "sha256": "77ffbb44de0e74f6887cd02ca73c851e2179652ad9404e8602a848816a25cfe5",
+      "cachedAt": "2026-12-18T05:31:24.289161+00:00"
     }
   },
   "players": [
@@ -175,6 +175,7 @@
         "2026/lineups/10.json",
         "2026/lineups/11.json",
         "2026/lineups/12.json",
+        "2026/lineups/15.json",
         "2026/lineups/2.json",
         "2026/lineups/3.json",
         "2026/lineups/4.json",
@@ -2231,7 +2232,6 @@
         "2026/lineups/11.json",
         "2026/lineups/12.json",
         "2026/lineups/14.json",
-        "2026/lineups/15.json",
         "2026/lineups/9.json",
         "2026/teams.json"
       ],
@@ -14109,7 +14109,8 @@
         2021,
         2023,
         2024,
-        2025
+        2025,
+        2026
       ],
       "observedIn": [
         "2021/activity.json",
@@ -14182,7 +14183,10 @@
         "2025/lineups/7.json",
         "2025/lineups/8.json",
         "2025/lineups/9.json",
-        "2025/teams.json"
+        "2025/teams.json",
+        "2026/activity.json",
+        "2026/lineups/15.json",
+        "2026/teams.json"
       ],
       "match": {
         "method": "nflverse_espn_id",
@@ -17086,7 +17090,6 @@
         "2026/lineups/12.json",
         "2026/lineups/13.json",
         "2026/lineups/14.json",
-        "2026/lineups/15.json",
         "2026/lineups/2.json",
         "2026/lineups/3.json",
         "2026/lineups/4.json",
@@ -31453,7 +31456,8 @@
         2022,
         2023,
         2024,
-        2025
+        2025,
+        2026
       ],
       "observedIn": [
         "2022/activity.json",
@@ -31488,7 +31492,10 @@
         "2025/activity.json",
         "2025/lineups/7.json",
         "2025/lineups/8.json",
-        "2025/teams.json"
+        "2025/teams.json",
+        "2026/activity.json",
+        "2026/lineups/15.json",
+        "2026/teams.json"
       ],
       "match": {
         "method": "nflverse_espn_id",
@@ -39684,7 +39691,6 @@
         "2026/lineups/12.json",
         "2026/lineups/13.json",
         "2026/lineups/14.json",
-        "2026/lineups/15.json",
         "2026/teams.json"
       ],
       "match": {
@@ -40909,10 +40915,11 @@
     {
       "espnId": 4429084,
       "entityType": "player",
-      "name": "Anthony Richardson",
+      "name": "Anthony Richardson Sr.",
       "seasons": [
         2023,
-        2024
+        2024,
+        2026
       ],
       "observedIn": [
         "2023/activity.json",
@@ -40935,7 +40942,10 @@
         "2024/lineups/5.json",
         "2024/lineups/6.json",
         "2024/lineups/7.json",
-        "2024/teams.json"
+        "2024/teams.json",
+        "2026/activity.json",
+        "2026/lineups/15.json",
+        "2026/teams.json"
       ],
       "match": {
         "method": "nflverse_espn_id",
@@ -42166,7 +42176,6 @@
         "2026/lineups/12.json",
         "2026/lineups/13.json",
         "2026/lineups/14.json",
-        "2026/lineups/15.json",
         "2026/teams.json"
       ],
       "match": {
@@ -42608,7 +42617,8 @@
       "entityType": "player",
       "name": "Sean Tucker",
       "seasons": [
-        2025
+        2025,
+        2026
       ],
       "observedIn": [
         "2025/activity.json",
@@ -42619,7 +42629,10 @@
         "2025/lineups/15.json",
         "2025/lineups/16.json",
         "2025/lineups/17.json",
-        "2025/teams.json"
+        "2025/teams.json",
+        "2026/activity.json",
+        "2026/lineups/15.json",
+        "2026/teams.json"
       ],
       "match": {
         "method": "nflverse_espn_id",
@@ -44937,7 +44950,6 @@
         "2026/lineups/12.json",
         "2026/lineups/13.json",
         "2026/lineups/14.json",
-        "2026/lineups/15.json",
         "2026/lineups/2.json",
         "2026/lineups/3.json",
         "2026/lineups/4.json",
@@ -47557,7 +47569,7 @@
       "birthDate": "2004-01-08",
       "college": "Texas",
       "jerseyNumber": null,
-      "nflTeam": "PHI",
+      "nflTeam": "NO",
       "rookieSeason": 2025,
       "lastSeason": 2026,
       "ids": {
@@ -48182,6 +48194,61 @@
         "team": "DEN"
       },
       "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zbdjtph5xplbf4yocz0l",
+      "headshotValidation": "valid",
+      "fieldSources": {
+        "name": "espn",
+        "position": "espn",
+        "positionGroup": "nflverse",
+        "heightInches": "nflverse",
+        "weightPounds": "nflverse",
+        "birthDate": "nflverse",
+        "college": "nflverse",
+        "jerseyNumber": "nflverse",
+        "nflTeam": "nflverse",
+        "rookieSeason": "nflverse",
+        "lastSeason": "nflverse",
+        "headshot": "nflverse"
+      }
+    },
+    {
+      "espnId": 4688380,
+      "entityType": "player",
+      "name": "Cam Ward",
+      "seasons": [
+        2026
+      ],
+      "observedIn": [
+        "2026/activity.json",
+        "2026/lineups/15.json",
+        "2026/teams.json"
+      ],
+      "match": {
+        "method": "nflverse_espn_id",
+        "sleeperEspnIdMatch": false,
+        "nflverseIdCollision": false
+      },
+      "position": "QB",
+      "positionGroup": "QB",
+      "heightInches": 74,
+      "weightPounds": 219,
+      "birthDate": "2002-05-25",
+      "college": "Miami; Washington State; Incarnate Word",
+      "jerseyNumber": "1",
+      "nflTeam": "TEN",
+      "rookieSeason": 2025,
+      "lastSeason": 2026,
+      "ids": {
+        "gsis": "00-0040676",
+        "nfl": "58203",
+        "pfr": "WardCa00"
+      },
+      "nflDraft": {
+        "year": 2025,
+        "round": 1,
+        "overallPick": 1,
+        "team": "TEN"
+      },
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/l7iuimdeqgmmhdzdhl67",
       "headshotValidation": "valid",
       "fieldSources": {
         "name": "espn",
@@ -49674,7 +49741,6 @@
         "2026/lineups/12.json",
         "2026/lineups/13.json",
         "2026/lineups/14.json",
-        "2026/lineups/15.json",
         "2026/lineups/3.json",
         "2026/lineups/4.json",
         "2026/lineups/5.json",
@@ -49804,7 +49870,6 @@
       "observedIn": [
         "2026/activity.json",
         "2026/lineups/14.json",
-        "2026/lineups/15.json",
         "2026/teams.json"
       ],
       "match": {
@@ -51067,6 +51132,61 @@
         "team": "DAL"
       },
       "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tqwq3cgpqu7j9hzoyicx",
+      "headshotValidation": "valid",
+      "fieldSources": {
+        "name": "espn",
+        "position": "espn",
+        "positionGroup": "nflverse",
+        "heightInches": "nflverse",
+        "weightPounds": "nflverse",
+        "birthDate": "nflverse",
+        "college": "nflverse",
+        "jerseyNumber": "nflverse",
+        "nflTeam": "nflverse",
+        "rookieSeason": "nflverse",
+        "lastSeason": "nflverse",
+        "headshot": "nflverse"
+      }
+    },
+    {
+      "espnId": 5220680,
+      "entityType": "player",
+      "name": "Ted Hurst III",
+      "seasons": [
+        2026
+      ],
+      "observedIn": [
+        "2026/activity.json",
+        "2026/lineups/15.json",
+        "2026/teams.json"
+      ],
+      "match": {
+        "method": "nflverse_espn_id",
+        "sleeperEspnIdMatch": false,
+        "nflverseIdCollision": false
+      },
+      "position": "WR",
+      "positionGroup": "WR",
+      "heightInches": 75,
+      "weightPounds": 195,
+      "birthDate": "2004-07-02",
+      "college": "Georgia State; Valdosta State",
+      "jerseyNumber": "17",
+      "nflTeam": "TB",
+      "rookieSeason": 2026,
+      "lastSeason": 2026,
+      "ids": {
+        "gsis": "00-0041048",
+        "nfl": "62706",
+        "pfr": "HursTe00"
+      },
+      "nflDraft": {
+        "year": 2026,
+        "round": 3,
+        "overallPick": 84,
+        "team": "TB"
+      },
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mmf6qmo6a2evw4feupcm",
       "headshotValidation": "valid",
       "fieldSources": {
         "name": "espn",
