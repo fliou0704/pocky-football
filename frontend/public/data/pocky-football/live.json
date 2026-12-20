@@ -8,7 +8,7 @@
       "week": 15,
       "homeTeamId": 1,
       "awayTeamId": 11,
-      "homeScore": 20.7,
+      "homeScore": 21.2,
       "awayScore": 38.4,
       "status": "live",
       "winnerTeamId": null,
@@ -37,7 +37,7 @@
       "homeTeamId": 5,
       "awayTeamId": 13,
       "homeScore": 0.0,
-      "awayScore": 13.5,
+      "awayScore": 21.2,
       "status": "live",
       "winnerTeamId": null,
       "bracket": "consolation",
@@ -51,7 +51,7 @@
       "homeTeamId": 6,
       "awayTeamId": 3,
       "homeScore": 21.5,
-      "awayScore": 69.38,
+      "awayScore": 68.38,
       "status": "live",
       "winnerTeamId": null,
       "bracket": "championship",
@@ -311,7 +311,7 @@
           "position": "RB",
           "nflTeam": "BUF",
           "injuryStatus": "ACTIVE",
-          "points": 11.1
+          "points": 11.6
         },
         {
           "playerId": 4385690,
@@ -713,7 +713,7 @@
           "position": "D/ST",
           "nflTeam": "BUF",
           "injuryStatus": null,
-          "points": 0.0
+          "points": -1.0
         },
         {
           "playerId": 3046439,
@@ -794,7 +794,7 @@
           "position": "QB",
           "nflTeam": "CHI",
           "injuryStatus": "ACTIVE",
-          "points": 28.26
+          "points": 32.54
         },
         {
           "playerId": 4432708,
@@ -1201,7 +1201,7 @@
         {
           "playerId": 4360310,
           "name": "Trevor Lawrence",
-          "slot": "QB",
+          "slot": "BE",
           "position": "QB",
           "nflTeam": "JAX",
           "injuryStatus": "OUT",
@@ -1217,20 +1217,20 @@
           "points": 0.0
         },
         {
-          "playerId": 4362619,
-          "name": "Chris Rodriguez Jr.",
-          "slot": "BE",
-          "position": "RB",
-          "nflTeam": "JAX",
-          "injuryStatus": "ACTIVE",
-          "points": 0.0
-        },
-        {
           "playerId": 4362628,
           "name": "Ja'Marr Chase",
           "slot": "WR",
           "position": "WR",
           "nflTeam": "CIN",
+          "injuryStatus": "ACTIVE",
+          "points": 0.0
+        },
+        {
+          "playerId": 4426338,
+          "name": "Bo Nix",
+          "slot": "QB",
+          "position": "QB",
+          "nflTeam": "DEN",
           "injuryStatus": "ACTIVE",
           "points": 0.0
         },
@@ -1253,20 +1253,20 @@
           "points": 0.0
         },
         {
-          "playerId": 4431452,
-          "name": "Drake Maye",
-          "slot": "BE",
-          "position": "QB",
-          "nflTeam": "NE",
-          "injuryStatus": "OUT",
-          "points": 0.0
-        },
-        {
           "playerId": 4432665,
           "name": "Brock Bowers",
           "slot": "BE",
           "position": "TE",
           "nflTeam": "LV",
+          "injuryStatus": "ACTIVE",
+          "points": 0.0
+        },
+        {
+          "playerId": 4568024,
+          "name": "Josh Williams",
+          "slot": "RB",
+          "position": "RB",
+          "nflTeam": "TB",
           "injuryStatus": "ACTIVE",
           "points": 0.0
         },
@@ -1286,12 +1286,12 @@
           "position": "WR",
           "nflTeam": "CHI",
           "injuryStatus": "ACTIVE",
-          "points": 13.5
+          "points": 21.2
         },
         {
           "playerId": 4685702,
           "name": "Quinshon Judkins",
-          "slot": "RB",
+          "slot": "BE",
           "position": "RB",
           "nflTeam": "CLE",
           "injuryStatus": "OUT",
@@ -1638,6 +1638,6 @@
     "pocky-football/2026/home.json": "4d1e7591234617dfb0453a85dfab671b216e1a3e983ba0e4b380bbb3966e6574",
     "pocky-football/2026/teams.json": "e30a4d09d024200b077dfd971ff6eb21d61bfda0b2350d4b5b857faf3b8eae47"
   },
-  "snapshotId": "19e10bdee71d393f2751d791363cef5be72044dff2ebddc970a081ff688e50dc",
-  "fetchedAt": "2026-12-20T04:15:37.032222+00:00"
+  "snapshotId": "0a72cb5ec3bb6d3daac301dc31218c18c1e836b2cc44d8a18584dbbc00149cc8",
+  "fetchedAt": "2026-12-20T04:20:45.087423+00:00"
 }
