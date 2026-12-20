@@ -8,7 +8,7 @@
     "nflTeam": "CHI",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png"
   },
-  "metadataGeneratedAt": "2026-12-18T18:39:18.784585+00:00",
+  "metadataGeneratedAt": "2026-12-20T05:36:20.895537+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -37,9 +37,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 94.0,
-        "average": 7.23,
+        "weeks": 14,
+        "points": 95.0,
+        "average": 6.79,
         "high": {
           "season": 2026,
           "week": 11,
@@ -53,11 +53,11 @@
         "points": 23.0,
         "fppg": 5.75,
         "nflStats": {
-          "sacks": 37.0,
-          "defInterceptions": 12.0,
+          "sacks": 40.0,
+          "defInterceptions": 13.0,
           "fumbleRecoveries": 8.0,
           "defTD": 1.0,
-          "pointsAllowed": 262.0
+          "pointsAllowed": 296.0
         },
         "participationComplete": true,
         "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
@@ -527,13 +527,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 3.0,
+            "defInterceptions": 1.0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 34.0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 1.0,
           "nflTeam": "CHI",
           "nflOpponent": "BUF",
           "rosters": []
@@ -2849,9 +2868,9 @@
     }
   ],
   "career": {
-    "weeks": 64,
-    "points": 326.0,
-    "average": 5.09,
+    "weeks": 65,
+    "points": 327.0,
+    "average": 5.03,
     "high": {
       "season": 2024,
       "week": 1,

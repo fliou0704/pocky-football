@@ -22,7 +22,7 @@
       "team": null
     }
   },
-  "metadataGeneratedAt": "2026-12-18T18:39:18.784585+00:00",
+  "metadataGeneratedAt": "2026-12-20T05:36:20.895537+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 93.2,
-        "average": 7.17,
+        "weeks": 14,
+        "points": 104.8,
+        "average": 7.49,
         "high": {
           "season": 2026,
           "week": 4,
@@ -71,11 +71,11 @@
         "points": 63.9,
         "fppg": 15.97,
         "nflStats": {
-          "rushAttempts": 135.0,
-          "rushYards": 562.0,
+          "rushAttempts": 144.0,
+          "rushYards": 611.0,
           "rushTD": 3.0,
-          "receptions": 7.0,
-          "recYards": 80.0,
+          "receptions": 10.0,
+          "recYards": 117.0,
           "recTD": 1.0
         },
         "participationComplete": true,
@@ -570,13 +570,32 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 9.0,
+            "rushYards": 49.0,
+            "rushTD": 0,
+            "receptions": 3.0,
+            "recYards": 37.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 11.6,
           "nflTeam": "SEA",
           "nflOpponent": "PHI",
           "rosters": []
@@ -1329,9 +1348,9 @@
     }
   ],
   "career": {
-    "weeks": 30,
-    "points": 187.7,
-    "average": 6.26,
+    "weeks": 31,
+    "points": 199.3,
+    "average": 6.43,
     "high": {
       "season": 2026,
       "week": 4,

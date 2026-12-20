@@ -22,7 +22,7 @@
       "team": "CHI"
     }
   },
-  "metadataGeneratedAt": "2026-12-18T18:39:18.784585+00:00",
+  "metadataGeneratedAt": "2026-12-20T05:36:20.895537+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,24 +47,24 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 164.2,
-        "average": 12.63,
+        "weeks": 14,
+        "points": 179.4,
+        "average": 12.81,
         "high": {
           "season": 2026,
           "week": 13,
           "points": 29.9
         },
-        "starts": 2,
-        "starterPoints": 15.3
+        "starts": 3,
+        "starterPoints": 30.5
       },
       "seasonStats": {
         "gp": 2,
         "points": 15.3,
         "fppg": 7.65,
         "nflStats": {
-          "receptions": 51.0,
-          "recYards": 852.0,
+          "receptions": 56.0,
+          "recYards": 954.0,
           "recTD": 5.0,
           "rushYards": 0
         },
@@ -656,13 +656,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 5.0,
+            "recYards": 102.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 15.2,
           "nflTeam": "CHI",
           "nflOpponent": "BUF",
           "rosters": [
@@ -673,9 +692,9 @@
                 "logo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp"
               },
               "slot": "WR",
-              "points": null,
+              "points": 15.2,
               "nflTeam": "CHI",
-              "nflOpponent": null
+              "nflOpponent": "BUF"
             }
           ]
         },
@@ -2402,15 +2421,15 @@
     }
   ],
   "career": {
-    "weeks": 47,
-    "points": 455.2,
-    "average": 9.69,
+    "weeks": 48,
+    "points": 470.4,
+    "average": 9.8,
     "high": {
       "season": 2025,
       "week": 2,
       "points": 31.8
     },
-    "starts": 9,
-    "starterPoints": 118.5
+    "starts": 10,
+    "starterPoints": 133.7
   }
 }

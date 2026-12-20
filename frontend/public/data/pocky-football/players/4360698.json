@@ -22,7 +22,7 @@
       "team": "NE"
     }
   },
-  "metadataGeneratedAt": "2026-12-18T18:39:18.784585+00:00",
+  "metadataGeneratedAt": "2026-12-20T05:36:20.895537+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -51,9 +51,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 8,
-        "points": 62.0,
-        "average": 7.75,
+        "weeks": 9,
+        "points": 84.8,
+        "average": 9.42,
         "high": {
           "season": 2026,
           "week": 12,
@@ -67,11 +67,11 @@
         "points": 11.76,
         "fppg": 5.88,
         "nflStats": {
-          "passYards": 865.0,
-          "passTD": 5.0,
+          "passYards": 1100.0,
+          "passTD": 6.0,
           "interceptions": 4.0,
-          "rushYards": 94.0,
-          "rushTD": 1.0
+          "rushYards": 128.0,
+          "rushTD": 2.0
         },
         "participationComplete": true,
         "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
@@ -422,13 +422,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 24.0,
+            "passYards": 235.0,
+            "passTD": 1.0,
+            "interceptions": 0,
+            "rushAttempts": 3.0,
+            "rushYards": 34.0,
+            "rushTD": 1.0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 22.8,
           "nflTeam": "PHI",
           "nflOpponent": "SEA",
           "rosters": [
@@ -439,9 +458,9 @@
                 "logo": "data/pocky-football/team-logos/52961a8fa3c825dafddd4bbc1a77f78ae42496d74055855682046fe1d88e816e.svg"
               },
               "slot": "BE",
-              "points": null,
+              "points": 22.8,
               "nflTeam": "PHI",
-              "nflOpponent": null
+              "nflOpponent": "SEA"
             }
           ]
         },
@@ -533,9 +552,9 @@
     }
   ],
   "career": {
-    "weeks": 8,
-    "points": 62.0,
-    "average": 7.75,
+    "weeks": 9,
+    "points": 84.8,
+    "average": 9.42,
     "high": {
       "season": 2026,
       "week": 12,

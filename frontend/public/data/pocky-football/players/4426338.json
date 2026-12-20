@@ -22,7 +22,7 @@
       "team": "DEN"
     }
   },
-  "metadataGeneratedAt": "2026-12-18T18:39:18.784585+00:00",
+  "metadataGeneratedAt": "2026-12-20T05:36:20.895537+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -646,7 +646,19 @@
           "points": null,
           "nflTeam": "DEN",
           "nflOpponent": "LV",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 13,
+                "name": "The Trenches PerryG",
+                "logo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+              },
+              "slot": "QB",
+              "points": null,
+              "nflTeam": "DEN",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -717,16 +729,24 @@
             5,
             6,
             7,
-            8
+            8,
+            15
           ],
           "evidence": [
+            "current_roster",
             "draft",
             "transaction",
             "weekly_roster"
           ]
         }
       ],
-      "rosterSnapshot": [],
+      "rosterSnapshot": [
+        {
+          "teamId": 13,
+          "name": "The Trenches PerryG",
+          "logo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+        }
+      ],
       "rosterSnapshotLabel": "Current roster",
       "draft": [
         {
@@ -743,6 +763,20 @@
         }
       ],
       "transactions": [
+        {
+          "type": "free_agent_add",
+          "timestamp": "2026-12-20T04:16:49.795000+00:00",
+          "timestampKind": "proposed",
+          "week": 15,
+          "fromTeams": [],
+          "toTeams": [
+            {
+              "teamId": 13,
+              "name": "The Trenches PerryG",
+              "logo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+            }
+          ]
+        },
         {
           "type": "drop",
           "timestamp": "2026-12-04T03:39:50.517000+00:00",

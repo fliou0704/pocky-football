@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T18:39:18.784585+00:00",
+  "generatedAt": "2026-12-20T05:36:20.895537+00:00",
   "seasons": [
     2021,
     2022,
@@ -13,8 +13,8 @@
   "sources": {
     "nflverse": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv",
-      "sha256": "e069d58b7af4a5f510f9294e22bc8a916cbacfb8be977277a840ee59d2544c50",
-      "cachedAt": "2026-12-18T18:39:18.121483+00:00"
+      "sha256": "a30cd383a353dd651432b7dce0ccdc5a97e0b7d169f2818b08510a51892ab6af",
+      "cachedAt": "2026-12-20T05:36:20.213449+00:00"
     }
   },
   "players": [
@@ -17840,10 +17840,10 @@
       "weightPounds": 188,
       "birthDate": "1995-07-28",
       "college": "Miami",
-      "jerseyNumber": "32",
-      "nflTeam": "BUF",
+      "jerseyNumber": null,
+      "nflTeam": "PIT",
       "rookieSeason": 2018,
-      "lastSeason": 2025,
+      "lastSeason": 2026,
       "ids": {
         "gsis": "00-0034084",
         "nfl": "46342",
@@ -17865,7 +17865,6 @@
         "weightPounds": "nflverse",
         "birthDate": "nflverse",
         "college": "nflverse",
-        "jerseyNumber": "nflverse",
         "nflTeam": "nflverse",
         "rookieSeason": "nflverse",
         "lastSeason": "nflverse",
@@ -26648,7 +26647,6 @@
         "2026/lineups/12.json",
         "2026/lineups/13.json",
         "2026/lineups/14.json",
-        "2026/lineups/15.json",
         "2026/lineups/9.json",
         "2026/teams.json"
       ],
@@ -36203,7 +36201,6 @@
         "2026/lineups/1.json",
         "2026/lineups/13.json",
         "2026/lineups/14.json",
-        "2026/lineups/15.json",
         "2026/lineups/2.json",
         "2026/lineups/3.json",
         "2026/lineups/4.json",
@@ -38538,6 +38535,7 @@
         "2026/lineups/10.json",
         "2026/lineups/11.json",
         "2026/lineups/12.json",
+        "2026/lineups/15.json",
         "2026/lineups/2.json",
         "2026/lineups/3.json",
         "2026/lineups/4.json",
@@ -43148,7 +43146,6 @@
         "2026/lineups/12.json",
         "2026/lineups/13.json",
         "2026/lineups/14.json",
-        "2026/lineups/15.json",
         "2026/lineups/2.json",
         "2026/lineups/3.json",
         "2026/lineups/4.json",
@@ -44662,6 +44659,61 @@
         "team": "TB"
       },
       "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/z224kbzs62rjuykc0vha",
+      "headshotValidation": "valid",
+      "fieldSources": {
+        "name": "espn",
+        "position": "espn",
+        "positionGroup": "nflverse",
+        "heightInches": "nflverse",
+        "weightPounds": "nflverse",
+        "birthDate": "nflverse",
+        "college": "nflverse",
+        "jerseyNumber": "nflverse",
+        "nflTeam": "nflverse",
+        "rookieSeason": "nflverse",
+        "lastSeason": "nflverse",
+        "headshot": "nflverse"
+      }
+    },
+    {
+      "espnId": 4568024,
+      "entityType": "player",
+      "name": "Josh Williams",
+      "seasons": [
+        2026
+      ],
+      "observedIn": [
+        "2026/activity.json",
+        "2026/lineups/15.json",
+        "2026/teams.json"
+      ],
+      "match": {
+        "method": "nflverse_espn_id",
+        "sleeperEspnIdMatch": false,
+        "nflverseIdCollision": false
+      },
+      "position": "RB",
+      "positionGroup": "RB",
+      "heightInches": 68,
+      "weightPounds": 210,
+      "birthDate": "2000-06-09",
+      "college": "LSU",
+      "jerseyNumber": "18",
+      "nflTeam": "TB",
+      "rookieSeason": 2025,
+      "lastSeason": 2026,
+      "ids": {
+        "gsis": "00-0040429",
+        "nfl": "58874",
+        "pfr": "WillJo011"
+      },
+      "nflDraft": {
+        "year": null,
+        "round": null,
+        "overallPick": null,
+        "team": null
+      },
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/c2zxbiz8153usfggosvv",
       "headshotValidation": "valid",
       "fieldSources": {
         "name": "espn",
@@ -46589,6 +46641,61 @@
         "team": "DEN"
       },
       "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/n91hznzkfpftxhqt1qd9",
+      "headshotValidation": "valid",
+      "fieldSources": {
+        "name": "espn",
+        "position": "espn",
+        "positionGroup": "nflverse",
+        "heightInches": "nflverse",
+        "weightPounds": "nflverse",
+        "birthDate": "nflverse",
+        "college": "nflverse",
+        "jerseyNumber": "nflverse",
+        "nflTeam": "nflverse",
+        "rookieSeason": "nflverse",
+        "lastSeason": "nflverse",
+        "headshot": "nflverse"
+      }
+    },
+    {
+      "espnId": 4601080,
+      "entityType": "player",
+      "name": "Raheim Sanders",
+      "seasons": [
+        2026
+      ],
+      "observedIn": [
+        "2026/activity.json",
+        "2026/lineups/15.json",
+        "2026/teams.json"
+      ],
+      "match": {
+        "method": "nflverse_espn_id",
+        "sleeperEspnIdMatch": false,
+        "nflverseIdCollision": false
+      },
+      "position": "RB",
+      "positionGroup": "RB",
+      "heightInches": 72,
+      "weightPounds": 230,
+      "birthDate": "2002-06-08",
+      "college": "South Carolina; Arkansas",
+      "jerseyNumber": "23",
+      "nflTeam": "CLE",
+      "rookieSeason": 2025,
+      "lastSeason": 2026,
+      "ids": {
+        "gsis": "00-0040466",
+        "nfl": "58911",
+        "pfr": "SandRa00"
+      },
+      "nflDraft": {
+        "year": null,
+        "round": null,
+        "overallPick": null,
+        "team": null
+      },
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ctackzywfc6vahyqwo4f",
       "headshotValidation": "valid",
       "fieldSources": {
         "name": "espn",

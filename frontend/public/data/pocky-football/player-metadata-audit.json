@@ -1,8 +1,8 @@
 {
-  "totalEntities": 556,
-  "humanPlayers": 524,
+  "totalEntities": 558,
+  "humanPlayers": 526,
   "teamDefenses": 32,
-  "nflverseMatches": 524,
+  "nflverseMatches": 526,
   "sleeperFallbackMatches": 0,
   "espnOnlyPlayers": 0,
   "unresolvedIdentityPlayers": [],
@@ -123,6 +123,12 @@
         "name": "Jeff Wilson Jr.",
         "position": "RB",
         "lastSeason": 2025
+      },
+      {
+        "espnId": 3123052,
+        "name": "Michael Badgley",
+        "position": "K",
+        "lastSeason": 2026
       },
       {
         "espnId": 3128444,
@@ -830,6 +836,12 @@
       "reason": "no_draft_fields_in_source; may be undrafted, not inferred"
     },
     {
+      "espnId": 4568024,
+      "name": "Josh Williams",
+      "position": "RB",
+      "reason": "no_draft_fields_in_source; may be undrafted, not inferred"
+    },
+    {
       "espnId": 4569987,
       "name": "Jaylen Warren",
       "position": "RB",
@@ -850,6 +862,12 @@
     {
       "espnId": 4596334,
       "name": "Keaton Mitchell",
+      "position": "RB",
+      "reason": "no_draft_fields_in_source; may be undrafted, not inferred"
+    },
+    {
+      "espnId": 4601080,
+      "name": "Raheim Sanders",
       "position": "RB",
       "reason": "no_draft_fields_in_source; may be undrafted, not inferred"
     },
@@ -907,44 +925,44 @@
   "sleeperIdCollisions": [],
   "coverage": {
     "headshot": {
-      "count": 524,
+      "count": 526,
       "percent": 100.0
     },
     "heightInches": {
-      "count": 524,
+      "count": 526,
       "percent": 100.0
     },
     "weightPounds": {
-      "count": 524,
+      "count": 526,
       "percent": 100.0
     },
     "birthDate": {
-      "count": 524,
+      "count": 526,
       "percent": 100.0
     },
     "college": {
-      "count": 524,
+      "count": 526,
       "percent": 100.0
     },
     "position": {
-      "count": 524,
+      "count": 526,
       "percent": 100.0
     },
     "nflTeam": {
-      "count": 524,
+      "count": 526,
       "percent": 100.0
     },
     "jerseyNumber": {
-      "count": 463,
-      "percent": 88.36
+      "count": 464,
+      "percent": 88.21
     },
     "nflDraftAny": {
       "count": 438,
-      "percent": 83.59
+      "percent": 83.27
     },
     "nflDraftComplete": {
       "count": 438,
-      "percent": 83.59
+      "percent": 83.27
     }
   },
   "imageChecks": {
@@ -1057,6 +1075,7 @@
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bwjpmojyh2t7lhjpl3uw": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bx7cvgnszdejmr2durbb": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/byiptqggtglvy5qrw5wp": "valid",
+    "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/c2zxbiz8153usfggosvv": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/capa47cncqjqlfk3es1a": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cbpyykoguf7rsxezqzvk": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cevotvl3ho5h1mioruyg": "valid",
@@ -1065,6 +1084,7 @@
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cna09aiskasxuieh9k8g": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cokassoz2z7hb4wk2krh": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cryiyd9d6zbtmobyxwcg": "valid",
+    "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ctackzywfc6vahyqwo4f": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ctdcazjooi8u5iyf82vr": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cursejnmmp1i9hnxihkj": "valid",
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cuuyog0lpxfaj0y0huvp": "valid",
@@ -1474,12 +1494,12 @@
     "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zwlil5uar0xasdbf6frm": "valid"
   },
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T18:39:18.784585+00:00",
+  "generatedAt": "2026-12-20T05:36:20.895537+00:00",
   "sources": {
     "nflverse": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv",
-      "sha256": "e069d58b7af4a5f510f9294e22bc8a916cbacfb8be977277a840ee59d2544c50",
-      "cachedAt": "2026-12-18T18:39:18.121483+00:00"
+      "sha256": "a30cd383a353dd651432b7dce0ccdc5a97e0b7d169f2818b08510a51892ab6af",
+      "cachedAt": "2026-12-20T05:36:20.213449+00:00"
     }
   },
   "universeFiles": [
