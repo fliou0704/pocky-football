@@ -22,7 +22,7 @@
       "team": "HOU"
     }
   },
-  "metadataGeneratedAt": "2026-12-20T05:36:20.895537+00:00",
+  "metadataGeneratedAt": "2026-12-21T05:21:13.049753+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,9 +47,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
+        "weeks": 14,
         "points": 66.7,
-        "average": 5.13,
+        "average": 4.76,
         "high": {
           "season": 2026,
           "week": 6,
@@ -500,13 +500,32 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "did_not_play",
+          "nflStats": {
+            "passAttempts": null,
+            "passYards": null,
+            "passTD": null,
+            "interceptions": null,
+            "rushAttempts": null,
+            "rushYards": null,
+            "rushTD": null,
+            "receptions": null,
+            "recYards": null,
+            "recTD": null,
+            "fgMade": null,
+            "fgAttempts": null,
+            "extraPoints": null,
+            "sacks": null,
+            "defInterceptions": null,
+            "fumbleRecoveries": null,
+            "defTD": null,
+            "pointsAllowed": null
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 0.0,
           "nflTeam": "HOU",
           "nflOpponent": "JAX",
           "rosters": []
@@ -604,9 +623,9 @@
     }
   ],
   "career": {
-    "weeks": 13,
+    "weeks": 14,
     "points": 66.7,
-    "average": 5.13,
+    "average": 4.76,
     "high": {
       "season": 2026,
       "week": 6,

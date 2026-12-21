@@ -22,7 +22,7 @@
       "team": "GB"
     }
   },
-  "metadataGeneratedAt": "2026-12-20T05:36:20.895537+00:00",
+  "metadataGeneratedAt": "2026-12-21T05:21:13.049753+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 147.2,
-        "average": 11.32,
+        "weeks": 14,
+        "points": 156.5,
+        "average": 11.18,
         "high": {
           "season": 2026,
           "week": 5,
@@ -71,11 +71,11 @@
         "points": 103.4,
         "fppg": 12.93,
         "nflStats": {
-          "rushAttempts": 164.0,
-          "rushYards": 681.0,
+          "rushAttempts": 172.0,
+          "rushYards": 713.0,
           "rushTD": 5.0,
-          "receptions": 26.0,
-          "recYards": 191.0,
+          "receptions": 30.0,
+          "recYards": 212.0,
           "recTD": 1.0
         },
         "participationComplete": true,
@@ -666,13 +666,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 8.0,
+            "rushYards": 32.0,
+            "rushTD": 0,
+            "receptions": 4.0,
+            "recYards": 21.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 9.3,
           "nflTeam": "MIN",
           "nflOpponent": "DET",
           "rosters": [
@@ -683,9 +702,9 @@
                 "logo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg"
               },
               "slot": "BE",
-              "points": null,
+              "points": 9.3,
               "nflTeam": "MIN",
-              "nflOpponent": null
+              "nflOpponent": "DET"
             }
           ]
         },
@@ -4967,9 +4986,9 @@
     }
   ],
   "career": {
-    "weeks": 98,
-    "points": 1120.0,
-    "average": 11.43,
+    "weeks": 99,
+    "points": 1129.3,
+    "average": 11.41,
     "high": {
       "season": 2021,
       "week": 2,

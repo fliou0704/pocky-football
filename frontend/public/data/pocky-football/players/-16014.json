@@ -8,7 +8,7 @@
     "nflTeam": "LAR",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png"
   },
-  "metadataGeneratedAt": "2026-12-20T05:36:20.895537+00:00",
+  "metadataGeneratedAt": "2026-12-21T05:21:13.049753+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -37,9 +37,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 80.0,
-        "average": 6.15,
+        "weeks": 14,
+        "points": 87.0,
+        "average": 6.21,
         "high": {
           "season": 2026,
           "week": 10,
@@ -53,11 +53,11 @@
         "points": 54.0,
         "fppg": 6.75,
         "nflStats": {
-          "sacks": 23.0,
+          "sacks": 26.0,
           "defInterceptions": 13.0,
-          "fumbleRecoveries": 4.0,
+          "fumbleRecoveries": 5.0,
           "defTD": 0,
-          "pointsAllowed": 238.0
+          "pointsAllowed": 261.0
         },
         "participationComplete": true,
         "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
@@ -587,13 +587,32 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 3.0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 1.0,
+            "defTD": 0,
+            "pointsAllowed": 23.0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 7.0,
           "nflTeam": "LAR",
           "nflOpponent": "DAL",
           "rosters": []
@@ -3199,9 +3218,9 @@
     }
   ],
   "career": {
-    "weeks": 64,
-    "points": 399.0,
-    "average": 6.23,
+    "weeks": 65,
+    "points": 406.0,
+    "average": 6.25,
     "high": {
       "season": 2022,
       "week": 16,

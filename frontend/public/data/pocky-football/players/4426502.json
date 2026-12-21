@@ -22,7 +22,7 @@
       "team": "ATL"
     }
   },
-  "metadataGeneratedAt": "2026-12-20T05:36:20.895537+00:00",
+  "metadataGeneratedAt": "2026-12-21T05:21:13.049753+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,15 +47,15 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
+        "weeks": 14,
         "points": 204.7,
-        "average": 15.75,
+        "average": 14.62,
         "high": {
           "season": 2026,
           "week": 3,
           "points": 28.4
         },
-        "starts": 12,
+        "starts": 13,
         "starterPoints": 187.9
       },
       "seasonStats": {
@@ -656,13 +656,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 0.0,
           "nflTeam": "ATL",
           "nflOpponent": "WSH",
           "rosters": [
@@ -673,9 +692,9 @@
                 "logo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
               },
               "slot": "FLEX",
-              "points": null,
+              "points": 0.0,
               "nflTeam": "ATL",
-              "nflOpponent": null
+              "nflOpponent": "WSH"
             }
           ]
         },
@@ -4113,15 +4132,15 @@
     }
   ],
   "career": {
-    "weeks": 81,
+    "weeks": 82,
     "points": 1040.38,
-    "average": 12.84,
+    "average": 12.69,
     "high": {
       "season": 2024,
       "week": 18,
       "points": 40.7
     },
-    "starts": 51,
+    "starts": 52,
     "starterPoints": 724.6
   }
 }

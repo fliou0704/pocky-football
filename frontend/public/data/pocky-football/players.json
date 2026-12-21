@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T05:36:20.895537+00:00",
+  "generatedAt": "2026-12-21T05:21:13.049753+00:00",
   "seasons": [
     2021,
     2022,
@@ -13,8 +13,8 @@
   "sources": {
     "nflverse": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv",
-      "sha256": "a30cd383a353dd651432b7dce0ccdc5a97e0b7d169f2818b08510a51892ab6af",
-      "cachedAt": "2026-12-20T05:36:20.213449+00:00"
+      "sha256": "7c442c83dde6d10102d07dd4ec154b90a73ea95a9d542958f2626ba842ffc0d2",
+      "cachedAt": "2026-12-21T05:21:12.366431+00:00"
     }
   },
   "players": [
@@ -15900,7 +15900,6 @@
         "2026/lineups/12.json",
         "2026/lineups/13.json",
         "2026/lineups/14.json",
-        "2026/lineups/15.json",
         "2026/lineups/2.json",
         "2026/lineups/3.json",
         "2026/lineups/4.json",
@@ -37743,6 +37742,61 @@
         "team": "SF"
       },
       "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uy1bdu0dokosyzl4ohmi",
+      "headshotValidation": "valid",
+      "fieldSources": {
+        "name": "espn",
+        "position": "espn",
+        "positionGroup": "nflverse",
+        "heightInches": "nflverse",
+        "weightPounds": "nflverse",
+        "birthDate": "nflverse",
+        "college": "nflverse",
+        "jerseyNumber": "nflverse",
+        "nflTeam": "nflverse",
+        "rookieSeason": "nflverse",
+        "lastSeason": "nflverse",
+        "headshot": "nflverse"
+      }
+    },
+    {
+      "espnId": 4372780,
+      "entityType": "player",
+      "name": "Tommy Tremble",
+      "seasons": [
+        2026
+      ],
+      "observedIn": [
+        "2026/activity.json",
+        "2026/lineups/15.json",
+        "2026/teams.json"
+      ],
+      "match": {
+        "method": "nflverse_espn_id",
+        "sleeperEspnIdMatch": false,
+        "nflverseIdCollision": false
+      },
+      "position": "TE",
+      "positionGroup": "TE",
+      "heightInches": 76,
+      "weightPounds": 250,
+      "birthDate": "2000-06-02",
+      "college": "Notre Dame",
+      "jerseyNumber": "82",
+      "nflTeam": "CAR",
+      "rookieSeason": 2021,
+      "lastSeason": 2026,
+      "ids": {
+        "gsis": "00-0037005",
+        "nfl": "53512",
+        "pfr": "TremTo00"
+      },
+      "nflDraft": {
+        "year": 2021,
+        "round": 3,
+        "overallPick": 83,
+        "team": "CAR"
+      },
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/t7wjikfv09d3o1q7wjdx",
       "headshotValidation": "valid",
       "fieldSources": {
         "name": "espn",

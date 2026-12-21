@@ -22,7 +22,7 @@
       "team": "NO"
     }
   },
-  "metadataGeneratedAt": "2026-12-20T05:36:20.895537+00:00",
+  "metadataGeneratedAt": "2026-12-21T05:21:13.049753+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 102.6,
-        "average": 7.89,
+        "weeks": 14,
+        "points": 104.5,
+        "average": 7.46,
         "high": {
           "season": 2026,
           "week": 4,
@@ -71,11 +71,11 @@
         "points": 24.4,
         "fppg": 8.13,
         "nflStats": {
-          "rushAttempts": 51.0,
-          "rushYards": 159.0,
+          "rushAttempts": 55.0,
+          "rushYards": 165.0,
           "rushTD": 3.0,
-          "receptions": 32.0,
-          "recYards": 187.0,
+          "receptions": 33.0,
+          "recYards": 190.0,
           "recTD": 3.0
         },
         "participationComplete": true,
@@ -630,13 +630,32 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 4.0,
+            "rushYards": 6.0,
+            "rushTD": 0,
+            "receptions": 1.0,
+            "recYards": 3.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 1.9,
           "nflTeam": "NO",
           "nflOpponent": "TB",
           "rosters": []
@@ -4924,9 +4943,9 @@
     }
   ],
   "career": {
-    "weeks": 98,
-    "points": 1148.0,
-    "average": 11.71,
+    "weeks": 99,
+    "points": 1149.9,
+    "average": 11.62,
     "high": {
       "season": 2024,
       "week": 2,

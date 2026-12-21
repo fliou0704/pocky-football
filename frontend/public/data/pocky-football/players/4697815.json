@@ -22,7 +22,7 @@
       "team": "TB"
     }
   },
-  "metadataGeneratedAt": "2026-12-20T05:36:20.895537+00:00",
+  "metadataGeneratedAt": "2026-12-21T05:21:13.049753+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 82.0,
-        "average": 6.31,
+        "weeks": 14,
+        "points": 87.4,
+        "average": 6.24,
         "high": {
           "season": 2026,
           "week": 6,
@@ -74,8 +74,8 @@
           "rushAttempts": 74.0,
           "rushYards": 308.0,
           "rushTD": 1.0,
-          "receptions": 21.0,
-          "recYards": 142.0,
+          "receptions": 23.0,
+          "recYards": 176.0,
           "recTD": 2.0
         },
         "participationComplete": true,
@@ -642,13 +642,32 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 2.0,
+            "recYards": 34.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 5.4,
           "nflTeam": "WSH",
           "nflOpponent": "ATL",
           "rosters": []
@@ -4189,9 +4208,9 @@
     }
   ],
   "career": {
-    "weeks": 81,
-    "points": 831.6,
-    "average": 10.27,
+    "weeks": 82,
+    "points": 837.0,
+    "average": 10.21,
     "high": {
       "season": 2024,
       "week": 7,

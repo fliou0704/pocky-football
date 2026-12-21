@@ -8,7 +8,7 @@
     "nflTeam": "NYJ",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png"
   },
-  "metadataGeneratedAt": "2026-12-20T05:36:20.895537+00:00",
+  "metadataGeneratedAt": "2026-12-21T05:21:13.049753+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -37,9 +37,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 69.0,
-        "average": 5.31,
+        "weeks": 14,
+        "points": 79.0,
+        "average": 5.64,
         "high": {
           "season": 2026,
           "week": 5,
@@ -53,11 +53,11 @@
         "points": 0.0,
         "fppg": 0.0,
         "nflStats": {
-          "sacks": 37.0,
-          "defInterceptions": 5.0,
-          "fumbleRecoveries": 10.0,
+          "sacks": 39.0,
+          "defInterceptions": 7.0,
+          "fumbleRecoveries": 11.0,
           "defTD": 0,
-          "pointsAllowed": 314.0
+          "pointsAllowed": 328.0
         },
         "participationComplete": true,
         "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
@@ -491,13 +491,32 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 2.0,
+            "defInterceptions": 2.0,
+            "fumbleRecoveries": 1.0,
+            "defTD": 0,
+            "pointsAllowed": 14.0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 10.0,
           "nflTeam": "NYJ",
           "nflOpponent": "ARI",
           "rosters": []
@@ -2972,9 +2991,9 @@
     }
   ],
   "career": {
-    "weeks": 64,
-    "points": 439.0,
-    "average": 6.86,
+    "weeks": 65,
+    "points": 449.0,
+    "average": 6.91,
     "high": {
       "season": 2022,
       "week": 6,

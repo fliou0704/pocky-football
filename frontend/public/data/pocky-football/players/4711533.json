@@ -22,7 +22,7 @@
       "team": "MIA"
     }
   },
-  "metadataGeneratedAt": "2026-12-20T05:36:20.895537+00:00",
+  "metadataGeneratedAt": "2026-12-21T05:21:13.049753+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
+        "weeks": 14,
         "points": 127.7,
-        "average": 9.82,
+        "average": 9.12,
         "high": {
           "season": 2026,
           "week": 12,
@@ -630,13 +630,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "did_not_play",
+          "nflStats": {
+            "passAttempts": null,
+            "passYards": null,
+            "passTD": null,
+            "interceptions": null,
+            "rushAttempts": null,
+            "rushYards": null,
+            "rushTD": null,
+            "receptions": null,
+            "recYards": null,
+            "recTD": null,
+            "fgMade": null,
+            "fgAttempts": null,
+            "extraPoints": null,
+            "sacks": null,
+            "defInterceptions": null,
+            "fumbleRecoveries": null,
+            "defTD": null,
+            "pointsAllowed": null
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 0.0,
           "nflTeam": "MIA",
           "nflOpponent": "GB",
           "rosters": [
@@ -646,10 +665,10 @@
                 "name": "Good Christians Hate Sinners",
                 "logo": "data/pocky-football/team-logos/5fab3b832731a39a3558b5f2ef16465538bb9a79c9cb2bdc64fc7df9b13c2e68.webp"
               },
-              "slot": "FLEX",
-              "points": null,
+              "slot": "BE",
+              "points": 0.0,
               "nflTeam": "MIA",
-              "nflOpponent": null
+              "nflOpponent": "GB"
             }
           ]
         },
@@ -1480,9 +1499,9 @@
     }
   ],
   "career": {
-    "weeks": 30,
+    "weeks": 31,
     "points": 181.8,
-    "average": 6.06,
+    "average": 5.86,
     "high": {
       "season": 2026,
       "week": 12,

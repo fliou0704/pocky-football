@@ -22,7 +22,7 @@
       "team": "CLE"
     }
   },
-  "metadataGeneratedAt": "2026-12-20T05:36:20.895537+00:00",
+  "metadataGeneratedAt": "2026-12-21T05:21:13.049753+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 71.4,
-        "average": 5.49,
+        "weeks": 14,
+        "points": 79.6,
+        "average": 5.69,
         "high": {
           "season": 2026,
           "week": 14,
@@ -71,11 +71,11 @@
         "points": 0,
         "fppg": null,
         "nflStats": {
-          "rushAttempts": 36.0,
-          "rushYards": 160.0,
+          "rushAttempts": 45.0,
+          "rushYards": 208.0,
           "rushTD": 1.0,
-          "receptions": 26.0,
-          "recYards": 234.0,
+          "receptions": 28.0,
+          "recYards": 248.0,
           "recTD": 0
         },
         "participationComplete": true,
@@ -570,13 +570,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 9.0,
+            "rushYards": 48.0,
+            "rushTD": 0,
+            "receptions": 2.0,
+            "recYards": 14.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 8.2,
           "nflTeam": "CLE",
           "nflOpponent": "NYG",
           "rosters": [
@@ -587,9 +606,9 @@
                 "logo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp"
               },
               "slot": "BE",
-              "points": null,
+              "points": 8.2,
               "nflTeam": "CLE",
-              "nflOpponent": null
+              "nflOpponent": "NYG"
             }
           ]
         },
@@ -1322,9 +1341,9 @@
     }
   ],
   "career": {
-    "weeks": 30,
-    "points": 159.0,
-    "average": 5.3,
+    "weeks": 31,
+    "points": 167.2,
+    "average": 5.39,
     "high": {
       "season": 2025,
       "week": 1,

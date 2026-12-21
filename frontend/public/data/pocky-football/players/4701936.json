@@ -22,7 +22,7 @@
       "team": "GB"
     }
   },
-  "metadataGeneratedAt": "2026-12-20T05:36:20.895537+00:00",
+  "metadataGeneratedAt": "2026-12-21T05:21:13.049753+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,9 +47,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 231.8,
-        "average": 17.83,
+        "weeks": 14,
+        "points": 240.2,
+        "average": 17.16,
         "high": {
           "season": 2026,
           "week": 9,
@@ -63,10 +63,10 @@
         "points": 97.6,
         "fppg": 19.52,
         "nflStats": {
-          "receptions": 69.0,
-          "recYards": 1122.0,
+          "receptions": 73.0,
+          "recYards": 1160.0,
           "recTD": 8.0,
-          "rushYards": 6.0
+          "rushYards": 12.0
         },
         "participationComplete": true,
         "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
@@ -656,13 +656,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 1.0,
+            "rushYards": 6.0,
+            "rushTD": 0,
+            "receptions": 4.0,
+            "recYards": 38.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 8.4,
           "nflTeam": "GB",
           "nflOpponent": "MIA",
           "rosters": [
@@ -673,9 +692,9 @@
                 "logo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp"
               },
               "slot": "BE",
-              "points": null,
+              "points": 8.4,
               "nflTeam": "GB",
-              "nflOpponent": null
+              "nflOpponent": "MIA"
             }
           ]
         },
@@ -1503,9 +1522,9 @@
     }
   ],
   "career": {
-    "weeks": 30,
-    "points": 301.8,
-    "average": 10.06,
+    "weeks": 31,
+    "points": 310.2,
+    "average": 10.01,
     "high": {
       "season": 2026,
       "week": 9,

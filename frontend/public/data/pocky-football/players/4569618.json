@@ -22,7 +22,7 @@
       "team": "NYJ"
     }
   },
-  "metadataGeneratedAt": "2026-12-20T05:36:20.895537+00:00",
+  "metadataGeneratedAt": "2026-12-21T05:21:13.049753+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,25 +47,25 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 157.2,
-        "average": 12.09,
+        "weeks": 14,
+        "points": 174.9,
+        "average": 12.49,
         "high": {
           "season": 2026,
           "week": 3,
           "points": 26.7
         },
-        "starts": 13,
-        "starterPoints": 157.2
+        "starts": 14,
+        "starterPoints": 174.9
       },
       "seasonStats": {
         "gp": 14,
         "points": null,
         "fppg": null,
         "nflStats": {
-          "receptions": 62.0,
-          "recYards": 812.0,
-          "recTD": 3.0,
+          "receptions": 66.0,
+          "recYards": 889.0,
+          "recTD": 4.0,
           "rushYards": 0
         },
         "participationComplete": true,
@@ -656,13 +656,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 4.0,
+            "recYards": 77.0,
+            "recTD": 1.0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 17.7,
           "nflTeam": "NYJ",
           "nflOpponent": "ARI",
           "rosters": [
@@ -673,9 +692,9 @@
                 "logo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp"
               },
               "slot": "WR",
-              "points": null,
+              "points": 17.7,
               "nflTeam": "NYJ",
-              "nflOpponent": null
+              "nflOpponent": "ARI"
             }
           ]
         },
@@ -4113,15 +4132,15 @@
     }
   ],
   "career": {
-    "weeks": 81,
-    "points": 937.5,
-    "average": 11.57,
+    "weeks": 82,
+    "points": 955.2,
+    "average": 11.65,
     "high": {
       "season": 2022,
       "week": 2,
       "points": 30.0
     },
-    "starts": 60,
-    "starterPoints": 779.3
+    "starts": 61,
+    "starterPoints": 797.0
   }
 }

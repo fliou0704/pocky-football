@@ -22,7 +22,7 @@
       "team": "ARI"
     }
   },
-  "metadataGeneratedAt": "2026-12-20T05:36:20.895537+00:00",
+  "metadataGeneratedAt": "2026-12-21T05:21:13.049753+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,9 +47,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 71.4,
-        "average": 5.49,
+        "weeks": 14,
+        "points": 87.2,
+        "average": 6.23,
         "high": {
           "season": 2026,
           "week": 12,
@@ -63,9 +63,9 @@
         "points": 0,
         "fppg": null,
         "nflStats": {
-          "receptions": 24.0,
-          "recYards": 294.0,
-          "recTD": 3.0,
+          "receptions": 28.0,
+          "recYards": 352.0,
+          "recTD": 4.0,
           "rushYards": 0
         },
         "participationComplete": true,
@@ -644,13 +644,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 4.0,
+            "recYards": 58.0,
+            "recTD": 1.0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 15.8,
           "nflTeam": "HOU",
           "nflOpponent": "JAX",
           "rosters": [
@@ -661,9 +680,9 @@
                 "logo": "data/pocky-football/team-logos/5fab3b832731a39a3558b5f2ef16465538bb9a79c9cb2bdc64fc7df9b13c2e68.webp"
               },
               "slot": "BE",
-              "points": null,
+              "points": 15.8,
               "nflTeam": "HOU",
-              "nflOpponent": null
+              "nflOpponent": "JAX"
             }
           ]
         },
@@ -2475,9 +2494,9 @@
     }
   ],
   "career": {
-    "weeks": 47,
-    "points": 395.7,
-    "average": 8.42,
+    "weeks": 48,
+    "points": 411.5,
+    "average": 8.57,
     "high": {
       "season": 2024,
       "week": 2,

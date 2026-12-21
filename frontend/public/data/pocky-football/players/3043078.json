@@ -22,7 +22,7 @@
       "team": "TEN"
     }
   },
-  "metadataGeneratedAt": "2026-12-20T05:36:20.895537+00:00",
+  "metadataGeneratedAt": "2026-12-21T05:21:13.049753+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,27 +55,27 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 198.58,
-        "average": 15.28,
+        "weeks": 14,
+        "points": 211.98,
+        "average": 15.14,
         "high": {
           "season": 2026,
           "week": 1,
           "points": 35.3
         },
-        "starts": 13,
-        "starterPoints": 198.58
+        "starts": 14,
+        "starterPoints": 211.98
       },
       "seasonStats": {
         "gp": 13,
         "points": 198.58,
         "fppg": 15.28,
         "nflStats": {
-          "rushAttempts": 233.0,
-          "rushYards": 902.0,
-          "rushTD": 12.0,
-          "receptions": 22.0,
-          "recYards": 105.0,
+          "rushAttempts": 243.0,
+          "rushYards": 942.0,
+          "rushTD": 13.0,
+          "receptions": 25.0,
+          "recYards": 109.0,
           "recTD": 1.0
         },
         "participationComplete": true,
@@ -666,13 +666,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 10.0,
+            "rushYards": 40.0,
+            "rushTD": 1.0,
+            "receptions": 3.0,
+            "recYards": 4.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 13.4,
           "nflTeam": "BAL",
           "nflOpponent": "PIT",
           "rosters": [
@@ -683,9 +702,9 @@
                 "logo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp"
               },
               "slot": "RB",
-              "points": null,
+              "points": 13.4,
               "nflTeam": "BAL",
-              "nflOpponent": null
+              "nflOpponent": "PIT"
             }
           ]
         },
@@ -4967,15 +4986,15 @@
     }
   ],
   "career": {
-    "weeks": 98,
-    "points": 1557.2,
-    "average": 15.89,
+    "weeks": 99,
+    "points": 1570.6,
+    "average": 15.86,
     "high": {
       "season": 2021,
       "week": 2,
       "points": 47.7
     },
-    "starts": 85,
-    "starterPoints": 1479.4
+    "starts": 86,
+    "starterPoints": 1492.8
   }
 }

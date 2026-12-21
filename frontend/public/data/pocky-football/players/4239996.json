@@ -22,7 +22,7 @@
       "team": "JAX"
     }
   },
-  "metadataGeneratedAt": "2026-12-20T05:36:20.895537+00:00",
+  "metadataGeneratedAt": "2026-12-21T05:21:13.049753+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 85.1,
-        "average": 6.55,
+        "weeks": 14,
+        "points": 99.5,
+        "average": 7.11,
         "high": {
           "season": 2026,
           "week": 14,
@@ -71,11 +71,11 @@
         "points": 78.7,
         "fppg": 11.24,
         "nflStats": {
-          "rushAttempts": 94.0,
-          "rushYards": 405.0,
-          "rushTD": 1.0,
-          "receptions": 23.0,
-          "recYards": 136.0,
+          "rushAttempts": 107.0,
+          "rushYards": 451.0,
+          "rushTD": 2.0,
+          "receptions": 26.0,
+          "recYards": 144.0,
           "recTD": 0
         },
         "participationComplete": true,
@@ -666,13 +666,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 13.0,
+            "rushYards": 46.0,
+            "rushTD": 1.0,
+            "receptions": 3.0,
+            "recYards": 8.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 14.4,
           "nflTeam": "NO",
           "nflOpponent": "TB",
           "rosters": [
@@ -682,10 +701,10 @@
                 "name": "Brian's Original Fried Haddock",
                 "logo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp"
               },
-              "slot": "FLEX",
-              "points": null,
+              "slot": "BE",
+              "points": 14.4,
               "nflTeam": "NO",
-              "nflOpponent": null
+              "nflOpponent": "TB"
             }
           ]
         },
@@ -4131,9 +4150,9 @@
     }
   ],
   "career": {
-    "weeks": 81,
-    "points": 956.7,
-    "average": 11.81,
+    "weeks": 82,
+    "points": 971.1,
+    "average": 11.84,
     "high": {
       "season": 2023,
       "week": 5,

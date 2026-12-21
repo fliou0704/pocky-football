@@ -22,7 +22,7 @@
       "team": "DEN"
     }
   },
-  "metadataGeneratedAt": "2026-12-20T05:36:20.895537+00:00",
+  "metadataGeneratedAt": "2026-12-21T05:21:13.049753+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,27 +55,27 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 232.3,
-        "average": 17.87,
+        "weeks": 14,
+        "points": 242.1,
+        "average": 17.29,
         "high": {
           "season": 2026,
           "week": 12,
           "points": 33.3
         },
-        "starts": 13,
-        "starterPoints": 232.3
+        "starts": 14,
+        "starterPoints": 242.1
       },
       "seasonStats": {
         "gp": 13,
         "points": 232.3,
         "fppg": 17.87,
         "nflStats": {
-          "rushAttempts": 231.0,
-          "rushYards": 892.0,
+          "rushAttempts": 246.0,
+          "rushYards": 957.0,
           "rushTD": 12.0,
-          "receptions": 34.0,
-          "recYards": 191.0,
+          "receptions": 36.0,
+          "recYards": 204.0,
           "recTD": 3.0
         },
         "participationComplete": true,
@@ -666,13 +666,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 15.0,
+            "rushYards": 65.0,
+            "rushTD": 0,
+            "receptions": 2.0,
+            "recYards": 13.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 9.8,
           "nflTeam": "DAL",
           "nflOpponent": "LAR",
           "rosters": [
@@ -683,9 +702,9 @@
                 "logo": "data/pocky-football/team-logos/52961a8fa3c825dafddd4bbc1a77f78ae42496d74055855682046fe1d88e816e.svg"
               },
               "slot": "RB",
-              "points": null,
+              "points": 9.8,
               "nflTeam": "DAL",
-              "nflOpponent": null
+              "nflOpponent": "LAR"
             }
           ]
         },
@@ -4820,15 +4839,15 @@
     }
   ],
   "career": {
-    "weeks": 98,
-    "points": 1059.1,
-    "average": 10.81,
+    "weeks": 99,
+    "points": 1068.9,
+    "average": 10.8,
     "high": {
       "season": 2026,
       "week": 12,
       "points": 33.3
     },
-    "starts": 53,
-    "starterPoints": 728.3
+    "starts": 54,
+    "starterPoints": 738.1
   }
 }

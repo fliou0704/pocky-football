@@ -8,7 +8,7 @@
     "nflTeam": "DEN",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png"
   },
-  "metadataGeneratedAt": "2026-12-20T05:36:20.895537+00:00",
+  "metadataGeneratedAt": "2026-12-21T05:21:13.049753+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -37,27 +37,27 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 89.0,
-        "average": 6.85,
+        "weeks": 14,
+        "points": 94.0,
+        "average": 6.71,
         "high": {
           "season": 2026,
           "week": 5,
           "points": 14.0
         },
-        "starts": 9,
-        "starterPoints": 80.0
+        "starts": 10,
+        "starterPoints": 85.0
       },
       "seasonStats": {
         "gp": 9,
         "points": 80.0,
         "fppg": 8.89,
         "nflStats": {
-          "sacks": 37.0,
-          "defInterceptions": 9.0,
+          "sacks": 42.0,
+          "defInterceptions": 10.0,
           "fumbleRecoveries": 5.0,
           "defTD": 2.0,
-          "pointsAllowed": 257.0
+          "pointsAllowed": 287.0
         },
         "participationComplete": true,
         "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
@@ -647,13 +647,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 5.0,
+            "defInterceptions": 1.0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 30.0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 5.0,
           "nflTeam": "DEN",
           "nflOpponent": "LV",
           "rosters": [
@@ -664,9 +683,9 @@
                 "logo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp"
               },
               "slot": "D/ST",
-              "points": null,
+              "points": 5.0,
               "nflTeam": "DEN",
-              "nflOpponent": null
+              "nflOpponent": "LV"
             }
           ]
         },
@@ -4075,15 +4094,15 @@
     }
   ],
   "career": {
-    "weeks": 81,
-    "points": 611.0,
-    "average": 7.54,
+    "weeks": 82,
+    "points": 616.0,
+    "average": 7.51,
     "high": {
       "season": 2024,
       "week": 7,
       "points": 21.0
     },
-    "starts": 60,
-    "starterPoints": 477.0
+    "starts": 61,
+    "starterPoints": 482.0
   }
 }

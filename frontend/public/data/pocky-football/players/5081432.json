@@ -22,7 +22,7 @@
       "team": "WAS"
     }
   },
-  "metadataGeneratedAt": "2026-12-20T05:36:20.895537+00:00",
+  "metadataGeneratedAt": "2026-12-21T05:21:13.049753+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,9 +47,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 101.0,
-        "average": 7.77,
+        "weeks": 14,
+        "points": 115.6,
+        "average": 8.26,
         "high": {
           "season": 2026,
           "week": 11,
@@ -63,9 +63,9 @@
         "points": 38.8,
         "fppg": 12.93,
         "nflStats": {
-          "receptions": 41.0,
-          "recYards": 480.0,
-          "recTD": 2.0,
+          "receptions": 45.0,
+          "recYards": 526.0,
+          "recTD": 3.0,
           "rushYards": 0
         },
         "participationComplete": true,
@@ -572,13 +572,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 4.0,
+            "recYards": 46.0,
+            "recTD": 1.0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 14.6,
           "nflTeam": "WSH",
           "nflOpponent": "ATL",
           "rosters": [
@@ -589,9 +608,9 @@
                 "logo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg"
               },
               "slot": "BE",
-              "points": null,
+              "points": 14.6,
               "nflTeam": "WSH",
-              "nflOpponent": null
+              "nflOpponent": "ATL"
             }
           ]
         },
@@ -688,9 +707,9 @@
     }
   ],
   "career": {
-    "weeks": 13,
-    "points": 101.0,
-    "average": 7.77,
+    "weeks": 14,
+    "points": 115.6,
+    "average": 8.26,
     "high": {
       "season": 2026,
       "week": 11,

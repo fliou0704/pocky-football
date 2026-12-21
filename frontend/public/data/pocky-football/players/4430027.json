@@ -22,7 +22,7 @@
       "team": "DET"
     }
   },
-  "metadataGeneratedAt": "2026-12-20T05:36:20.895537+00:00",
+  "metadataGeneratedAt": "2026-12-21T05:21:13.049753+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -43,9 +43,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 130.4,
-        "average": 10.03,
+        "weeks": 14,
+        "points": 136.7,
+        "average": 9.76,
         "high": {
           "season": 2026,
           "week": 4,
@@ -59,8 +59,8 @@
         "points": 106.2,
         "fppg": 9.65,
         "nflStats": {
-          "receptions": 49.0,
-          "recYards": 572.0,
+          "receptions": 54.0,
+          "recYards": 585.0,
           "recTD": 4.0
         },
         "participationComplete": true,
@@ -651,13 +651,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 5.0,
+            "recYards": 13.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 6.3,
           "nflTeam": "DET",
           "nflOpponent": "MIN",
           "rosters": [
@@ -668,9 +687,9 @@
                 "logo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg"
               },
               "slot": "BE",
-              "points": null,
+              "points": 6.3,
               "nflTeam": "DET",
-              "nflOpponent": null
+              "nflOpponent": "MIN"
             }
           ]
         },
@@ -3271,9 +3290,9 @@
     }
   ],
   "career": {
-    "weeks": 64,
-    "points": 651.2,
-    "average": 10.18,
+    "weeks": 65,
+    "points": 657.5,
+    "average": 10.12,
     "high": {
       "season": 2023,
       "week": 13,

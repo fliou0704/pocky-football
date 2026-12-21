@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "season": 2026,
-  "generatedAt": "2026-12-20T05:36:15.516556+00:00",
+  "generatedAt": "2026-12-21T05:21:05.518853+00:00",
   "coverage": {
     "complete": true,
     "status": "independently_verified_counts",
@@ -56,26 +56,26 @@
     "playerUniverseSweepCompleted": true,
     "playerUniverseReturnedCount": 1069,
     "knownPlayerCoverageCompleted": true,
-    "requestedPlayerCount": 247,
+    "requestedPlayerCount": 248,
     "returnedPlayerCount": 1069,
     "missingPlayerCount": 0,
     "failedCardPlayerCount": 0,
     "unknownPlayerNames": 0,
-    "sourceEventCount": 783,
+    "sourceEventCount": 787,
     "sourceUniqueCounts": {
-      "period": 782,
-      "playercard": 313
+      "period": 786,
+      "playercard": 314
     },
-    "sourceAppearances": 1249,
-    "repeatedSourceIdAppearancesMerged": 466,
-    "overlappingSourceIds": 312,
+    "sourceAppearances": 1263,
+    "repeatedSourceIdAppearancesMerged": 476,
+    "overlappingSourceIds": 313,
     "playercardOnlyExecutedCounts": {
       "trade": 1
     },
     "executedPayloadConflictCount": 0,
     "excludedSourceCounts": {
       "FUTURE_ROSTER:EXECUTED": 52,
-      "ROSTER:EXECUTED": 394,
+      "ROSTER:EXECUTED": 397,
       "TRADE_ACCEPT:unspecified": 1,
       "TRADE_DECLINE:EXECUTED": 3,
       "TRADE_PROPOSAL:CANCELED": 1,
@@ -84,9 +84,9 @@
       "WAIVER:FAILED_PLAYERALREADYDROPPED": 4,
       "WAIVER:PENDING": 10
     },
-    "executedMovementCount": 313,
+    "executedMovementCount": 314,
     "firstTimestamp": "2026-09-08T23:52:26.964000+00:00",
-    "lastTimestamp": "2026-12-20T04:17:29.167000+00:00",
+    "lastTimestamp": "2026-12-20T11:46:37.616000+00:00",
     "usesFaab": false,
     "independentCounters": {
       "available": true,
@@ -124,13 +124,13 @@
         {
           "teamId": 3,
           "source": {
-            "acquisitions": 16,
-            "drops": 15,
+            "acquisitions": 17,
+            "drops": 16,
             "trades": 0
           },
           "observed": {
-            "acquisitions": 16,
-            "drops": 15,
+            "acquisitions": 17,
+            "drops": 16,
             "trades": 0
           },
           "acquisitionPeriodDifferences": []
@@ -244,7 +244,7 @@
     "limitation": "Counts verify quantities, not every historical detail. Historical acquisition counters differ for some boundary-period moves; discrepancies remain explicit. No failed claims, private member IDs, or inferred historical waiver priority are published.",
     "communicationFeed": {
       "status": "returned",
-      "topicCount": 153,
+      "topicCount": 154,
       "usedForExecutedMovements": false
     },
     "draft": {
@@ -268,8 +268,8 @@
     "semanticDuplicateGroups": [],
     "issues": [],
     "ownership": {
-      "arrivalsChecked": 291,
-      "departuresChecked": 124,
+      "arrivalsChecked": 292,
+      "departuresChecked": 125,
       "reAcquisitionsChecked": 44,
       "anomalies": [],
       "scope": "Executed movement chain including drafts; internal sanity check, not an independent roster reconstruction."
@@ -8028,6 +8028,34 @@
             {
               "playerId": 4362619,
               "name": "Chris Rodriguez Jr."
+            }
+          ]
+        }
+      ],
+      "faab": null,
+      "waiverType": null
+    },
+    {
+      "id": "event-a5d77157f7f31d971d8c",
+      "season": 2026,
+      "timestamp": "2026-12-20T11:46:37.616000+00:00",
+      "timestampKind": "proposed",
+      "type": "free_agent_add",
+      "week": 15,
+      "status": "executed",
+      "teams": [
+        {
+          "teamId": 3,
+          "playersAdded": [
+            {
+              "playerId": 4372780,
+              "name": "Tommy Tremble"
+            }
+          ],
+          "playersDropped": [
+            {
+              "playerId": 3116365,
+              "name": "Mark Andrews"
             }
           ]
         }

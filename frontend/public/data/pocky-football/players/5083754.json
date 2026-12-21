@@ -22,7 +22,7 @@
       "team": "DAL"
     }
   },
-  "metadataGeneratedAt": "2026-12-20T05:36:20.895537+00:00",
+  "metadataGeneratedAt": "2026-12-21T05:21:13.049753+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,9 +47,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 112.3,
-        "average": 8.64,
+        "weeks": 14,
+        "points": 120.5,
+        "average": 8.61,
         "high": {
           "season": 2026,
           "week": 10,
@@ -63,8 +63,8 @@
         "points": 2.1,
         "fppg": 2.1,
         "nflStats": {
-          "receptions": 43.0,
-          "recYards": 510.0,
+          "receptions": 48.0,
+          "recYards": 542.0,
           "recTD": 3.0,
           "rushYards": 3.0
         },
@@ -560,13 +560,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 5.0,
+            "recYards": 32.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 8.2,
           "nflTeam": "DAL",
           "nflOpponent": "LAR",
           "rosters": [
@@ -577,9 +596,9 @@
                 "logo": "data/pocky-football/team-logos/5fab3b832731a39a3558b5f2ef16465538bb9a79c9cb2bdc64fc7df9b13c2e68.webp"
               },
               "slot": "BE",
-              "points": null,
+              "points": 8.2,
               "nflTeam": "DAL",
-              "nflOpponent": null
+              "nflOpponent": "LAR"
             }
           ]
         },
@@ -675,9 +694,9 @@
     }
   ],
   "career": {
-    "weeks": 13,
-    "points": 112.3,
-    "average": 8.64,
+    "weeks": 14,
+    "points": 120.5,
+    "average": 8.61,
     "high": {
       "season": 2026,
       "week": 10,

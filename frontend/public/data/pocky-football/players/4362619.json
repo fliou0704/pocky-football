@@ -22,7 +22,7 @@
       "team": "WAS"
     }
   },
-  "metadataGeneratedAt": "2026-12-20T05:36:20.895537+00:00",
+  "metadataGeneratedAt": "2026-12-21T05:21:13.049753+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 85.0,
-        "average": 6.54,
+        "weeks": 14,
+        "points": 86.5,
+        "average": 6.18,
         "high": {
           "season": 2026,
           "week": 12,
@@ -71,8 +71,8 @@
         "points": 3.2,
         "fppg": 1.6,
         "nflStats": {
-          "rushAttempts": 82.0,
-          "rushYards": 316.0,
+          "rushAttempts": 86.0,
+          "rushYards": 331.0,
           "rushTD": 7.0,
           "receptions": 6.0,
           "recYards": 54.0,
@@ -570,13 +570,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 4.0,
+            "rushYards": 15.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 1.5,
           "nflTeam": "JAX",
           "nflOpponent": "HOU",
           "rosters": []
@@ -720,9 +739,9 @@
     }
   ],
   "career": {
-    "weeks": 13,
-    "points": 85.0,
-    "average": 6.54,
+    "weeks": 14,
+    "points": 86.5,
+    "average": 6.18,
     "high": {
       "season": 2026,
       "week": 12,

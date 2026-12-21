@@ -22,7 +22,7 @@
       "team": "GB"
     }
   },
-  "metadataGeneratedAt": "2026-12-20T05:36:20.895537+00:00",
+  "metadataGeneratedAt": "2026-12-21T05:21:13.049753+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -51,9 +51,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 257.48,
-        "average": 19.81,
+        "weeks": 14,
+        "points": 284.78,
+        "average": 20.34,
         "high": {
           "season": 2026,
           "week": 9,
@@ -67,11 +67,11 @@
         "points": 105.7,
         "fppg": 21.14,
         "nflStats": {
-          "passYards": 3662.0,
-          "passTD": 27.0,
+          "passYards": 3877.0,
+          "passTD": 29.0,
           "interceptions": 10.0,
-          "rushYards": 30.0,
-          "rushTD": 3.0
+          "rushYards": 77.0,
+          "rushTD": 4.0
         },
         "participationComplete": true,
         "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
@@ -601,13 +601,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 31.0,
+            "passYards": 215.0,
+            "passTD": 2.0,
+            "interceptions": 0,
+            "rushAttempts": 6.0,
+            "rushYards": 47.0,
+            "rushTD": 1.0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 27.3,
           "nflTeam": "GB",
           "nflOpponent": "MIA",
           "rosters": [
@@ -618,9 +637,9 @@
                 "logo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp"
               },
               "slot": "BE",
-              "points": null,
+              "points": 27.3,
               "nflTeam": "GB",
-              "nflOpponent": null
+              "nflOpponent": "MIA"
             }
           ]
         },
@@ -3310,9 +3329,9 @@
     }
   ],
   "career": {
-    "weeks": 64,
-    "points": 1045.54,
-    "average": 16.34,
+    "weeks": 65,
+    "points": 1072.84,
+    "average": 16.51,
     "high": {
       "season": 2026,
       "week": 9,

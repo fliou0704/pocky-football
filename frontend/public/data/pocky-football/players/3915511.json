@@ -22,7 +22,7 @@
       "team": "CIN"
     }
   },
-  "metadataGeneratedAt": "2026-12-20T05:36:20.895537+00:00",
+  "metadataGeneratedAt": "2026-12-21T05:21:13.049753+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -51,9 +51,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 296.26,
-        "average": 22.79,
+        "weeks": 14,
+        "points": 312.44,
+        "average": 22.32,
         "high": {
           "season": 2026,
           "week": 8,
@@ -67,10 +67,10 @@
         "points": 173.24,
         "fppg": 21.66,
         "nflStats": {
-          "passYards": 3759.0,
-          "passTD": 30.0,
-          "interceptions": 7.0,
-          "rushYards": 139.0,
+          "passYards": 4016.0,
+          "passTD": 32.0,
+          "interceptions": 8.0,
+          "rushYards": 138.0,
           "rushTD": 5.0
         },
         "participationComplete": true,
@@ -661,13 +661,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 37.0,
+            "passYards": 257.0,
+            "passTD": 2.0,
+            "interceptions": 1.0,
+            "rushAttempts": 1.0,
+            "rushYards": -1.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 16.18,
           "nflTeam": "CIN",
           "nflOpponent": "CAR",
           "rosters": [
@@ -678,9 +697,9 @@
                 "logo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg"
               },
               "slot": "BE",
-              "points": null,
+              "points": 16.18,
               "nflTeam": "CIN",
-              "nflOpponent": null
+              "nflOpponent": "CAR"
             }
           ]
         },
@@ -4938,9 +4957,9 @@
     }
   ],
   "career": {
-    "weeks": 97,
-    "points": 1615.64,
-    "average": 16.66,
+    "weeks": 98,
+    "points": 1631.82,
+    "average": 16.65,
     "high": {
       "season": 2026,
       "week": 8,
