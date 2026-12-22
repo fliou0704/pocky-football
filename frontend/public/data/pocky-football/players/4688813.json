@@ -22,7 +22,7 @@
       "team": "IND"
     }
   },
-  "metadataGeneratedAt": "2026-12-22T05:26:14.220316+00:00",
+  "metadataGeneratedAt": "2026-12-22T20:12:58.381471+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -59,9 +59,9 @@
         "starterPoints": 42.8
       },
       "seasonStats": {
-        "gp": 6,
-        "points": 41.2,
-        "fppg": 6.87,
+        "gp": 7,
+        "points": 42.8,
+        "fppg": 6.11,
         "nflStats": {
           "receptions": 53.0,
           "recYards": 588.0,
@@ -698,7 +698,7 @@
           },
           "season": 2026,
           "week": 15,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 1.6,
           "nflTeam": "KC",
@@ -727,7 +727,19 @@
           "points": null,
           "nflTeam": "KC",
           "nflOpponent": "SF",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 3,
+                "name": "Good Christians Hate Sinners",
+                "logo": "data/pocky-football/team-logos/5fab3b832731a39a3558b5f2ef16465538bb9a79c9cb2bdc64fc7df9b13c2e68.webp"
+              },
+              "slot": "FLEX",
+              "points": null,
+              "nflTeam": "KC",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -776,7 +788,8 @@
             12,
             13,
             14,
-            15
+            15,
+            16
           ],
           "evidence": [
             "current_roster",

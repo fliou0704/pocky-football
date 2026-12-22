@@ -22,7 +22,7 @@
       "team": "TB"
     }
   },
-  "metadataGeneratedAt": "2026-12-22T05:26:14.220316+00:00",
+  "metadataGeneratedAt": "2026-12-22T20:12:58.381471+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -511,7 +511,7 @@
           },
           "season": 2026,
           "week": 15,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 3.9,
           "nflTeam": "TB",
@@ -540,7 +540,19 @@
           "points": null,
           "nflTeam": "TB",
           "nflOpponent": "ATL",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 3,
+                "name": "Good Christians Hate Sinners",
+                "logo": "data/pocky-football/team-logos/5fab3b832731a39a3558b5f2ef16465538bb9a79c9cb2bdc64fc7df9b13c2e68.webp"
+              },
+              "slot": "BE",
+              "points": null,
+              "nflTeam": "TB",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -575,7 +587,8 @@
             "logo": "data/pocky-football/team-logos/5fab3b832731a39a3558b5f2ef16465538bb9a79c9cb2bdc64fc7df9b13c2e68.webp"
           },
           "weeks": [
-            15
+            15,
+            16
           ],
           "evidence": [
             "current_roster",

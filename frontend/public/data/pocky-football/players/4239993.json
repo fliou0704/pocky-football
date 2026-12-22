@@ -22,7 +22,7 @@
       "team": "CIN"
     }
   },
-  "metadataGeneratedAt": "2026-12-22T05:26:14.220316+00:00",
+  "metadataGeneratedAt": "2026-12-22T20:12:58.381471+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -59,9 +59,9 @@
         "starterPoints": 212.9
       },
       "seasonStats": {
-        "gp": 12,
-        "points": 191.3,
-        "fppg": 15.94,
+        "gp": 13,
+        "points": 212.9,
+        "fppg": 16.38,
         "nflStats": {
           "receptions": 64.0,
           "recYards": 1009.0,
@@ -679,7 +679,7 @@
           },
           "season": 2026,
           "week": 15,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 21.6,
           "nflTeam": "CIN",
@@ -708,7 +708,19 @@
           "points": null,
           "nflTeam": "CIN",
           "nflOpponent": "IND",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 15,
+                "name": "Gibb me dak",
+                "logo": "data/pocky-football/team-logos/6b6c4939f9e8ccf128fdc02b01b352c60b9ef0e94c3736c7dc5faf96ffa2b6d5.webp"
+              },
+              "slot": "WR",
+              "points": null,
+              "nflTeam": "CIN",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -757,7 +769,8 @@
             12,
             13,
             14,
-            15
+            15,
+            16
           ],
           "evidence": [
             "current_roster",

@@ -22,7 +22,7 @@
       "team": "JAX"
     }
   },
-  "metadataGeneratedAt": "2026-12-22T05:26:14.220316+00:00",
+  "metadataGeneratedAt": "2026-12-22T20:12:58.381471+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
         "starterPoints": 127.0
       },
       "seasonStats": {
-        "gp": 11,
-        "points": 115.0,
-        "fppg": 10.45,
+        "gp": 12,
+        "points": 127.0,
+        "fppg": 10.58,
         "nflStats": {
           "fgMade": 31.0,
           "fgAttempts": 33.0,
@@ -638,7 +638,7 @@
           },
           "season": 2026,
           "week": 15,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 12.0,
           "nflTeam": "JAX",
@@ -667,7 +667,19 @@
           "points": null,
           "nflTeam": "JAX",
           "nflOpponent": "DAL",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 15,
+                "name": "Gibb me dak",
+                "logo": "data/pocky-football/team-logos/6b6c4939f9e8ccf128fdc02b01b352c60b9ef0e94c3736c7dc5faf96ffa2b6d5.webp"
+              },
+              "slot": "K",
+              "points": null,
+              "nflTeam": "JAX",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -727,7 +739,8 @@
             12,
             13,
             14,
-            15
+            15,
+            16
           ],
           "evidence": [
             "current_roster",

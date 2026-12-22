@@ -22,7 +22,7 @@
       "team": "DEN"
     }
   },
-  "metadataGeneratedAt": "2026-12-22T05:26:14.220316+00:00",
+  "metadataGeneratedAt": "2026-12-22T20:12:58.381471+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -63,9 +63,9 @@
         "starterPoints": 49.68
       },
       "seasonStats": {
-        "gp": 3,
-        "points": 28.64,
-        "fppg": 9.55,
+        "gp": 4,
+        "points": 49.68,
+        "fppg": 12.42,
         "nflStats": {
           "passYards": 3022.0,
           "passTD": 19.0,
@@ -660,7 +660,7 @@
           },
           "season": 2026,
           "week": 15,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 21.04,
           "nflTeam": "DEN",
@@ -689,7 +689,19 @@
           "points": null,
           "nflTeam": "DEN",
           "nflOpponent": "BUF",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 13,
+                "name": "The Trenches PerryG",
+                "logo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
+              },
+              "slot": "QB",
+              "points": null,
+              "nflTeam": "DEN",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -749,7 +761,8 @@
             6,
             7,
             8,
-            15
+            15,
+            16
           ],
           "evidence": [
             "current_roster",

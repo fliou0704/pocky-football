@@ -2230,6 +2230,137 @@
           "count": 3
         }
       ]
+    },
+    "15": {
+      "week": 15,
+      "phase": "playoffs",
+      "topTeam": {
+        "teamId": 11,
+        "points": 122.98,
+        "rank": 1
+      },
+      "leaderboard": [
+        {
+          "teamId": 11,
+          "points": 122.98,
+          "rank": 1
+        },
+        {
+          "teamId": 1,
+          "points": 122.5,
+          "rank": 2
+        },
+        {
+          "teamId": 16,
+          "points": 111.44,
+          "rank": 3
+        },
+        {
+          "teamId": 5,
+          "points": 111.0,
+          "rank": 4
+        },
+        {
+          "teamId": 13,
+          "points": 104.44,
+          "rank": 5
+        },
+        {
+          "teamId": 3,
+          "points": 103.94,
+          "rank": 6
+        },
+        {
+          "teamId": 12,
+          "points": 94.86,
+          "rank": 7
+        },
+        {
+          "teamId": 6,
+          "points": 92.0,
+          "rank": 8
+        }
+      ],
+      "topPlayers": [
+        {
+          "playerId": 4685472,
+          "name": "Tetairoa McMillan",
+          "slot": "WR",
+          "nflTeam": "CAR",
+          "position": "WR",
+          "points": 34.1,
+          "nflOpponent": "CIN",
+          "teamId": 2,
+          "bench": false
+        },
+        {
+          "playerId": 3918298,
+          "name": "Josh Allen",
+          "slot": "QB",
+          "nflTeam": "BUF",
+          "position": "QB",
+          "points": 32.54,
+          "nflOpponent": "CHI",
+          "teamId": 3,
+          "bench": false
+        },
+        {
+          "playerId": 4431611,
+          "name": "Caleb Williams",
+          "slot": "BE",
+          "nflTeam": "CHI",
+          "position": "QB",
+          "points": 32.54,
+          "nflOpponent": "BUF",
+          "teamId": 3,
+          "bench": true
+        },
+        {
+          "playerId": 4685720,
+          "name": "Bryce Young",
+          "slot": "QB",
+          "nflTeam": "CAR",
+          "position": "QB",
+          "points": 30.5,
+          "nflOpponent": "CIN",
+          "teamId": 5,
+          "bench": false
+        },
+        {
+          "playerId": 4429795,
+          "name": "Jahmyr Gibbs",
+          "slot": "RB",
+          "nflTeam": "DET",
+          "position": "RB",
+          "points": 30.2,
+          "nflOpponent": "MIN",
+          "teamId": 15,
+          "bench": false
+        }
+      ],
+      "awards": [
+        {
+          "id": "2026-15-1-11",
+          "match": {
+            "week": 15,
+            "homeTeamId": 1,
+            "awayTeamId": 11,
+            "homeScore": 122.5,
+            "awayScore": 122.98,
+            "status": "final",
+            "winnerTeamId": 11,
+            "bracket": "championship",
+            "phase": "playoffs",
+            "roundLabel": "Playoffs — Semifinal",
+            "isPlayoff": true,
+            "isBye": false
+          },
+          "labels": [
+            "Closest Matchup"
+          ]
+        }
+      ],
+      "stories": []
     }
   },
   "previews": {
@@ -2247,11 +2378,8 @@
     "12": {},
     "13": {},
     "14": {},
-    "15": {
-      "2026-15-3-6": [
-        "Rivalry Tied 5–5"
-      ]
-    }
+    "15": {},
+    "16": {}
   },
   "rules": {
     "topTwo": "Requires unique first and second scores; ambiguous ties omitted.",

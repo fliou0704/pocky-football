@@ -8,7 +8,7 @@
     "nflTeam": "BAL",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png"
   },
-  "metadataGeneratedAt": "2026-12-22T05:26:14.220316+00:00",
+  "metadataGeneratedAt": "2026-12-22T20:12:58.381471+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -49,9 +49,9 @@
         "starterPoints": 45.0
       },
       "seasonStats": {
-        "gp": 6,
-        "points": 35.0,
-        "fppg": 5.83,
+        "gp": 7,
+        "points": 45.0,
+        "fppg": 6.43,
         "nflStats": {
           "sacks": 37.0,
           "defInterceptions": 5.0,
@@ -598,7 +598,7 @@
           },
           "season": 2026,
           "week": 15,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 10.0,
           "nflTeam": "BAL",
@@ -627,7 +627,19 @@
           "points": null,
           "nflTeam": "BAL",
           "nflOpponent": "CLE",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Juwan's Team",
+                "logo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg"
+              },
+              "slot": "D/ST",
+              "points": null,
+              "nflTeam": "BAL",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -676,7 +688,8 @@
             "logo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg"
           },
           "weeks": [
-            15
+            15,
+            16
           ],
           "evidence": [
             "current_roster",

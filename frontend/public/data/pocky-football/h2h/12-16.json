@@ -6,11 +6,33 @@
       "teamBId": 16,
       "summary": {
         "wins": 7,
-        "losses": 4,
+        "losses": 5,
         "ties": 0,
-        "total": 11
+        "total": 12
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 15,
+          "teamAId": 12,
+          "teamBId": 16,
+          "teamA": {
+            "teamId": 12,
+            "name": "semanto gay and kissed allen ",
+            "logo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp"
+          },
+          "teamB": {
+            "teamId": 16,
+            "name": "Eat the Booty Like Groceries",
+            "logo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp"
+          },
+          "teamAScore": 94.86,
+          "teamBScore": 111.44,
+          "result": "L",
+          "isPlayoff": true,
+          "roundLabel": "Losers Consolation",
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 11,
@@ -264,9 +286,9 @@
       "seasonSummaries": {
         "2026": {
           "wins": 1,
-          "losses": 1,
+          "losses": 2,
           "ties": 0,
-          "total": 2
+          "total": 3
         },
         "2025": {
           "wins": 1,
@@ -301,21 +323,43 @@
       },
       "playoffSummary": {
         "wins": 2,
-        "losses": 0,
+        "losses": 1,
         "ties": 0,
-        "total": 2
+        "total": 3
       }
     },
     "16": {
       "teamAId": 16,
       "teamBId": 12,
       "summary": {
-        "wins": 4,
+        "wins": 5,
         "losses": 7,
         "ties": 0,
-        "total": 11
+        "total": 12
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 15,
+          "teamAId": 16,
+          "teamBId": 12,
+          "teamA": {
+            "teamId": 16,
+            "name": "Eat the Booty Like Groceries",
+            "logo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp"
+          },
+          "teamB": {
+            "teamId": 12,
+            "name": "semanto gay and kissed allen ",
+            "logo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp"
+          },
+          "teamAScore": 111.44,
+          "teamBScore": 94.86,
+          "result": "W",
+          "isPlayoff": true,
+          "roundLabel": "Losers Consolation",
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 11,
@@ -568,10 +612,10 @@
       ],
       "seasonSummaries": {
         "2026": {
-          "wins": 1,
+          "wins": 2,
           "losses": 1,
           "ties": 0,
-          "total": 2
+          "total": 3
         },
         "2025": {
           "wins": 1,
@@ -605,10 +649,10 @@
         "total": 9
       },
       "playoffSummary": {
-        "wins": 0,
+        "wins": 1,
         "losses": 2,
         "ties": 0,
-        "total": 2
+        "total": 3
       }
     }
   },
