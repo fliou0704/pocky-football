@@ -22,7 +22,7 @@
       "team": "NE"
     }
   },
-  "metadataGeneratedAt": "2026-12-21T21:57:13.086956+00:00",
+  "metadataGeneratedAt": "2026-12-22T05:26:14.220316+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 180.3,
-        "average": 13.87,
+        "weeks": 14,
+        "points": 196.7,
+        "average": 14.05,
         "high": {
           "season": 2026,
           "week": 12,
@@ -71,11 +71,11 @@
         "points": 66.0,
         "fppg": 11.0,
         "nflStats": {
-          "rushAttempts": 156.0,
-          "rushYards": 638.0,
+          "rushAttempts": 179.0,
+          "rushYards": 719.0,
           "rushTD": 5.0,
-          "receptions": 39.0,
-          "recYards": 315.0,
+          "receptions": 43.0,
+          "recYards": 358.0,
           "recTD": 3.0
         },
         "participationComplete": true,
@@ -666,13 +666,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 23.0,
+            "rushYards": 81.0,
+            "rushTD": 0,
+            "receptions": 4.0,
+            "recYards": 43.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 16.4,
           "nflTeam": "NE",
           "nflOpponent": "KC",
           "rosters": [
@@ -683,9 +702,9 @@
                 "logo": "data/pocky-football/team-logos/6b6c4939f9e8ccf128fdc02b01b352c60b9ef0e94c3736c7dc5faf96ffa2b6d5.webp"
               },
               "slot": "BE",
-              "points": null,
+              "points": 16.4,
               "nflTeam": "NE",
-              "nflOpponent": null
+              "nflOpponent": "KC"
             }
           ]
         },
@@ -4833,9 +4852,9 @@
     }
   ],
   "career": {
-    "weeks": 98,
-    "points": 1044.7,
-    "average": 10.66,
+    "weeks": 99,
+    "points": 1061.1,
+    "average": 10.72,
     "high": {
       "season": 2026,
       "week": 12,

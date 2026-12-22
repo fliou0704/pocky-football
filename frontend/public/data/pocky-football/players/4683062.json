@@ -22,7 +22,7 @@
       "team": "KC"
     }
   },
-  "metadataGeneratedAt": "2026-12-21T21:57:13.086956+00:00",
+  "metadataGeneratedAt": "2026-12-22T05:26:14.220316+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,9 +47,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 13,
-        "points": 87.1,
-        "average": 6.7,
+        "weeks": 14,
+        "points": 89.3,
+        "average": 6.38,
         "high": {
           "season": 2026,
           "week": 6,
@@ -63,10 +63,10 @@
         "points": 18.4,
         "fppg": 9.2,
         "nflStats": {
-          "receptions": 38.0,
-          "recYards": 371.0,
+          "receptions": 39.0,
+          "recYards": 381.0,
           "recTD": 2.0,
-          "rushYards": 0
+          "rushYards": 2.0
         },
         "participationComplete": true,
         "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
@@ -656,13 +656,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 1.0,
+            "rushYards": 2.0,
+            "rushTD": 0,
+            "receptions": 1.0,
+            "recYards": 10.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 15,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 2.2,
           "nflTeam": "KC",
           "nflOpponent": "NE",
           "rosters": [
@@ -673,9 +692,9 @@
                 "logo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp"
               },
               "slot": "BE",
-              "points": null,
+              "points": 2.2,
               "nflTeam": "KC",
-              "nflOpponent": null
+              "nflOpponent": "NE"
             }
           ]
         },
@@ -2478,9 +2497,9 @@
     }
   ],
   "career": {
-    "weeks": 47,
-    "points": 384.2,
-    "average": 8.17,
+    "weeks": 48,
+    "points": 386.4,
+    "average": 8.05,
     "high": {
       "season": 2024,
       "week": 17,
