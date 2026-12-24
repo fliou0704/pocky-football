@@ -58,20 +58,29 @@ export function Standings({ league, title = 'Standings', linkTeams = false }) {
   const [sort, setSort] = useState(0);
   const value = team => { const r = weekly?.allPlay?.[team.teamId]; const n = r && r.wins+r.losses+r.ties; return n ? (r.wins+r.ties/2)/n : 0; };
   const rows = sort ? [...league.standings].sort((a,b)=>sort*(value(b)-value(a)) || a.rank-b.rank) : league.standings;
-  const allPlay = team => { const r = weekly?.allPlay?.[team.teamId]; return r ? `${r.wins}–${r.losses}${r.ties ? `–${r.ties}` : ''}` : '—'; };
+  const allPlay = team => { const r = weekly?.allPlay?.[team.teamId]; return r ? formatRecord(r) : '—'; };
+  const expectedRecord = team => {
+    const record = weekly?.allPlay?.[team.teamId];
+    const games = team.wins + team.losses + team.ties;
+    if (!games || !record || !(record.wins + record.losses + record.ties)) return '—';
+    // Round once so displayed wins and losses always sum to games played.
+    const winTenths = Math.round(value(team) * games * 10);
+    return `${(winTenths / 10).toFixed(1)}-${((games * 10 - winTenths) / 10).toFixed(1)}`;
+  };
   const description = 'Record against every other team in fully scored, completed regular-season weeks. Playoffs excluded.';
   const toggleSort = () => setSort(sort === 0 ? 1 : sort === 1 ? -1 : 0);
   const complete = league.league.complete;
   const divisions = new Set(league.standings.map(team => team.division).filter(Boolean));
   const showDivision = divisions.size > 1;
   return <Section title={title} meta={complete ? 'Regular rank · playoff finish' : 'Regular season'}><div className="content-card table-card">
-    <button className="mobile-allplay-sort" title={description} onClick={toggleSort}>Sort all-play {sort === 1 ? "↓" : sort === -1 ? "↑" : "↕"}</button><ol className="mobile-standings" aria-label="Standings">{rows.map(team => <li key={team.teamId}>
-      <div className="mobile-team-heading"><span className="mobile-rank">{team.rank}</span><Team team={team} link={linkTeams} season={league.league.season}/><div className="mobile-record"><span className="stat-label">W–L–T</span><strong>{formatRecord(team)}</strong></div></div>
-      <dl className="mobile-stats"><div><dt title={description}>All-play</dt><dd>{allPlay(team)}</dd></div><div><dt>PF</dt><dd>{team.pointsFor.toFixed(2)}</dd></div><div><dt>PA</dt><dd>{team.pointsAgainst.toFixed(2)}</dd></div>{showDivision && <div><dt>Division</dt><dd>{team.division}</dd></div>}{complete && <div><dt>Final finish</dt><dd>{team.finalRank ?? '—'}</dd></div>}</dl>
-    </li>)}</ol>
-    <table className="desktop-standings"><caption className="sr-only">Regular-season standings{complete ? ' and final playoff finish' : ''}</caption><thead><tr><th scope="col" className="rank">#</th><th scope="col">Team</th>{showDivision && <th scope="col">Division</th>}<th scope="col" className="record">W–L–T</th><th scope="col" aria-sort={sort === 1 ? "descending" : sort === -1 ? "ascending" : "none"}><button title={description} onClick={toggleSort}>All-play {sort === 1 ? "↓" : sort === -1 ? "↑" : "↕"}</button></th><th scope="col" className="numeric">Points For</th><th scope="col" className="numeric">Points Against</th>{complete && <th scope="col" className="numeric">Final</th>}</tr></thead><tbody>
-      {rows.map(team => <tr key={team.teamId}><td className="rank">{team.rank}</td><th scope="row"><Team team={team} link={linkTeams} season={league.league.season}/></th>{showDivision && <td>{team.division || '—'}</td>}<td className="record">{formatRecord(team)}</td><td className="record">{allPlay(team)}</td><td className="numeric">{team.pointsFor.toFixed(2)}</td><td className="numeric">{team.pointsAgainst.toFixed(2)}</td>{complete && <td className="numeric">{team.finalRank ?? '—'}</td>}</tr>)}
-    </tbody></table>
+    <div className="standings-scroll" role="region" aria-label="Standings" tabIndex={0}>
+    <table className="desktop-standings"><caption className="sr-only">Regular-season standings{complete ? ' and final playoff finish' : ''}</caption><thead><tr><th scope="col" className="rank">#</th><th scope="col">Team</th>{showDivision && <th scope="col">Division</th>}<th scope="col" className="record">W-L-T</th>
+      <th scope="col" className="record sort-column" aria-sort={sort === 1 ? "descending" : sort === -1 ? "ascending" : "none"}><button title={description} onClick={toggleSort}>All-play {sort === 1 ? "↓" : sort === -1 ? "↑" : "↕"}</button></th>
+      <th scope="col" className="record expected-record" title="Expected record over games played using all-play win percentage. Ties count as half a win.">xW-L</th>
+      <th scope="col" className="numeric">Points For</th><th scope="col" className="numeric">Points Against</th>{complete && <th scope="col" className="numeric">Final</th>}</tr></thead><tbody>
+      {rows.map(team => <tr key={team.teamId}><td className="rank">{team.rank}</td><th scope="row"><Team team={team} link={linkTeams} season={league.league.season}/></th>{showDivision && <td>{team.division || '—'}</td>}<td className="record">{formatRecord(team)}</td><td className="record">{allPlay(team)}</td>
+        <td className="record">{expectedRecord(team)}</td><td className="numeric">{team.pointsFor.toFixed(2)}</td><td className="numeric">{team.pointsAgainst.toFixed(2)}</td>{complete && <td className="numeric">{team.finalRank ?? '—'}</td>}</tr>)}
+    </tbody></table></div>
   {weekly?.excludedAllPlayWeeks?.some(w => w <= (league.league.complete ? Infinity : Math.max(0,...Object.keys(weekly.weeks).map(Number)))) && <p className="match-label">All-play excludes weeks without complete, reliable league scoring coverage.</p>}</div></Section>;
 }
 

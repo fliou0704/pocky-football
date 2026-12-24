@@ -64,10 +64,21 @@ it('uses historical fantasy ownership and season logo resolution; distinguishes 
 it('sorts all-play in both directions while preserving official ranks and normal records',async()=>{
  vi.stubGlobal('fetch',vi.fn(async()=>({ok:true,json:async()=>weekly})));
  const view=render(<Standings league={league}/>);
- await waitFor(()=>expect(view.container.querySelector('tbody').textContent).toContain('–'));
- await waitFor(()=>expect(view.container.querySelector('tbody').textContent).toContain(`${weekly.allPlay[league.standings[0].teamId].wins}–`));
+ await waitFor(()=>expect(view.container.querySelectorAll('tbody tr:first-child .record')[1].textContent).toMatch(/^\d+-\d+(-\d+)?$/));
+ expect(view.container.querySelector('tbody .record').textContent).toMatch(/^\d+-\d+(-\d+)?$/);
  fireEvent.click(screen.getByRole('button',{name:/^All-play/}));
+ const headers=[...view.container.querySelectorAll('thead th')];
+ const index=headers.findIndex(h=>h.textContent.startsWith('All-play'));
+ expect(headers[index+1].textContent).toBe('xW-L');
+ expect(screen.queryByText(/Sort all-play/)).toBeNull();
  const best=[...league.standings].sort((a,b)=>weekly.allPlay[b.teamId].wins-weekly.allPlay[a.teamId].wins || a.rank-b.rank)[0];
+ const record=weekly.allPlay[best.teamId];
+ const games=best.wins+best.losses+best.ties;
+ const expected=view.container.querySelector('tbody tr').cells[index+1].textContent;
+ expect(expected).toMatch(/^\d+\.\d-\d+\.\d$/);
+ const [wins,losses]=expected.split('-').map(Number);
+ expect(wins+losses).toBeCloseTo(games);
+ expect(Math.abs(wins-games*(record.wins+record.ties/2)/(record.wins+record.losses+record.ties))).toBeLessThanOrEqual(0.050001);
  expect(view.container.querySelector('tbody tr').textContent).toContain(best.name);
  expect(view.container.querySelector('tbody tr td').textContent).toBe(String(best.rank));
  expect(view.container.querySelector('[aria-sort="descending"]')).toBeTruthy();
