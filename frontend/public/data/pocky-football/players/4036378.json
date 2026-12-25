@@ -22,7 +22,7 @@
       "team": "GB"
     }
   },
-  "metadataGeneratedAt": "2026-12-25T05:26:05.474906+00:00",
+  "metadataGeneratedAt": "2026-12-25T19:34:07.196512+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -644,13 +644,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 20.0,
+            "passYards": 130.0,
+            "passTD": 1.0,
+            "interceptions": 1.0,
+            "rushAttempts": 1.0,
+            "rushYards": 4.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
           "status": "upcoming",
-          "points": null,
+          "points": 7.6,
           "nflTeam": "GB",
           "nflOpponent": "CHI",
           "rosters": [
@@ -661,9 +680,9 @@
                 "logo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp"
               },
               "slot": "BE",
-              "points": null,
+              "points": 7.6,
               "nflTeam": "GB",
-              "nflOpponent": null
+              "nflOpponent": "CHI"
             }
           ]
         },
