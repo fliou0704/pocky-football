@@ -22,7 +22,7 @@
       "team": "HOU"
     }
   },
-  "metadataGeneratedAt": "2026-12-22T20:12:58.381471+00:00",
+  "metadataGeneratedAt": "2026-12-25T05:26:05.474906+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,26 +47,26 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 175.5,
-        "average": 12.54,
+        "weeks": 15,
+        "points": 179.8,
+        "average": 11.99,
         "high": {
           "season": 2026,
           "week": 4,
           "points": 30.8
         },
-        "starts": 12,
-        "starterPoints": 175.5
+        "starts": 13,
+        "starterPoints": 179.8
       },
       "seasonStats": {
         "gp": 12,
         "points": 175.5,
         "fppg": 14.62,
         "nflStats": {
-          "receptions": 61.0,
-          "recYards": 773.0,
+          "receptions": 64.0,
+          "recYards": 781.0,
           "recTD": 6.0,
-          "rushYards": 12.0
+          "rushYards": 17.0
         },
         "participationComplete": true,
         "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
@@ -699,13 +699,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 1.0,
+            "rushYards": 5.0,
+            "rushTD": 0,
+            "receptions": 3.0,
+            "recYards": 8.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "live",
+          "status": "final",
+          "points": 4.3,
           "nflTeam": "HOU",
           "nflOpponent": "PHI",
           "rosters": [
@@ -716,9 +735,9 @@
                 "logo": "data/pocky-football/team-logos/6b6c4939f9e8ccf128fdc02b01b352c60b9ef0e94c3736c7dc5faf96ffa2b6d5.webp"
               },
               "slot": "WR",
-              "points": null,
+              "points": 4.3,
               "nflTeam": "HOU",
-              "nflOpponent": null
+              "nflOpponent": "PHI"
             }
           ]
         },
@@ -4145,15 +4164,15 @@
     }
   ],
   "career": {
-    "weeks": 82,
-    "points": 969.8,
-    "average": 11.83,
+    "weeks": 83,
+    "points": 974.1,
+    "average": 11.74,
     "high": {
       "season": 2023,
       "week": 4,
       "points": 35.8
     },
-    "starts": 52,
-    "starterPoints": 797.7
+    "starts": 53,
+    "starterPoints": 802.0
   }
 }

@@ -22,7 +22,7 @@
       "team": "ARI"
     }
   },
-  "metadataGeneratedAt": "2026-12-22T20:12:58.381471+00:00",
+  "metadataGeneratedAt": "2026-12-25T05:26:05.474906+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,25 +47,25 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 87.2,
-        "average": 6.23,
+        "weeks": 15,
+        "points": 105.8,
+        "average": 7.05,
         "high": {
           "season": 2026,
-          "week": 12,
-          "points": 16.3
+          "week": 16,
+          "points": 18.6
         },
-        "starts": 0,
-        "starterPoints": null
+        "starts": 1,
+        "starterPoints": 18.6
       },
       "seasonStats": {
         "gp": 0,
         "points": 0,
         "fppg": null,
         "nflStats": {
-          "receptions": 28.0,
-          "recYards": 352.0,
-          "recTD": 4.0,
+          "receptions": 34.0,
+          "recYards": 418.0,
+          "recTD": 5.0,
           "rushYards": 0
         },
         "participationComplete": true,
@@ -687,13 +687,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 6.0,
+            "recYards": 66.0,
+            "recTD": 1.0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "live",
+          "status": "final",
+          "points": 18.6,
           "nflTeam": "HOU",
           "nflOpponent": "PHI",
           "rosters": [
@@ -703,10 +722,10 @@
                 "name": "Good Christians Hate Sinners",
                 "logo": "data/pocky-football/team-logos/5fab3b832731a39a3558b5f2ef16465538bb9a79c9cb2bdc64fc7df9b13c2e68.webp"
               },
-              "slot": "BE",
-              "points": null,
+              "slot": "WR",
+              "points": 18.6,
               "nflTeam": "HOU",
-              "nflOpponent": null
+              "nflOpponent": "PHI"
             }
           ]
         },
@@ -2507,15 +2526,15 @@
     }
   ],
   "career": {
-    "weeks": 48,
-    "points": 411.5,
-    "average": 8.57,
+    "weeks": 49,
+    "points": 430.1,
+    "average": 8.78,
     "high": {
       "season": 2024,
       "week": 2,
       "points": 29.0
     },
-    "starts": 19,
-    "starterPoints": 211.3
+    "starts": 20,
+    "starterPoints": 229.9
   }
 }
