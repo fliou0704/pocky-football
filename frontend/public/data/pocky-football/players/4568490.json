@@ -22,7 +22,7 @@
       "team": "DEN"
     }
   },
-  "metadataGeneratedAt": "2026-12-25T19:34:07.196512+00:00",
+  "metadataGeneratedAt": "2026-12-26T05:26:15.908484+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 111.8,
-        "average": 7.99,
+        "weeks": 15,
+        "points": 125.0,
+        "average": 8.33,
         "high": {
           "season": 2026,
           "week": 4,
@@ -71,11 +71,11 @@
         "points": 29.1,
         "fppg": 14.55,
         "nflStats": {
-          "rushAttempts": 36.0,
-          "rushYards": 137.0,
+          "rushAttempts": 44.0,
+          "rushYards": 170.0,
           "rushTD": 1.0,
-          "receptions": 43.0,
-          "recYards": 371.0,
+          "receptions": 48.0,
+          "recYards": 420.0,
           "recTD": 2.0
         },
         "participationComplete": true,
@@ -709,13 +709,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 8.0,
+            "rushYards": 33.0,
+            "rushTD": 0,
+            "receptions": 5.0,
+            "recYards": 49.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 13.2,
           "nflTeam": "DEN",
           "nflOpponent": "BUF",
           "rosters": [
@@ -726,9 +745,9 @@
                 "logo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp"
               },
               "slot": "BE",
-              "points": null,
+              "points": 13.2,
               "nflTeam": "DEN",
-              "nflOpponent": null
+              "nflOpponent": "BUF"
             }
           ]
         },
@@ -1655,9 +1674,9 @@
     }
   ],
   "career": {
-    "weeks": 31,
-    "points": 318.4,
-    "average": 10.27,
+    "weeks": 32,
+    "points": 331.6,
+    "average": 10.36,
     "high": {
       "season": 2025,
       "week": 8,

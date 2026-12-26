@@ -22,7 +22,7 @@
       "team": "DEN"
     }
   },
-  "metadataGeneratedAt": "2026-12-25T19:34:07.196512+00:00",
+  "metadataGeneratedAt": "2026-12-26T05:26:15.908484+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,9 +47,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 132.7,
-        "average": 9.48,
+        "weeks": 15,
+        "points": 159.8,
+        "average": 10.65,
         "high": {
           "season": 2026,
           "week": 13,
@@ -63,9 +63,9 @@
         "points": 0,
         "fppg": null,
         "nflStats": {
-          "receptions": 39.0,
-          "recYards": 541.0,
-          "recTD": 6.0,
+          "receptions": 49.0,
+          "recYards": 672.0,
+          "recTD": 7.0,
           "rushYards": 16.0
         },
         "participationComplete": true,
@@ -543,13 +543,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 10.0,
+            "recYards": 131.0,
+            "recTD": 1.0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 27.1,
           "nflTeam": "DEN",
           "nflOpponent": "BUF",
           "rosters": [
@@ -560,9 +579,9 @@
                 "logo": "data/pocky-football/team-logos/52961a8fa3c825dafddd4bbc1a77f78ae42496d74055855682046fe1d88e816e.svg"
               },
               "slot": "BE",
-              "points": null,
+              "points": 27.1,
               "nflTeam": "DEN",
-              "nflOpponent": null
+              "nflOpponent": "BUF"
             }
           ]
         },
@@ -642,9 +661,9 @@
     }
   ],
   "career": {
-    "weeks": 14,
-    "points": 132.7,
-    "average": 9.48,
+    "weeks": 15,
+    "points": 159.8,
+    "average": 10.65,
     "high": {
       "season": 2026,
       "week": 13,

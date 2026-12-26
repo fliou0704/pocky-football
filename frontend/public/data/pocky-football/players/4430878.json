@@ -22,7 +22,7 @@
       "team": "SEA"
     }
   },
-  "metadataGeneratedAt": "2026-12-25T19:34:07.196512+00:00",
+  "metadataGeneratedAt": "2026-12-26T05:26:15.908484+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,26 +47,26 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 354.76,
-        "average": 25.34,
+        "weeks": 15,
+        "points": 381.96,
+        "average": 25.46,
         "high": {
           "season": 2026,
           "week": 2,
           "points": 42.5
         },
-        "starts": 14,
-        "starterPoints": 354.76
+        "starts": 15,
+        "starterPoints": 381.96
       },
       "seasonStats": {
         "gp": 14,
         "points": 354.76,
         "fppg": 25.34,
         "nflStats": {
-          "receptions": 100.0,
-          "recYards": 1613.0,
-          "recTD": 15.0,
-          "rushYards": 29.0
+          "receptions": 109.0,
+          "recYards": 1734.0,
+          "recTD": 16.0,
+          "rushYards": 30.0
         },
         "participationComplete": true,
         "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
@@ -699,13 +699,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 1.0,
+            "rushYards": 1.0,
+            "rushTD": 0,
+            "receptions": 9.0,
+            "recYards": 121.0,
+            "recTD": 1.0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 27.2,
           "nflTeam": "SEA",
           "nflOpponent": "LAR",
           "rosters": [
@@ -716,9 +735,9 @@
                 "logo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg"
               },
               "slot": "WR",
-              "points": null,
+              "points": 27.2,
               "nflTeam": "SEA",
-              "nflOpponent": null
+              "nflOpponent": "LAR"
             }
           ]
         },
@@ -3315,15 +3334,15 @@
     }
   ],
   "career": {
-    "weeks": 65,
-    "points": 1117.46,
-    "average": 17.19,
+    "weeks": 66,
+    "points": 1144.66,
+    "average": 17.34,
     "high": {
       "season": 2026,
       "week": 2,
       "points": 42.5
     },
-    "starts": 40,
-    "starterPoints": 850.56
+    "starts": 41,
+    "starterPoints": 877.76
   }
 }
