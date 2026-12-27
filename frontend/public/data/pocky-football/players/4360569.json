@@ -22,7 +22,7 @@
       "team": null
     }
   },
-  "metadataGeneratedAt": "2026-12-26T05:26:15.908484+00:00",
+  "metadataGeneratedAt": "2026-12-27T05:11:08.566053+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 77.3,
-        "average": 5.52,
+        "weeks": 15,
+        "points": 85.8,
+        "average": 5.72,
         "high": {
           "season": 2026,
           "week": 12,
@@ -71,11 +71,11 @@
         "points": 2.0,
         "fppg": 2.0,
         "nflStats": {
-          "rushAttempts": 117.0,
-          "rushYards": 456.0,
+          "rushAttempts": 127.0,
+          "rushYards": 508.0,
           "rushTD": 4.0,
-          "receptions": 6.0,
-          "recYards": 17.0,
+          "receptions": 8.0,
+          "recYards": 30.0,
           "recTD": 0
         },
         "participationComplete": true,
@@ -709,13 +709,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 10.0,
+            "rushYards": 52.0,
+            "rushTD": 0,
+            "receptions": 2.0,
+            "recYards": 13.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 8.5,
           "nflTeam": "MIN",
           "nflOpponent": "WSH",
           "rosters": [
@@ -726,9 +745,9 @@
                 "logo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp"
               },
               "slot": "BE",
-              "points": null,
+              "points": 8.5,
               "nflTeam": "MIN",
-              "nflOpponent": null
+              "nflOpponent": "WSH"
             }
           ]
         },
@@ -2476,9 +2495,9 @@
     }
   ],
   "career": {
-    "weeks": 48,
-    "points": 321.2,
-    "average": 6.69,
+    "weeks": 49,
+    "points": 329.7,
+    "average": 6.73,
     "high": {
       "season": 2024,
       "week": 4,
