@@ -22,7 +22,7 @@
       "team": "SF"
     }
   },
-  "metadataGeneratedAt": "2026-12-27T05:11:08.566053+00:00",
+  "metadataGeneratedAt": "2026-12-28T05:46:06.422907+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -43,24 +43,24 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 199.2,
-        "average": 14.23,
+        "weeks": 15,
+        "points": 203.9,
+        "average": 13.59,
         "high": {
           "season": 2026,
           "week": 3,
           "points": 26.2
         },
-        "starts": 14,
-        "starterPoints": 199.2
+        "starts": 15,
+        "starterPoints": 203.9
       },
       "seasonStats": {
         "gp": 14,
         "points": 199.2,
         "fppg": 14.23,
         "nflStats": {
-          "receptions": 59.0,
-          "recYards": 762.0,
+          "receptions": 61.0,
+          "recYards": 789.0,
           "recTD": 11.0
         },
         "participationComplete": true,
@@ -694,13 +694,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 2.0,
+            "recYards": 27.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 4.7,
           "nflTeam": "SF",
           "nflOpponent": "KC",
           "rosters": [
@@ -711,9 +730,9 @@
                 "logo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp"
               },
               "slot": "FLEX",
-              "points": null,
+              "points": 4.7,
               "nflTeam": "SF",
-              "nflOpponent": null
+              "nflOpponent": "KC"
             }
           ]
         },
@@ -4969,15 +4988,15 @@
     }
   ],
   "career": {
-    "weeks": 99,
-    "points": 1199.0,
-    "average": 12.11,
+    "weeks": 100,
+    "points": 1203.7,
+    "average": 12.04,
     "high": {
       "season": 2021,
       "week": 13,
       "points": 39.6
     },
-    "starts": 68,
-    "starterPoints": 980.3
+    "starts": 69,
+    "starterPoints": 985.0
   }
 }

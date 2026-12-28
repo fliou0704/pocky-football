@@ -22,7 +22,7 @@
       "team": "JAX"
     }
   },
-  "metadataGeneratedAt": "2026-12-27T05:11:08.566053+00:00",
+  "metadataGeneratedAt": "2026-12-28T05:46:06.422907+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -51,9 +51,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 220.88,
-        "average": 15.78,
+        "weeks": 15,
+        "points": 234.52,
+        "average": 15.63,
         "high": {
           "season": 2026,
           "week": 6,
@@ -67,10 +67,10 @@
         "points": 101.48,
         "fppg": 12.69,
         "nflStats": {
-          "passYards": 3167.0,
-          "passTD": 23.0,
-          "interceptions": 11.0,
-          "rushYards": 162.0,
+          "passYards": 3308.0,
+          "passTD": 25.0,
+          "interceptions": 12.0,
+          "rushYards": 182.0,
           "rushTD": 2.0
         },
         "participationComplete": true,
@@ -704,13 +704,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 24.0,
+            "passYards": 141.0,
+            "passTD": 2.0,
+            "interceptions": 1.0,
+            "rushAttempts": 4.0,
+            "rushYards": 20.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 13.64,
           "nflTeam": "JAX",
           "nflOpponent": "DAL",
           "rosters": [
@@ -721,9 +740,9 @@
                 "logo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
               },
               "slot": "BE",
-              "points": null,
+              "points": 13.64,
               "nflTeam": "JAX",
-              "nflOpponent": null
+              "nflOpponent": "DAL"
             }
           ]
         },
@@ -4560,9 +4579,9 @@
     }
   ],
   "career": {
-    "weeks": 99,
-    "points": 1461.46,
-    "average": 14.76,
+    "weeks": 100,
+    "points": 1475.1,
+    "average": 14.75,
     "high": {
       "season": 2025,
       "week": 15,

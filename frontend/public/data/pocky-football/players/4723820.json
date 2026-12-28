@@ -22,7 +22,7 @@
       "team": "NYJ"
     }
   },
-  "metadataGeneratedAt": "2026-12-27T05:11:08.566053+00:00",
+  "metadataGeneratedAt": "2026-12-28T05:46:06.422907+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,9 +47,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 69.9,
-        "average": 4.99,
+        "weeks": 15,
+        "points": 86.1,
+        "average": 5.74,
         "high": {
           "season": 2026,
           "week": 7,
@@ -63,9 +63,9 @@
         "points": 0.0,
         "fppg": 0.0,
         "nflStats": {
-          "receptions": 24.0,
-          "recYards": 339.0,
-          "recTD": 2.0,
+          "receptions": 28.0,
+          "recYards": 401.0,
+          "recTD": 3.0,
           "rushYards": 0
         },
         "participationComplete": true,
@@ -615,13 +615,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 4.0,
+            "recYards": 62.0,
+            "recTD": 1.0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 16.2,
           "nflTeam": "NYJ",
           "nflOpponent": "NE",
           "rosters": [
@@ -632,9 +651,9 @@
                 "logo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp"
               },
               "slot": "IR",
-              "points": null,
+              "points": 16.2,
               "nflTeam": "NYJ",
-              "nflOpponent": null
+              "nflOpponent": "NE"
             }
           ]
         },
@@ -759,9 +778,9 @@
     }
   ],
   "career": {
-    "weeks": 14,
-    "points": 69.9,
-    "average": 4.99,
+    "weeks": 15,
+    "points": 86.1,
+    "average": 5.74,
     "high": {
       "season": 2026,
       "week": 7,

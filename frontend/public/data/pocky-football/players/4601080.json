@@ -22,7 +22,7 @@
       "team": null
     }
   },
-  "metadataGeneratedAt": "2026-12-27T05:11:08.566053+00:00",
+  "metadataGeneratedAt": "2026-12-28T05:46:06.422907+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 58.9,
-        "average": 4.21,
+        "weeks": 15,
+        "points": 60.3,
+        "average": 4.02,
         "high": {
           "season": 2026,
           "week": 14,
@@ -71,11 +71,11 @@
         "points": 0,
         "fppg": null,
         "nflStats": {
-          "rushAttempts": 48.0,
-          "rushYards": 191.0,
+          "rushAttempts": 49.0,
+          "rushYards": 194.0,
           "rushTD": 3.0,
-          "receptions": 13.0,
-          "recYards": 88.0,
+          "receptions": 14.0,
+          "recYards": 89.0,
           "recTD": 0
         },
         "participationComplete": true,
@@ -541,13 +541,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 1.0,
+            "rushYards": 3.0,
+            "rushTD": 0,
+            "receptions": 1.0,
+            "recYards": 1.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 1.4,
           "nflTeam": "CLE",
           "nflOpponent": "BAL",
           "rosters": [
@@ -558,9 +577,9 @@
                 "logo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg"
               },
               "slot": "BE",
-              "points": null,
+              "points": 1.4,
               "nflTeam": "CLE",
-              "nflOpponent": null
+              "nflOpponent": "BAL"
             }
           ]
         },
@@ -639,9 +658,9 @@
     }
   ],
   "career": {
-    "weeks": 14,
-    "points": 58.9,
-    "average": 4.21,
+    "weeks": 15,
+    "points": 60.3,
+    "average": 4.02,
     "high": {
       "season": 2026,
       "week": 14,

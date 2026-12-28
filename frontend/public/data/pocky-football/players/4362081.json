@@ -22,7 +22,7 @@
       "team": null
     }
   },
-  "metadataGeneratedAt": "2026-12-27T05:11:08.566053+00:00",
+  "metadataGeneratedAt": "2026-12-28T05:46:06.422907+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -43,9 +43,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 103.0,
-        "average": 7.36,
+        "weeks": 15,
+        "points": 112.0,
+        "average": 7.47,
         "high": {
           "season": 2026,
           "week": 13,
@@ -59,9 +59,9 @@
         "points": 30.0,
         "fppg": 6.0,
         "nflStats": {
-          "fgMade": 24.0,
-          "fgAttempts": 27.0,
-          "extraPoints": 22.0
+          "fgMade": 27.0,
+          "fgAttempts": 31.0,
+          "extraPoints": 23.0
         },
         "participationComplete": true,
         "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
@@ -574,13 +574,32 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 3.0,
+            "fgAttempts": 4.0,
+            "extraPoints": 1.0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 9.0,
           "nflTeam": "LAC",
           "nflOpponent": "MIA",
           "rosters": []
@@ -3545,8 +3564,8 @@
     }
   ],
   "career": {
-    "weeks": 77,
-    "points": 688.0,
+    "weeks": 78,
+    "points": 697.0,
     "average": 8.94,
     "high": {
       "season": 2023,

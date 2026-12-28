@@ -22,7 +22,7 @@
       "team": "NO"
     }
   },
-  "metadataGeneratedAt": "2026-12-27T05:11:08.566053+00:00",
+  "metadataGeneratedAt": "2026-12-28T05:46:06.422907+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -47,9 +47,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 58.0,
-        "average": 4.14,
+        "weeks": 15,
+        "points": 72.6,
+        "average": 4.84,
         "high": {
           "season": 2026,
           "week": 10,
@@ -63,8 +63,8 @@
         "points": 14.6,
         "fppg": 4.87,
         "nflStats": {
-          "receptions": 28.0,
-          "recYards": 256.0,
+          "receptions": 34.0,
+          "recYards": 342.0,
           "recTD": 1.0,
           "rushYards": 4.0
         },
@@ -615,13 +615,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 6.0,
+            "recYards": 86.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 14.6,
           "nflTeam": "NO",
           "nflOpponent": "ARI",
           "rosters": [
@@ -632,9 +651,9 @@
                 "logo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp"
               },
               "slot": "BE",
-              "points": null,
+              "points": 14.6,
               "nflTeam": "NO",
-              "nflOpponent": null
+              "nflOpponent": "ARI"
             }
           ]
         },
@@ -720,9 +739,9 @@
     }
   ],
   "career": {
-    "weeks": 14,
-    "points": 58.0,
-    "average": 4.14,
+    "weeks": 15,
+    "points": 72.6,
+    "average": 4.84,
     "high": {
       "season": 2026,
       "week": 10,

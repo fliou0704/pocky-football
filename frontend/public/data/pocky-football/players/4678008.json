@@ -22,7 +22,7 @@
       "team": "CAR"
     }
   },
-  "metadataGeneratedAt": "2026-12-27T05:11:08.566053+00:00",
+  "metadataGeneratedAt": "2026-12-28T05:46:06.422907+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 31.5,
-        "average": 2.25,
+        "weeks": 15,
+        "points": 34.0,
+        "average": 2.27,
         "high": {
           "season": 2026,
           "week": 14,
@@ -71,8 +71,8 @@
         "points": 0,
         "fppg": null,
         "nflStats": {
-          "rushAttempts": 29.0,
-          "rushYards": 114.0,
+          "rushAttempts": 35.0,
+          "rushYards": 139.0,
           "rushTD": 0,
           "receptions": 6.0,
           "recYards": 81.0,
@@ -589,13 +589,32 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 6.0,
+            "rushYards": 25.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 2.5,
           "nflTeam": "CAR",
           "nflOpponent": "PIT",
           "rosters": []
@@ -1521,9 +1540,9 @@
     }
   ],
   "career": {
-    "weeks": 31,
-    "points": 39.0,
-    "average": 1.26,
+    "weeks": 32,
+    "points": 41.5,
+    "average": 1.3,
     "high": {
       "season": 2026,
       "week": 14,

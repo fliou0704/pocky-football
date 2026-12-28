@@ -22,7 +22,7 @@
       "team": "NYJ"
     }
   },
-  "metadataGeneratedAt": "2026-12-27T05:11:08.566053+00:00",
+  "metadataGeneratedAt": "2026-12-28T05:46:06.422907+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,27 +55,27 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 104.8,
-        "average": 7.49,
+        "weeks": 15,
+        "points": 112.8,
+        "average": 7.52,
         "high": {
           "season": 2026,
           "week": 1,
           "points": 19.8
         },
-        "starts": 10,
-        "starterPoints": 104.8
+        "starts": 11,
+        "starterPoints": 112.8
       },
       "seasonStats": {
         "gp": 10,
         "points": 104.8,
         "fppg": 10.48,
         "nflStats": {
-          "rushAttempts": 132.0,
-          "rushYards": 455.0,
+          "rushAttempts": 153.0,
+          "rushYards": 520.0,
           "rushTD": 1.0,
-          "receptions": 24.0,
-          "recYards": 233.0,
+          "receptions": 26.0,
+          "recYards": 248.0,
           "recTD": 1.0
         },
         "participationComplete": true,
@@ -709,13 +709,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 21.0,
+            "rushYards": 65.0,
+            "rushTD": 0,
+            "receptions": 2.0,
+            "recYards": 15.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 8.0,
           "nflTeam": "NYJ",
           "nflOpponent": "NE",
           "rosters": [
@@ -726,9 +745,9 @@
                 "logo": "data/pocky-football/team-logos/c1b27de868fc5c0a75c04b4dea5f725596864fd70a216c1a02f8e420e44bda6b.svg"
               },
               "slot": "RB",
-              "points": null,
+              "points": 8.0,
               "nflTeam": "NYJ",
-              "nflOpponent": null
+              "nflOpponent": "NE"
             }
           ]
         },
@@ -4042,15 +4061,15 @@
     }
   ],
   "career": {
-    "weeks": 82,
-    "points": 958.96,
-    "average": 11.69,
+    "weeks": 83,
+    "points": 966.96,
+    "average": 11.65,
     "high": {
       "season": 2023,
       "week": 16,
       "points": 43.1
     },
-    "starts": 59,
-    "starterPoints": 840.56
+    "starts": 60,
+    "starterPoints": 848.56
   }
 }

@@ -22,7 +22,7 @@
       "team": "JAX"
     }
   },
-  "metadataGeneratedAt": "2026-12-27T05:11:08.566053+00:00",
+  "metadataGeneratedAt": "2026-12-28T05:46:06.422907+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -43,9 +43,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 99.9,
-        "average": 7.14,
+        "weeks": 15,
+        "points": 107.4,
+        "average": 7.16,
         "high": {
           "season": 2026,
           "week": 4,
@@ -59,8 +59,8 @@
         "points": 15.4,
         "fppg": 7.7,
         "nflStats": {
-          "receptions": 42.0,
-          "recYards": 459.0,
+          "receptions": 45.0,
+          "recYards": 499.0,
           "recTD": 2.0
         },
         "participationComplete": true,
@@ -562,13 +562,32 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 1.0,
+            "rushYards": 5.0,
+            "rushTD": 0,
+            "receptions": 3.0,
+            "recYards": 40.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 7.5,
           "nflTeam": "JAX",
           "nflOpponent": "DAL",
           "rosters": []
@@ -2011,9 +2030,9 @@
     }
   ],
   "career": {
-    "weeks": 48,
-    "points": 309.0,
-    "average": 6.44,
+    "weeks": 49,
+    "points": 316.5,
+    "average": 6.46,
     "high": {
       "season": 2024,
       "week": 15,

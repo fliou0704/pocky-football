@@ -22,7 +22,7 @@
       "team": "DEN"
     }
   },
-  "metadataGeneratedAt": "2026-12-27T05:11:08.566053+00:00",
+  "metadataGeneratedAt": "2026-12-28T05:46:06.422907+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,13 +55,13 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 12,
-        "points": 59.5,
-        "average": 4.96,
+        "weeks": 13,
+        "points": 83.2,
+        "average": 6.4,
         "high": {
           "season": 2026,
-          "week": 15,
-          "points": 21.3
+          "week": 16,
+          "points": 23.7
         },
         "starts": 0,
         "starterPoints": null
@@ -71,11 +71,11 @@
         "points": 0,
         "fppg": null,
         "nflStats": {
-          "rushAttempts": 65.0,
-          "rushYards": 289.0,
-          "rushTD": 4.0,
-          "receptions": 4.0,
-          "recYards": 26.0,
+          "rushAttempts": 80.0,
+          "rushYards": 368.0,
+          "rushTD": 6.0,
+          "receptions": 7.0,
+          "recYards": 34.0,
           "recTD": 0
         },
         "participationComplete": true,
@@ -503,13 +503,32 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 15.0,
+            "rushYards": 79.0,
+            "rushTD": 2.0,
+            "receptions": 3.0,
+            "recYards": 8.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 23.7,
           "nflTeam": "NO",
           "nflOpponent": "ARI",
           "rosters": []
@@ -1245,13 +1264,13 @@
     }
   ],
   "career": {
-    "weeks": 29,
-    "points": 108.2,
-    "average": 3.73,
+    "weeks": 30,
+    "points": 131.9,
+    "average": 4.4,
     "high": {
       "season": 2026,
-      "week": 15,
-      "points": 21.3
+      "week": 16,
+      "points": 23.7
     },
     "starts": 0,
     "starterPoints": null

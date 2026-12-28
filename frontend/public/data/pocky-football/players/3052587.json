@@ -22,7 +22,7 @@
       "team": "CLE"
     }
   },
-  "metadataGeneratedAt": "2026-12-27T05:11:08.566053+00:00",
+  "metadataGeneratedAt": "2026-12-28T05:46:06.422907+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -51,9 +51,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 136.36,
-        "average": 9.74,
+        "weeks": 15,
+        "points": 150.44,
+        "average": 10.03,
         "high": {
           "season": 2026,
           "week": 14,
@@ -67,10 +67,10 @@
         "points": 0,
         "fppg": null,
         "nflStats": {
-          "passYards": 2139.0,
-          "passTD": 11.0,
+          "passYards": 2351.0,
+          "passTD": 12.0,
           "interceptions": 9.0,
-          "rushYards": 188.0,
+          "rushYards": 204.0,
           "rushTD": 2.0
         },
         "participationComplete": true,
@@ -536,13 +536,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 30.0,
+            "passYards": 212.0,
+            "passTD": 1.0,
+            "interceptions": 0,
+            "rushAttempts": 3.0,
+            "rushYards": 16.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 14.08,
           "nflTeam": "TB",
           "nflOpponent": "ATL",
           "rosters": [
@@ -553,9 +572,9 @@
                 "logo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp"
               },
               "slot": "BE",
-              "points": null,
+              "points": 14.08,
               "nflTeam": "TB",
-              "nflOpponent": null
+              "nflOpponent": "ATL"
             }
           ]
         },
@@ -3924,9 +3943,9 @@
     }
   ],
   "career": {
-    "weeks": 82,
-    "points": 1229.04,
-    "average": 14.99,
+    "weeks": 83,
+    "points": 1243.12,
+    "average": 14.98,
     "high": {
       "season": 2024,
       "week": 17,
