@@ -22,7 +22,7 @@
       "team": "KC"
     }
   },
-  "metadataGeneratedAt": "2026-12-28T23:39:49.601502+00:00",
+  "metadataGeneratedAt": "2026-12-29T05:31:08.208350+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
+        "weeks": 15,
         "points": 8.7,
-        "average": 0.62,
+        "average": 0.58,
         "high": {
           "season": 2026,
           "week": 14,
@@ -553,13 +553,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "did_not_play",
+          "nflStats": {
+            "passAttempts": null,
+            "passYards": null,
+            "passTD": null,
+            "interceptions": null,
+            "rushAttempts": null,
+            "rushYards": null,
+            "rushTD": null,
+            "receptions": null,
+            "recYards": null,
+            "recTD": null,
+            "fgMade": null,
+            "fgAttempts": null,
+            "extraPoints": null,
+            "sacks": null,
+            "defInterceptions": null,
+            "fumbleRecoveries": null,
+            "defTD": null,
+            "pointsAllowed": null
+          },
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 0.0,
           "nflTeam": "DET",
           "nflOpponent": "NYG",
           "rosters": [
@@ -570,9 +589,9 @@
                 "logo": "data/pocky-football/team-logos/fedc1e351e468a6e76c32afb72de27909be5a33b270af41a734a296f49235fc3.webp"
               },
               "slot": "BE",
-              "points": null,
+              "points": 0.0,
               "nflTeam": "DET",
-              "nflOpponent": null
+              "nflOpponent": "NYG"
             }
           ]
         },
@@ -3940,9 +3959,9 @@
     }
   ],
   "career": {
-    "weeks": 82,
+    "weeks": 83,
     "points": 501.8,
-    "average": 6.12,
+    "average": 6.05,
     "high": {
       "season": 2023,
       "week": 17,

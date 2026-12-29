@@ -22,7 +22,7 @@
       "team": "BUF"
     }
   },
-  "metadataGeneratedAt": "2026-12-28T23:39:49.601502+00:00",
+  "metadataGeneratedAt": "2026-12-29T05:31:08.208350+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 57.1,
-        "average": 4.08,
+        "weeks": 15,
+        "points": 58.1,
+        "average": 3.87,
         "high": {
           "season": 2026,
           "week": 7,
@@ -71,8 +71,8 @@
         "points": 6.2,
         "fppg": 3.1,
         "nflStats": {
-          "rushAttempts": 61.0,
-          "rushYards": 182.0,
+          "rushAttempts": 63.0,
+          "rushYards": 192.0,
           "rushTD": 1.0,
           "receptions": 13.0,
           "recYards": 79.0,
@@ -601,13 +601,32 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 2.0,
+            "rushYards": 10.0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 1.0,
           "nflTeam": "NYG",
           "nflOpponent": "DET",
           "rosters": []
@@ -4040,9 +4059,9 @@
     }
   ],
   "career": {
-    "weeks": 81,
-    "points": 696.74,
-    "average": 8.6,
+    "weeks": 82,
+    "points": 697.74,
+    "average": 8.51,
     "high": {
       "season": 2021,
       "week": 18,

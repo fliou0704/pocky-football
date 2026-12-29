@@ -22,7 +22,7 @@
       "team": "DET"
     }
   },
-  "metadataGeneratedAt": "2026-12-28T23:39:49.601502+00:00",
+  "metadataGeneratedAt": "2026-12-29T05:31:08.208350+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -55,9 +55,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 14,
-        "points": 50.3,
-        "average": 3.59,
+        "weeks": 15,
+        "points": 56.0,
+        "average": 3.73,
         "high": {
           "season": 2026,
           "week": 8,
@@ -71,11 +71,11 @@
         "points": 0,
         "fppg": null,
         "nflStats": {
-          "rushAttempts": 59.0,
-          "rushYards": 267.0,
+          "rushAttempts": 62.0,
+          "rushYards": 277.0,
           "rushTD": 0,
-          "receptions": 14.0,
-          "recYards": 96.0,
+          "receptions": 17.0,
+          "recYards": 113.0,
           "recTD": 0
         },
         "participationComplete": true,
@@ -553,13 +553,32 @@
           ]
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 3.0,
+            "rushYards": 10.0,
+            "rushTD": 0,
+            "receptions": 3.0,
+            "recYards": 17.0,
+            "recTD": 0,
+            "fgMade": 0,
+            "fgAttempts": 0,
+            "extraPoints": 0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 16,
           "fantasyStatus": "live",
-          "status": "upcoming",
-          "points": null,
+          "status": "final",
+          "points": 5.7,
           "nflTeam": "DET",
           "nflOpponent": "NYG",
           "rosters": [
@@ -570,9 +589,9 @@
                 "logo": "data/pocky-football/team-logos/52961a8fa3c825dafddd4bbc1a77f78ae42496d74055855682046fe1d88e816e.svg"
               },
               "slot": "BE",
-              "points": null,
+              "points": 5.7,
               "nflTeam": "DET",
-              "nflOpponent": null
+              "nflOpponent": "NYG"
             }
           ]
         },
@@ -652,9 +671,9 @@
     }
   ],
   "career": {
-    "weeks": 14,
-    "points": 50.3,
-    "average": 3.59,
+    "weeks": 15,
+    "points": 56.0,
+    "average": 3.73,
     "high": {
       "season": 2026,
       "week": 8,
