@@ -22,7 +22,7 @@
       "team": "CIN"
     }
   },
-  "metadataGeneratedAt": "2026-12-29T05:31:08.208350+00:00",
+  "metadataGeneratedAt": "2026-12-29T21:04:05.766271+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -63,9 +63,9 @@
         "starterPoints": 194.72
       },
       "seasonStats": {
-        "gp": 8,
-        "points": 173.24,
-        "fppg": 21.66,
+        "gp": 9,
+        "points": 194.72,
+        "fppg": 21.64,
         "nflStats": {
           "passYards": 4133.0,
           "passTD": 36.0,
@@ -727,7 +727,7 @@
           },
           "season": 2026,
           "week": 16,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 21.48,
           "nflTeam": "CIN",
@@ -756,7 +756,19 @@
           "points": null,
           "nflTeam": "CIN",
           "nflOpponent": "BAL",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 2,
+                "name": "Juwan's Team",
+                "logo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg"
+              },
+              "slot": "QB",
+              "points": null,
+              "nflTeam": "CIN",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -794,7 +806,8 @@
             13,
             14,
             15,
-            16
+            16,
+            17
           ],
           "evidence": [
             "current_roster",

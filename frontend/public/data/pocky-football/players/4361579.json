@@ -22,7 +22,7 @@
       "team": "DEN"
     }
   },
-  "metadataGeneratedAt": "2026-12-29T05:31:08.208350+00:00",
+  "metadataGeneratedAt": "2026-12-29T21:04:05.766271+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -67,9 +67,9 @@
         "starterPoints": 248.0
       },
       "seasonStats": {
-        "gp": 14,
-        "points": 242.1,
-        "fppg": 17.29,
+        "gp": 15,
+        "points": 248.0,
+        "fppg": 16.53,
         "nflStats": {
           "rushAttempts": 257.0,
           "rushYards": 999.0,
@@ -732,7 +732,7 @@
           },
           "season": 2026,
           "week": 16,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 5.9,
           "nflTeam": "DAL",
@@ -761,7 +761,19 @@
           "points": null,
           "nflTeam": "DAL",
           "nflOpponent": "NYG",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 5,
+                "name": "The Concep",
+                "logo": "data/pocky-football/team-logos/52961a8fa3c825dafddd4bbc1a77f78ae42496d74055855682046fe1d88e816e.svg"
+              },
+              "slot": "RB",
+              "points": null,
+              "nflTeam": "DAL",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -799,7 +811,8 @@
             13,
             14,
             15,
-            16
+            16,
+            17
           ],
           "evidence": [
             "current_roster",

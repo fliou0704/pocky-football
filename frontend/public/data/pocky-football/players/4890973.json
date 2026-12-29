@@ -22,7 +22,7 @@
       "team": "LV"
     }
   },
-  "metadataGeneratedAt": "2026-12-29T05:31:08.208350+00:00",
+  "metadataGeneratedAt": "2026-12-29T21:04:05.766271+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -67,9 +67,9 @@
         "starterPoints": 252.1
       },
       "seasonStats": {
-        "gp": 14,
-        "points": 226.4,
-        "fppg": 16.17,
+        "gp": 15,
+        "points": 252.1,
+        "fppg": 16.81,
         "nflStats": {
           "rushAttempts": 198.0,
           "rushYards": 695.0,
@@ -732,7 +732,7 @@
           },
           "season": 2026,
           "week": 16,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 25.7,
           "nflTeam": "LV",
@@ -761,7 +761,19 @@
           "points": null,
           "nflTeam": "LV",
           "nflOpponent": "ARI",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 5,
+                "name": "The Concep",
+                "logo": "data/pocky-football/team-logos/52961a8fa3c825dafddd4bbc1a77f78ae42496d74055855682046fe1d88e816e.svg"
+              },
+              "slot": "RB",
+              "points": null,
+              "nflTeam": "LV",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -799,7 +811,8 @@
             13,
             14,
             15,
-            16
+            16,
+            17
           ],
           "evidence": [
             "current_roster",

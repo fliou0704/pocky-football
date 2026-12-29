@@ -2923,6 +2923,50 @@
     "negativeStarterWeeks": [
       {
         "season": 2026,
+        "week": 16,
+        "team": {
+          "teamId": 3,
+          "name": "Good Christians Hate Sinners",
+          "logo": "data/pocky-football/team-logos/5fab3b832731a39a3558b5f2ef16465538bb9a79c9cb2bdc64fc7df9b13c2e68.webp"
+        },
+        "opponent": {
+          "teamId": 2,
+          "name": "Juwan's Team",
+          "logo": "data/pocky-football/team-logos/626168860accdf6d2d6c5f02f721befe421cce7dc6bc2a861d33fb358dfd0ef6.svg"
+        },
+        "playerId": 4372780,
+        "name": "Tommy Tremble",
+        "nflTeam": "CAR",
+        "position": "TE",
+        "slot": "TE",
+        "value": -0.1,
+        "isPlayoff": true,
+        "nflOpponent": "PIT"
+      },
+      {
+        "season": 2026,
+        "week": 16,
+        "team": {
+          "teamId": 5,
+          "name": "The Concep",
+          "logo": "data/pocky-football/team-logos/52961a8fa3c825dafddd4bbc1a77f78ae42496d74055855682046fe1d88e816e.svg"
+        },
+        "opponent": {
+          "teamId": 16,
+          "name": "Eat the Booty Like Groceries",
+          "logo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp"
+        },
+        "playerId": 17372,
+        "name": "Chris Boswell",
+        "nflTeam": "PIT",
+        "position": "K",
+        "slot": "K",
+        "value": -1.0,
+        "isPlayoff": true,
+        "nflOpponent": "CAR"
+      },
+      {
+        "season": 2026,
         "week": 12,
         "team": {
           "teamId": 5,
@@ -5504,9 +5548,10 @@
             13,
             14,
             15,
-            16
+            16,
+            17
           ],
-          "sourcePlayers": 803,
+          "sourcePlayers": 804,
           "eligiblePlayerSeasons": 0,
           "qualification": "Numeric actual scores for every scheduled NFL game within configured fantasy weeks; explicit NFL byes allowed. Missing played-week scores exclude a player-season."
         }

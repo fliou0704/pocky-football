@@ -22,7 +22,7 @@
       "team": "NO"
     }
   },
-  "metadataGeneratedAt": "2026-12-29T05:31:08.208350+00:00",
+  "metadataGeneratedAt": "2026-12-29T21:04:05.766271+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -59,9 +59,9 @@
         "starterPoints": 252.3
       },
       "seasonStats": {
-        "gp": 14,
-        "points": 235.4,
-        "fppg": 16.81,
+        "gp": 15,
+        "points": 252.3,
+        "fppg": 16.82,
         "nflStats": {
           "receptions": 89.0,
           "recYards": 1333.0,
@@ -722,7 +722,7 @@
           },
           "season": 2026,
           "week": 16,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 16.9,
           "nflTeam": "NO",
@@ -751,7 +751,19 @@
           "points": null,
           "nflTeam": "NO",
           "nflOpponent": "ATL",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 11,
+                "name": "Choose Olave",
+                "logo": "data/pocky-football/team-logos/38167d4ce8f39daf2561a1c69d7ef150081b8e966ab4ebfb9dff6293fd26e598.svg"
+              },
+              "slot": "WR",
+              "points": null,
+              "nflTeam": "NO",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -789,7 +801,8 @@
             13,
             14,
             15,
-            16
+            16,
+            17
           ],
           "evidence": [
             "current_roster",

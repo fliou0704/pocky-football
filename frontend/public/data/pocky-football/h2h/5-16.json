@@ -6,11 +6,33 @@
       "teamBId": 16,
       "summary": {
         "wins": 7,
-        "losses": 0,
+        "losses": 1,
         "ties": 0,
-        "total": 7
+        "total": 8
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 16,
+          "teamAId": 5,
+          "teamBId": 16,
+          "teamA": {
+            "teamId": 5,
+            "name": "The Concep",
+            "logo": "data/pocky-football/team-logos/52961a8fa3c825dafddd4bbc1a77f78ae42496d74055855682046fe1d88e816e.svg"
+          },
+          "teamB": {
+            "teamId": 16,
+            "name": "Eat the Booty Like Groceries",
+            "logo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp"
+          },
+          "teamAScore": 88.14,
+          "teamBScore": 116.62,
+          "result": "L",
+          "isPlayoff": true,
+          "roundLabel": "Losers Consolation",
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 9,
@@ -176,9 +198,9 @@
       "seasonSummaries": {
         "2026": {
           "wins": 1,
-          "losses": 0,
+          "losses": 1,
           "ties": 0,
-          "total": 1
+          "total": 2
         },
         "2025": {
           "wins": 2,
@@ -213,21 +235,43 @@
       },
       "playoffSummary": {
         "wins": 2,
-        "losses": 0,
+        "losses": 1,
         "ties": 0,
-        "total": 2
+        "total": 3
       }
     },
     "16": {
       "teamAId": 16,
       "teamBId": 5,
       "summary": {
-        "wins": 0,
+        "wins": 1,
         "losses": 7,
         "ties": 0,
-        "total": 7
+        "total": 8
       },
       "rows": [
+        {
+          "season": 2026,
+          "week": 16,
+          "teamAId": 16,
+          "teamBId": 5,
+          "teamA": {
+            "teamId": 16,
+            "name": "Eat the Booty Like Groceries",
+            "logo": "data/pocky-football/team-logos/7c30cee5c1a542353bcca998355a4b3d438014231f6543b7e11b8783f2acca91.webp"
+          },
+          "teamB": {
+            "teamId": 5,
+            "name": "The Concep",
+            "logo": "data/pocky-football/team-logos/52961a8fa3c825dafddd4bbc1a77f78ae42496d74055855682046fe1d88e816e.svg"
+          },
+          "teamAScore": 116.62,
+          "teamBScore": 88.14,
+          "result": "W",
+          "isPlayoff": true,
+          "roundLabel": "Losers Consolation",
+          "actualMeeting": true
+        },
         {
           "season": 2026,
           "week": 9,
@@ -392,10 +436,10 @@
       ],
       "seasonSummaries": {
         "2026": {
-          "wins": 0,
+          "wins": 1,
           "losses": 1,
           "ties": 0,
-          "total": 1
+          "total": 2
         },
         "2025": {
           "wins": 0,
@@ -429,10 +473,10 @@
         "total": 5
       },
       "playoffSummary": {
-        "wins": 0,
+        "wins": 1,
         "losses": 2,
         "ties": 0,
-        "total": 2
+        "total": 3
       }
     }
   },

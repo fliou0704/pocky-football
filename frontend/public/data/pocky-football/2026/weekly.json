@@ -2351,6 +2351,147 @@
             "winnerTeamId": 11,
             "bracket": "championship",
             "phase": "playoffs",
+            "roundLabel": "Playoffs — First Round",
+            "isPlayoff": true,
+            "isBye": false
+          },
+          "labels": [
+            "Closest Matchup"
+          ]
+        }
+      ],
+      "stories": []
+    },
+    "16": {
+      "week": 16,
+      "phase": "playoffs",
+      "topTeam": {
+        "teamId": 15,
+        "points": 132.28,
+        "rank": 1
+      },
+      "leaderboard": [
+        {
+          "teamId": 15,
+          "points": 132.28,
+          "rank": 1
+        },
+        {
+          "teamId": 2,
+          "points": 130.68,
+          "rank": 2
+        },
+        {
+          "teamId": 11,
+          "points": 120.92,
+          "rank": 3
+        },
+        {
+          "teamId": 16,
+          "points": 116.62,
+          "rank": 4
+        },
+        {
+          "teamId": 12,
+          "points": 113.74,
+          "rank": 5
+        },
+        {
+          "teamId": 3,
+          "points": 112.84,
+          "rank": 6
+        },
+        {
+          "teamId": 1,
+          "points": 112.66,
+          "rank": 7
+        },
+        {
+          "teamId": 13,
+          "points": 101.74,
+          "rank": 8
+        },
+        {
+          "teamId": 5,
+          "points": 88.14,
+          "rank": 9
+        },
+        {
+          "teamId": 6,
+          "points": 53.22,
+          "rank": 10
+        }
+      ],
+      "topPlayers": [
+        {
+          "playerId": 4426354,
+          "name": "George Pickens",
+          "slot": "FLEX",
+          "nflTeam": "DAL",
+          "position": "WR",
+          "points": 31.3,
+          "nflOpponent": "JAX",
+          "teamId": 12,
+          "bench": false
+        },
+        {
+          "playerId": 4430878,
+          "name": "Jaxon Smith-Njigba",
+          "slot": "WR",
+          "nflTeam": "SEA",
+          "position": "WR",
+          "points": 27.2,
+          "nflOpponent": "LAR",
+          "teamId": 2,
+          "bench": false
+        },
+        {
+          "playerId": 4600981,
+          "name": "Pat Bryant",
+          "slot": "BE",
+          "nflTeam": "DEN",
+          "position": "WR",
+          "points": 27.1,
+          "nflOpponent": "BUF",
+          "teamId": 5,
+          "bench": true
+        },
+        {
+          "playerId": 3918298,
+          "name": "Josh Allen",
+          "slot": "QB",
+          "nflTeam": "BUF",
+          "position": "QB",
+          "points": 26.14,
+          "nflOpponent": "DEN",
+          "teamId": 3,
+          "bench": false
+        },
+        {
+          "playerId": 4869645,
+          "name": "Caleb Douglas",
+          "slot": "BE",
+          "nflTeam": "MIA",
+          "position": "WR",
+          "points": 26.0,
+          "nflOpponent": "LAC",
+          "teamId": 5,
+          "bench": true
+        }
+      ],
+      "awards": [
+        {
+          "id": "2026-16-11-15",
+          "match": {
+            "week": 16,
+            "homeTeamId": 15,
+            "awayTeamId": 11,
+            "homeScore": 132.28,
+            "awayScore": 120.92,
+            "status": "final",
+            "winnerTeamId": 15,
+            "bracket": "championship",
+            "phase": "playoffs",
             "roundLabel": "Playoffs — Semifinal",
             "isPlayoff": true,
             "isBye": false
@@ -2379,7 +2520,8 @@
     "13": {},
     "14": {},
     "15": {},
-    "16": {}
+    "16": {},
+    "17": {}
   },
   "rules": {
     "topTwo": "Requires unique first and second scores; ambiguous ties omitted.",

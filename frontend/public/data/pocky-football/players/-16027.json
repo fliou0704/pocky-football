@@ -8,7 +8,7 @@
     "nflTeam": "TB",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png"
   },
-  "metadataGeneratedAt": "2026-12-29T05:31:08.208350+00:00",
+  "metadataGeneratedAt": "2026-12-29T21:04:05.766271+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -49,9 +49,9 @@
         "starterPoints": 56.0
       },
       "seasonStats": {
-        "gp": 5,
-        "points": 44.0,
-        "fppg": 8.8,
+        "gp": 6,
+        "points": 56.0,
+        "fppg": 9.33,
         "nflStats": {
           "sacks": 31.0,
           "defInterceptions": 21.0,
@@ -593,7 +593,7 @@
           },
           "season": 2026,
           "week": 16,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 12.0,
           "nflTeam": "TB",
@@ -622,7 +622,19 @@
           "points": null,
           "nflTeam": "TB",
           "nflOpponent": "LAR",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 12,
+                "name": "semanto gay and kissed allen ",
+                "logo": "data/pocky-football/team-logos/0a20efde3717dcd8db96992a22e86aa980a352969235b575de6f86a7c3bd1de5.webp"
+              },
+              "slot": "D/ST",
+              "points": null,
+              "nflTeam": "TB",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -663,7 +675,8 @@
             13,
             14,
             15,
-            16
+            16,
+            17
           ],
           "evidence": [
             "current_roster",

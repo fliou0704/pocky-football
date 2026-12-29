@@ -22,7 +22,7 @@
       "team": "IND"
     }
   },
-  "metadataGeneratedAt": "2026-12-29T05:31:08.208350+00:00",
+  "metadataGeneratedAt": "2026-12-29T21:04:05.766271+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -63,9 +63,9 @@
         "starterPoints": 32.82
       },
       "seasonStats": {
-        "gp": 1,
-        "points": 16.4,
-        "fppg": 16.4,
+        "gp": 2,
+        "points": 32.82,
+        "fppg": 16.41,
         "nflStats": {
           "passYards": 764.0,
           "passTD": 4.0,
@@ -559,7 +559,7 @@
           },
           "season": 2026,
           "week": 16,
-          "fantasyStatus": "live",
+          "fantasyStatus": "final",
           "status": "final",
           "points": 16.42,
           "nflTeam": "IND",
@@ -588,7 +588,19 @@
           "points": null,
           "nflTeam": "IND",
           "nflOpponent": "CLE",
-          "rosters": []
+          "rosters": [
+            {
+              "team": {
+                "teamId": 6,
+                "name": "LOVE MEEEE",
+                "logo": "data/pocky-football/team-logos/c41f792f8325aceefad8bc03b5cfcb8788440071a2130f5b5e6c63c9f106b37d.webp"
+              },
+              "slot": "QB",
+              "points": null,
+              "nflTeam": "IND",
+              "nflOpponent": null
+            }
+          ]
         },
         {
           "gameState": "upcoming",
@@ -612,7 +624,8 @@
           },
           "weeks": [
             15,
-            16
+            16,
+            17
           ],
           "evidence": [
             "current_roster",
