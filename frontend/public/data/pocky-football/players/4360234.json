@@ -22,7 +22,7 @@
       "team": "CIN"
     }
   },
-  "metadataGeneratedAt": "2026-12-29T21:04:05.766271+00:00",
+  "metadataGeneratedAt": "2027-01-01T05:41:07.266385+00:00",
   "currentSeason": 2026,
   "statColumns": [
     {
@@ -43,9 +43,9 @@
       "season": 2026,
       "complete": false,
       "summary": {
-        "weeks": 15,
-        "points": 146.0,
-        "average": 9.73,
+        "weeks": 16,
+        "points": 163.0,
+        "average": 10.19,
         "high": {
           "season": 2026,
           "week": 1,
@@ -59,9 +59,9 @@
         "points": 23.0,
         "fppg": 7.67,
         "nflStats": {
-          "fgMade": 25.0,
-          "fgAttempts": 26.0,
-          "extraPoints": 47.0
+          "fgMade": 28.0,
+          "fgAttempts": 30.0,
+          "extraPoints": 51.0
         },
         "participationComplete": true,
         "scope": "Fantasy totals: completed active-slot starts; NFL stats: full regular season"
@@ -581,13 +581,32 @@
           "rosters": []
         },
         {
-          "gameState": "upcoming",
-          "nflStats": {},
+          "gameState": "played",
+          "nflStats": {
+            "passAttempts": 0,
+            "passYards": 0,
+            "passTD": 0,
+            "interceptions": 0,
+            "rushAttempts": 0,
+            "rushYards": 0,
+            "rushTD": 0,
+            "receptions": 0,
+            "recYards": 0,
+            "recTD": 0,
+            "fgMade": 3.0,
+            "fgAttempts": 4.0,
+            "extraPoints": 4.0,
+            "sacks": 0,
+            "defInterceptions": 0,
+            "fumbleRecoveries": 0,
+            "defTD": 0,
+            "pointsAllowed": 0
+          },
           "season": 2026,
           "week": 17,
-          "fantasyStatus": "upcoming",
-          "status": "upcoming",
-          "points": null,
+          "fantasyStatus": "live",
+          "status": "final",
+          "points": 17.0,
           "nflTeam": "CIN",
           "nflOpponent": "BAL",
           "rosters": []
@@ -3668,9 +3687,9 @@
     }
   ],
   "career": {
-    "weeks": 82,
-    "points": 644.0,
-    "average": 7.85,
+    "weeks": 83,
+    "points": 661.0,
+    "average": 7.96,
     "high": {
       "season": 2021,
       "week": 11,
